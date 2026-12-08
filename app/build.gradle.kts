@@ -36,6 +36,7 @@ android {
     }
     namespace = "nz.eloque.foss_wallet"
     compileSdk = 37
+    compileSdkMinor = 2
     buildToolsVersion = "37.0.0"
 
     buildFeatures {
@@ -148,6 +149,10 @@ dependencies {
     // hilt
     implementation(libs.hilt.android)
     ksp(libs.hilt.android.compiler)
+    // WORKAROUND: Dagger/Hilt 2.61 depends on kotlin-metadata-jvm 2.3.21, which reads metadata only up to 2.4.
+    // Kotlin 2.5 writes 2.5 metadata, so pin the reader to the Kotlin version. Drop when Dagger ships >= 2.5
+    // (https://github.com/google/dagger/issues/5415).
+    ksp(libs.kotlin.metadata.jvm)
     ksp(libs.androidx.hilt.compiler)
 
     // http requests
