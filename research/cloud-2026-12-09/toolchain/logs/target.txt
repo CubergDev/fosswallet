@@ -1,0 +1,4 @@
+target=25 rc=debug:0 release:0 378s kotlin-class  releaseAPK=11473610 dex=6579920
+target=27 rc=debug:0 release:0 390s kotlin-class  releaseAPK=11473610 dex=6579920
+target=21 rc=debug:0 release:skipped 94s kotlin-class  releaseAPK= dex=
+DONE

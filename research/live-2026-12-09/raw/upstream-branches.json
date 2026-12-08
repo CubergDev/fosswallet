@@ -1,0 +1,22 @@
+[
+  {
+    "name": "528-search-for-locations",
+    "protected": false,
+    "sha": "009243e51d66ffd34c23e564eba1425f59b4a5c7"
+  },
+  {
+    "name": "backup",
+    "protected": false,
+    "sha": "800af4bd619be176417891cb8fd941e35f031a71"
+  },
+  {
+    "name": "dependabot/gradle/kotlin-797f4b2755",
+    "protected": false,
+    "sha": "080c6d470864076a25595a5861c479bff0d92e33"
+  },
+  {
+    "name": "main",
+    "protected": true,
+    "sha": "f41887e1483cef76b9d20f2a1bf07594f51d532b"
+  }
+]

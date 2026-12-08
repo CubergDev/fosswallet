@@ -1,0 +1,514 @@
+[
+  {
+    "closed_at": null,
+    "comments": 5,
+    "created_at": "2026-12-05T07:57:43Z",
+    "labels": [],
+    "number": 823,
+    "state": "open",
+    "state_reason": null,
+    "title": "Latest version crashes when importing Deutschland-Ticket from HVV",
+    "updated_at": "2026-12-05T12:29:52Z",
+    "user": "kaib1973"
+  },
+  {
+    "closed_at": null,
+    "comments": 1,
+    "created_at": "2026-11-26T09:59:08Z",
+    "labels": [],
+    "number": 820,
+    "state": "open",
+    "state_reason": null,
+    "title": "Let the user chose the date format",
+    "updated_at": "2026-11-26T10:09:32Z",
+    "user": "joergi"
+  },
+  {
+    "closed_at": "2026-11-23T21:35:21Z",
+    "comments": 3,
+    "created_at": "2026-11-23T11:13:46Z",
+    "labels": [],
+    "number": 818,
+    "state": "closed",
+    "state_reason": "duplicate",
+    "title": "Adjustable Size for the Ticket View",
+    "updated_at": "2026-11-23T21:42:33Z",
+    "user": "Dornteufel1"
+  },
+  {
+    "closed_at": "2026-11-07T11:09:37Z",
+    "comments": 1,
+    "created_at": "2026-11-04T19:18:52Z",
+    "labels": [],
+    "number": 789,
+    "state": "closed",
+    "state_reason": "completed",
+    "title": "Notify content provider observers on data changes",
+    "updated_at": "2026-11-07T11:09:37Z",
+    "user": "joserebelo"
+  },
+  {
+    "closed_at": "2026-11-08T15:17:39Z",
+    "comments": 1,
+    "created_at": "2026-11-04T10:33:32Z",
+    "labels": [],
+    "number": 788,
+    "state": "closed",
+    "state_reason": "not_planned",
+    "title": "Nextcloud Sync",
+    "updated_at": "2026-11-08T15:17:39Z",
+    "user": "2br-2b"
+  },
+  {
+    "closed_at": "2026-11-08T15:20:38Z",
+    "comments": 1,
+    "created_at": "2026-10-25T01:45:46Z",
+    "labels": [],
+    "number": 783,
+    "state": "closed",
+    "state_reason": "not_planned",
+    "title": "Request: please add gate, seat assignment, and boarding group to boarding pass import",
+    "updated_at": "2026-11-08T15:20:38Z",
+    "user": "SugarSpikes"
+  },
+  {
+    "closed_at": null,
+    "comments": 0,
+    "created_at": "2026-10-20T18:18:18Z",
+    "labels": [],
+    "number": 780,
+    "state": "open",
+    "state_reason": null,
+    "title": "Swipe Gesture",
+    "updated_at": "2026-12-06T15:58:09Z",
+    "user": "Vader77Darth"
+  },
+  {
+    "closed_at": "2026-11-08T15:14:28Z",
+    "comments": 2,
+    "created_at": "2026-10-04T14:39:30Z",
+    "labels": [],
+    "number": 767,
+    "state": "closed",
+    "state_reason": "completed",
+    "title": "File picker overhaul",
+    "updated_at": "2026-11-08T15:14:28Z",
+    "user": "nielstron"
+  },
+  {
+    "closed_at": "2026-11-08T15:15:03Z",
+    "comments": 2,
+    "created_at": "2026-10-04T14:11:03Z",
+    "labels": [
+      "enhancement"
+    ],
+    "number": 766,
+    "state": "closed",
+    "state_reason": "completed",
+    "title": "Handling a PDF / image with multiple barcodes",
+    "updated_at": "2026-11-08T15:15:03Z",
+    "user": "nielstron"
+  },
+  {
+    "closed_at": "2026-10-04T13:34:30Z",
+    "comments": 1,
+    "created_at": "2026-09-28T19:51:52Z",
+    "labels": [],
+    "number": 754,
+    "state": "closed",
+    "state_reason": "completed",
+    "title": "Barcode content is not escaped on Manual Entry",
+    "updated_at": "2026-10-04T13:34:30Z",
+    "user": "nielstron"
+  },
+  {
+    "closed_at": null,
+    "comments": 5,
+    "created_at": "2026-09-22T17:34:46Z",
+    "labels": [],
+    "number": 748,
+    "state": "open",
+    "state_reason": null,
+    "title": "Eurostar - add to calendar issue",
+    "updated_at": "2026-09-22T20:51:38Z",
+    "user": "edent"
+  },
+  {
+    "closed_at": "2026-10-04T11:21:46Z",
+    "comments": 0,
+    "created_at": "2026-09-20T10:45:22Z",
+    "labels": [],
+    "number": 747,
+    "state": "closed",
+    "state_reason": "completed",
+    "title": "Can't pick SVG files as custom pass assets e.g. icon, logo etc.",
+    "updated_at": "2026-10-04T11:21:46Z",
+    "user": "digital-idiot"
+  },
+  {
+    "closed_at": null,
+    "comments": 0,
+    "created_at": "2026-09-19T10:06:40Z",
+    "labels": [],
+    "number": 746,
+    "state": "open",
+    "state_reason": null,
+    "title": "request: Add configuration to specify size of barcode",
+    "updated_at": "2026-09-19T10:06:40Z",
+    "user": "thedjnK"
+  },
+  {
+    "closed_at": "2026-10-04T14:14:12Z",
+    "comments": 4,
+    "created_at": "2026-09-17T17:40:12Z",
+    "labels": [],
+    "number": 743,
+    "state": "closed",
+    "state_reason": "completed",
+    "title": "400 Bad Request",
+    "updated_at": "2026-10-04T14:14:12Z",
+    "user": "Turbomichi"
+  },
+  {
+    "closed_at": "2026-11-09T06:15:23Z",
+    "comments": 1,
+    "created_at": "2026-09-16T11:35:07Z",
+    "labels": [],
+    "number": 742,
+    "state": "closed",
+    "state_reason": "completed",
+    "title": "{Feature Request} Loyalty Card Wallet Sync Gadgetbridge on changes",
+    "updated_at": "2026-11-09T06:15:23Z",
+    "user": "aCID-sLAM"
+  },
+  {
+    "closed_at": null,
+    "comments": 1,
+    "created_at": "2026-09-03T21:04:25Z",
+    "labels": [],
+    "number": 733,
+    "state": "open",
+    "state_reason": null,
+    "title": "Improved dark mode compatibility for passes",
+    "updated_at": "2026-09-08T14:18:29Z",
+    "user": "JSchmerling"
+  },
+  {
+    "closed_at": null,
+    "comments": 1,
+    "created_at": "2026-09-03T12:51:37Z",
+    "labels": [
+      "enhancement"
+    ],
+    "number": 732,
+    "state": "open",
+    "state_reason": null,
+    "title": "Surpressing NFC when barcode on screen",
+    "updated_at": "2026-09-03T13:01:27Z",
+    "user": "seeitsayitdoggo"
+  },
+  {
+    "closed_at": "2026-10-06T12:54:31Z",
+    "comments": 2,
+    "created_at": "2026-08-28T13:17:34Z",
+    "labels": [],
+    "number": 728,
+    "state": "closed",
+    "state_reason": "not_planned",
+    "title": "Manually adding a pass removes previously added pass",
+    "updated_at": "2026-10-06T12:54:31Z",
+    "user": "tom-m"
+  },
+  {
+    "closed_at": "2026-10-04T15:35:00Z",
+    "comments": 1,
+    "created_at": "2026-08-23T02:05:08Z",
+    "labels": [],
+    "number": 725,
+    "state": "closed",
+    "state_reason": "completed",
+    "title": "Possible issue - AZTEC code scans resulting in UTF codes",
+    "updated_at": "2026-10-04T15:35:00Z",
+    "user": "bolter47"
+  },
+  {
+    "closed_at": "2026-10-04T11:33:10Z",
+    "comments": 0,
+    "created_at": "2026-08-21T19:12:46Z",
+    "labels": [],
+    "number": 724,
+    "state": "closed",
+    "state_reason": "completed",
+    "title": "[Feature request] Only increase brightness when fullscreen",
+    "updated_at": "2026-10-04T11:33:10Z",
+    "user": "somerandoname"
+  },
+  {
+    "closed_at": "2026-11-07T11:59:16Z",
+    "comments": 1,
+    "created_at": "2026-08-21T05:11:35Z",
+    "labels": [],
+    "number": 723,
+    "state": "closed",
+    "state_reason": "completed",
+    "title": "Codabar barcodes are imported as QR codes",
+    "updated_at": "2026-11-07T11:59:16Z",
+    "user": "michaelvollrath"
+  },
+  {
+    "closed_at": null,
+    "comments": 2,
+    "created_at": "2026-08-14T17:58:52Z",
+    "labels": [],
+    "number": 720,
+    "state": "open",
+    "state_reason": null,
+    "title": "Fosswallet failed to scan barcode",
+    "updated_at": "2026-10-27T07:08:26Z",
+    "user": "whatever42"
+  },
+  {
+    "closed_at": null,
+    "comments": 0,
+    "created_at": "2026-08-14T07:50:47Z",
+    "labels": [
+      "enhancement"
+    ],
+    "number": 719,
+    "state": "open",
+    "state_reason": null,
+    "title": "Cannot swipe between multiple barcodes in fullscreen mode",
+    "updated_at": "2026-08-14T08:30:33Z",
+    "user": "schuffling"
+  },
+  {
+    "closed_at": "2026-10-04T14:14:12Z",
+    "comments": 2,
+    "created_at": "2026-08-03T20:29:37Z",
+    "labels": [],
+    "number": 702,
+    "state": "closed",
+    "state_reason": "completed",
+    "title": "Pass updates fail for issuers requiring device registration and may crash on HTTP 204",
+    "updated_at": "2026-10-04T14:14:12Z",
+    "user": "vladislav805"
+  },
+  {
+    "closed_at": "2026-09-17T20:45:56Z",
+    "comments": 5,
+    "created_at": "2026-08-01T17:13:05Z",
+    "labels": [],
+    "number": 699,
+    "state": "closed",
+    "state_reason": "completed",
+    "title": "[Feature request] Share menu / file association",
+    "updated_at": "2026-09-17T20:45:56Z",
+    "user": "teou1"
+  },
+  {
+    "closed_at": "2026-11-08T15:21:33Z",
+    "comments": 2,
+    "created_at": "2026-07-16T12:32:46Z",
+    "labels": [],
+    "number": 680,
+    "state": "closed",
+    "state_reason": "not_planned",
+    "title": "add support for gdpr request for loyalty cards ",
+    "updated_at": "2026-11-08T15:21:33Z",
+    "user": "teolemon"
+  },
+  {
+    "closed_at": null,
+    "comments": 0,
+    "created_at": "2026-07-05T08:15:00Z",
+    "labels": [
+      "enhancement"
+    ],
+    "number": 665,
+    "state": "open",
+    "state_reason": null,
+    "title": "Persistant drop down",
+    "updated_at": "2026-07-05T09:06:46Z",
+    "user": "7s26simon"
+  },
+  {
+    "closed_at": null,
+    "comments": 0,
+    "created_at": "2026-05-23T01:13:45Z",
+    "labels": [],
+    "number": 619,
+    "state": "open",
+    "state_reason": null,
+    "title": "Feature Request: OLED theme for dark mode",
+    "updated_at": "2026-05-23T01:14:08Z",
+    "user": "ProfoundAcid40"
+  },
+  {
+    "closed_at": null,
+    "comments": 0,
+    "created_at": "2026-05-17T20:20:00Z",
+    "labels": [
+      "enhancement"
+    ],
+    "number": 608,
+    "state": "open",
+    "state_reason": null,
+    "title": "Feature request: Writing colour code",
+    "updated_at": "2026-05-22T21:05:56Z",
+    "user": "BenutzerX"
+  },
+  {
+    "closed_at": null,
+    "comments": 0,
+    "created_at": "2026-05-17T10:41:28Z",
+    "labels": [],
+    "number": 604,
+    "state": "open",
+    "state_reason": null,
+    "title": "Export tracking issue",
+    "updated_at": "2026-05-17T10:41:28Z",
+    "user": "SeineEloquenz"
+  },
+  {
+    "closed_at": null,
+    "comments": 7,
+    "created_at": "2026-05-12T12:50:18Z",
+    "labels": [],
+    "number": 599,
+    "state": "open",
+    "state_reason": "reopened",
+    "title": "Idea for decluttering the wallet screen",
+    "updated_at": "2026-07-13T15:37:25Z",
+    "user": "JSchmerling"
+  },
+  {
+    "closed_at": null,
+    "comments": 0,
+    "created_at": "2026-05-05T15:48:42Z",
+    "labels": [],
+    "number": 596,
+    "state": "open",
+    "state_reason": null,
+    "title": "Export attachments",
+    "updated_at": "2026-05-05T15:48:42Z",
+    "user": "SeineEloquenz"
+  },
+  {
+    "closed_at": null,
+    "comments": 4,
+    "created_at": "2026-05-02T19:24:24Z",
+    "labels": [],
+    "number": 593,
+    "state": "open",
+    "state_reason": null,
+    "title": "Adding a boarding pass archives by default",
+    "updated_at": "2026-06-23T18:24:44Z",
+    "user": "soshial"
+  },
+  {
+    "closed_at": "2026-11-08T15:23:57Z",
+    "comments": 3,
+    "created_at": "2026-05-02T07:33:05Z",
+    "labels": [
+      "bug"
+    ],
+    "number": 591,
+    "state": "closed",
+    "state_reason": "completed",
+    "title": "Cannot archive a giftcard",
+    "updated_at": "2026-11-08T15:23:57Z",
+    "user": "Vader77Darth"
+  },
+  {
+    "closed_at": "2026-10-04T13:31:06Z",
+    "comments": 1,
+    "created_at": "2026-04-05T09:32:38Z",
+    "labels": [],
+    "number": 557,
+    "state": "closed",
+    "state_reason": "completed",
+    "title": "Feature request: Update date displayed on card",
+    "updated_at": "2026-10-04T13:31:06Z",
+    "user": "akademy"
+  },
+  {
+    "closed_at": null,
+    "comments": 1,
+    "created_at": "2026-03-05T12:37:17Z",
+    "labels": [
+      "enhancement"
+    ],
+    "number": 528,
+    "state": "open",
+    "state_reason": null,
+    "title": "Search for locations",
+    "updated_at": "2026-03-05T12:55:40Z",
+    "user": "awrog"
+  },
+  {
+    "closed_at": null,
+    "comments": 0,
+    "created_at": "2026-02-19T14:23:40Z",
+    "labels": [],
+    "number": 505,
+    "state": "open",
+    "state_reason": null,
+    "title": "Feature Request: Notifications for passes",
+    "updated_at": "2026-02-19T14:23:40Z",
+    "user": "typhoon2099"
+  },
+  {
+    "closed_at": null,
+    "comments": 0,
+    "created_at": "2026-01-21T15:02:13Z",
+    "labels": [
+      "enhancement"
+    ],
+    "number": 476,
+    "state": "open",
+    "state_reason": null,
+    "title": "Preview bar code",
+    "updated_at": "2026-01-24T12:57:20Z",
+    "user": "BenutzerX"
+  },
+  {
+    "closed_at": null,
+    "comments": 9,
+    "created_at": "2025-12-26T20:44:36Z",
+    "labels": [
+      "enhancement"
+    ],
+    "number": 434,
+    "state": "open",
+    "state_reason": null,
+    "title": "Feature Request - Widget",
+    "updated_at": "2026-09-01T12:31:26Z",
+    "user": "Beedit"
+  },
+  {
+    "closed_at": null,
+    "comments": 0,
+    "created_at": "2025-12-18T16:59:59Z",
+    "labels": [
+      "enhancement"
+    ],
+    "number": 405,
+    "state": "open",
+    "state_reason": null,
+    "title": "Implement export for created passes",
+    "updated_at": "2025-12-18T16:59:59Z",
+    "user": "SeineEloquenz"
+  },
+  {
+    "closed_at": null,
+    "comments": 0,
+    "created_at": "2025-08-24T14:03:54Z",
+    "labels": [],
+    "number": 241,
+    "state": "open",
+    "state_reason": null,
+    "title": "[Feature request] Better pass organisation",
+    "updated_at": "2025-08-24T14:03:54Z",
+    "user": "delthia"
+  }
+]

@@ -1,0 +1,7 @@
+fw run1 rc=0 72.297465656s
+fw run2 rc=0 62.842964994s
+fw2 run1 rc=0 70.885543286s
+fw2 run2 rc=0 64.852323717s
+fw3 run1 rc=0 69.039305490s
+fw3 run2 rc=0 62.493955432s
+DONE

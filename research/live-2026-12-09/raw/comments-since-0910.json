@@ -1,0 +1,348 @@
+[
+  {
+    "assoc": "OWNER",
+    "body": "I don't think the docs intent to hoist SnackbarHostState all the way to MainActivity. The docs show it being owned alongside the Scaffold, not necessarily at the root, also I can't imagine that threading it all the way through is the intended api design.\r\n\r\nImho the state should be kept at the screen/scaffold level and the same instance must be passed to the scaffold, then we don't need to thread the snackbar state through the whole hierarchy.\r\n\r\nFeel free to correct me if I'm wrong",
+    "created_at": "2026-09-12T12:29:11Z",
+    "issue": 735,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "CONTRIBUTOR",
+    "created_at": "2026-09-12T17:51:27Z",
+    "issue": 735,
+    "user": "JSchmerling"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "Hi, thanks for your contribution. On gesture navigation it looks fine to me, but the buttons for navigation become non-legible through the change. I guess one can only do this change for gesture navigation and button navigation needs to retain the backdrop.\r\n<img width=\"1344\" height=\"2992\" alt=\"Screenshot_20260913-181007\" src=\"https://github.com/user-attachments/assets/68ac3a95-c4a8-498d-b177-e5249eb50d5f\" />\r\n",
+    "created_at": "2026-09-13T16:11:49Z",
+    "issue": 739,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "CONTRIBUTOR",
+    "created_at": "2026-09-15T11:14:34Z",
+    "issue": 735,
+    "user": "JSchmerling"
+  },
+  {
+    "assoc": "NONE",
+    "created_at": "2026-09-16T07:41:04Z",
+    "issue": 699,
+    "user": "aCID-sLAM"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "Hi, do you have more information about the error? Does the server return more information?\n\nPossibly can you send me the ticket? This is the easiest way for me to reproduce the issue.",
+    "created_at": "2026-09-17T18:08:08Z",
+    "issue": 743,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "NONE",
+    "created_at": "2026-09-17T18:33:27Z",
+    "issue": 743,
+    "user": "Turbomichi"
+  },
+  {
+    "assoc": "NONE",
+    "created_at": "2026-09-17T18:34:52Z",
+    "issue": 743,
+    "user": "Turbomichi"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "I did not receive anything sadly, can you send it to me at [maintainer email redacted]?\n\nIf yoz attached it to the github mail, i think it will get stripped by github",
+    "created_at": "2026-09-18T05:54:52Z",
+    "issue": 743,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "NONE",
+    "created_at": "2026-09-19T10:50:02Z",
+    "issue": 720,
+    "user": "gamecyborg"
+  },
+  {
+    "assoc": "NONE",
+    "created_at": "2026-09-20T09:07:00Z",
+    "issue": 701,
+    "user": "digital-idiot"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "No, fosswallet currently does not support svg icons. Feel free to open a separate feature request for that :)",
+    "created_at": "2026-09-20T10:06:01Z",
+    "issue": 701,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "Hi, thanks for the report. Yes, you're right. If a pass does not define a time range for the relevantDate, FossWallet falls back to using the expirationDate as end of the event.\n\nIf you have a better suggestion on how to handle such cases, I would love to change this!",
+    "created_at": "2026-09-22T18:08:58Z",
+    "issue": 748,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "NONE",
+    "created_at": "2026-09-22T20:21:24Z",
+    "issue": 748,
+    "user": "edent"
+  },
+  {
+    "assoc": "CONTRIBUTOR",
+    "created_at": "2026-09-22T20:25:56Z",
+    "issue": 748,
+    "user": "JSchmerling"
+  },
+  {
+    "assoc": "NONE",
+    "created_at": "2026-09-22T20:31:17Z",
+    "issue": 748,
+    "user": "edent"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "The calendar times don't come from fields. There are separate timestamps for these, `relevantDate` and `expirationDate`, as these are the only stabdardized date arrays in the standard",
+    "created_at": "2026-09-22T20:51:38Z",
+    "issue": 748,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "NONE",
+    "created_at": "2026-09-28T03:21:14Z",
+    "issue": 411,
+    "user": "LeLawnGames"
+  },
+  {
+    "assoc": "CONTRIBUTOR",
+    "created_at": "2026-09-28T19:38:34Z",
+    "issue": 728,
+    "user": "nielstron"
+  },
+  {
+    "assoc": "CONTRIBUTOR",
+    "created_at": "2026-09-29T06:47:04Z",
+    "issue": 723,
+    "user": "nielstron"
+  },
+  {
+    "assoc": "CONTRIBUTOR",
+    "created_at": "2026-09-29T13:45:00Z",
+    "issue": 735,
+    "user": "JSchmerling"
+  },
+  {
+    "assoc": "NONE",
+    "created_at": "2026-09-29T23:07:37Z",
+    "issue": 728,
+    "user": "tom-m"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "Hi, thank you very much for the contribution!\r\nI've resolved some minor issues and merge conflicts on #763 ",
+    "created_at": "2026-10-04T11:54:56Z",
+    "issue": 758,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "Thanks, looks good!",
+    "created_at": "2026-10-04T12:03:34Z",
+    "issue": 756,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "Should be done by merging #756 ",
+    "created_at": "2026-10-04T12:05:55Z",
+    "issue": 755,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "Subsumed by #764 ",
+    "created_at": "2026-10-04T13:10:55Z",
+    "issue": 735,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "Closed by #756 ",
+    "created_at": "2026-10-04T13:34:30Z",
+    "issue": 754,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "I think we should add all detected barcodes to the created pass, I just did not came around to actually implement that then",
+    "created_at": "2026-10-04T14:13:14Z",
+    "issue": 766,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "NONE",
+    "created_at": "2026-10-26T00:38:38Z",
+    "issue": 542,
+    "user": "hermann-san"
+  },
+  {
+    "assoc": "NONE",
+    "created_at": "2026-10-27T07:08:25Z",
+    "issue": 720,
+    "user": "lolalalol"
+  },
+  {
+    "assoc": "NONE",
+    "created_at": "2026-11-04T10:28:52Z",
+    "issue": 767,
+    "user": "2br-2b"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "Hi, thanks for the heads-up. I'll have a look at this :)",
+    "created_at": "2026-11-07T10:19:45Z",
+    "issue": 789,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "Hi, thanks for the PR!\r\nI rebased onto latest main and updated your changes to the latest changes in the import flow from main.\r\n\r\nLooks good to me, and let's get this merged! :)",
+    "created_at": "2026-11-07T11:57:26Z",
+    "issue": 757,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "Hi, thanks for the PR. This has been already implemented by #757 ",
+    "created_at": "2026-11-07T12:00:07Z",
+    "issue": 779,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "This is not the correct approach to dealing with RTL, Android already does it for us properly, without any custom logic.\r\n\r\nIf you've seen an ordering problem in production, please open an issue with a screenshot of the wrong text. Thanks!",
+    "created_at": "2026-11-07T18:18:44Z",
+    "issue": 676,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "Hi, thanks for the PR!\n\nI've rebased it onto current main.\n\nWhile testing I found the multi select flow shared between passes, images and pdfs to not work well in all cases, which is why I reverted it to the old one (so only passes can be imported, the rest goes through the camera flow).\n\nTo support multiselect in the file picker, a more complicated implementation would be needed, because choosing multiple images is confusing without it, but I don't want to maintain such an implementation for the time being.",
+    "created_at": "2026-11-08T15:13:48Z",
+    "issue": 775,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "Implemented by #775 except 1, which is out of scope for now",
+    "created_at": "2026-11-08T15:14:28Z",
+    "issue": 767,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "The app now allows selecting the wanted code via the flow implemented in #775 ",
+    "created_at": "2026-11-08T15:15:03Z",
+    "issue": 766,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "Hi, thanks for the request. Adding a nextcloud integration or repeating backup tasks is out of scope of the project for the time being.\nYou could consider using Seedvault for backups, though, last time I checked it supported Nextcloud and Fosswallet is supported by it (via android's built in backup mechanism).",
+    "created_at": "2026-11-08T15:17:39Z",
+    "issue": 788,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "Hi, the seat assignment is read if contained in the barcode already. Gate and boarding groups are not contained in BCBP codes, therefore we can't show them.\nIf your airline offers a pkpass file themselves, you can use that one to get all the information.",
+    "created_at": "2026-11-08T15:20:38Z",
+    "issue": 783,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "I'll close this as stale for now, feel free to re-open once additional information is available",
+    "created_at": "2026-11-08T15:21:33Z",
+    "issue": 680,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "This has been fixed by #605 some time ago",
+    "created_at": "2026-11-08T15:23:57Z",
+    "issue": 591,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "NONE",
+    "created_at": "2026-11-08T23:21:52Z",
+    "issue": 742,
+    "user": "joserebelo"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "Hi, this sounds like #710 again, that was a Fairphone issue. Do the steps listed there solve the problem?",
+    "created_at": "2026-11-23T16:17:12Z",
+    "issue": 818,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "NONE",
+    "created_at": "2026-11-23T21:34:59Z",
+    "issue": 818,
+    "user": "Dornteufel1"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "No worries, just glad it's resolved :)",
+    "created_at": "2026-11-23T21:42:33Z",
+    "issue": 818,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "NONE",
+    "created_at": "2026-11-26T10:09:32Z",
+    "issue": 820,
+    "user": "joergi"
+  },
+  {
+    "assoc": "CONTRIBUTOR",
+    "created_at": "2026-12-02T10:07:06Z",
+    "issue": 819,
+    "user": "dependabot[bot]"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "Hi, could you possibly send me the ticket (possibly anonymized, as long as the crash still occurs) via email to [maintainer email redacted]?",
+    "created_at": "2026-12-05T08:41:34Z",
+    "issue": 823,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "NONE",
+    "created_at": "2026-12-05T09:10:18Z",
+    "issue": 823,
+    "user": "kaib1973"
+  },
+  {
+    "assoc": "OWNER",
+    "body": "Depends on the Android you're on. Some OSes (like GrapheneOS) allow you to show the app's log in app settings, others don't without attaching to a pc via debugging sadly...",
+    "created_at": "2026-12-05T09:13:44Z",
+    "issue": 823,
+    "user": "SeineEloquenz"
+  },
+  {
+    "assoc": "NONE",
+    "created_at": "2026-12-05T11:39:20Z",
+    "issue": 823,
+    "user": "kaib1973"
+  },
+  {
+    "assoc": "NONE",
+    "created_at": "2026-12-05T11:45:09Z",
+    "issue": 823,
+    "user": "kaib1973"
+  }
+]

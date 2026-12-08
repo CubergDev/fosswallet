@@ -1,0 +1,701 @@
+f41887e 2026-12-02 dependabot[bot] | Bump nixpkgs from `2786a2a` to `78cc855` in the inputs group (#821)
+80d2cfb 2026-11-25 dependabot[bot] | Bump nixpkgs (#816)
+a2f55cd 2026-11-18 dependabot[bot] | Bump the kotlin group with 4 updates (#817)
+07665fd 2026-11-11 dependabot[bot] | Bump the kotlin group with 4 updates (#815)
+5d7582c 2026-11-11 dependabot[bot] | Bump nixpkgs from `1c89083` to `f9a75f4` in the inputs group (#814)
+5cf7220 2026-11-08 Alexander Linder | Bump compose-kit to v0.6.0 (#813)
+bd34674 2026-11-08 Alexander Linder | Replace OkHttp with Ktor (#812)
+b3841a4 2026-11-08 Alexander Linder | Render barcodes without ECI segments and upgrade zxing to 3.5.4 (#811)
+c187c57 2026-11-08 Alexander Linder | Migrate to Room 3 (#810)
+bbb70e7 2026-11-08 Alexander Linder | Upgrade Coil to 3 (#809)
+8f5bf72 2026-11-08 Alexander Linder | Migrate to Navigation 3 (#808)
+c3cbc9b 2026-11-08 Alexander Linder | Bump version to v0.52.0
+f27623c 2026-11-08 Alexander Linder | Use the slide transition for predictive back navigation (#807)
+84b5b83 2026-11-08 Niels Mündler-Sasahara | Overhaul of the image picker (#775)
+c6ebd95 2026-11-08 Alexander Linder | Remove semantics (#806)
+960e300 2026-11-08 Alexander Linder | Build calendar entries from semantic tags (#805)
+2aeb029 2026-11-08 Alexander Linder | Add semantics based auto-archiving (#804)
+5a45322 2026-11-08 Alexander Linder | Show pass action links in the pass view (#802)
+1f19762 2026-11-08 Alexander Linder | Skip the text classifier for fields without data detectors (#803)
+c9fdf92 2026-11-08 Alexander Linder | Handle voided passes (#801)
+edb3985 2026-11-08 Alexander Linder | Split event ticket auxiliary fields into rows (#799)
+c388f94 2026-11-08 Alexander Linder | Show additionalInfoFields in the pass view (#800)
+6ff0081 2026-11-08 Alexander Linder | Handle field alignment from a pass (#798)
+dfe47f0 2026-11-08 Alexander Linder | Pass data model (#797)
+bc8b278 2026-11-08 Alexander Linder | Support localized pass images (#796)
+b7d4eac 2026-11-07 Alexander Linder | Fall back to eventLogoText if logoText is missing (#795)
+1740768 2026-11-07 Alexander Linder | Format numeric fields according to numberStyle (#793)
+f72c257 2026-11-07 Alexander Linder | Format currency fields with the locale's currency conventions (#794)
+3e9fc58 2026-11-07 Alexander Linder | Localize organizationName and logoText (#792)
+c53d615 2026-11-07 Alexander Linder | Map Apple's PKBarcodeFormatI2of5 to ITF (#791)
+5699b03 2026-11-07 seb1220 | Defer WorkManager initialization until its first use (#752)
+1a04453 2026-11-07 Niels Mündler-Sasahara | Preserve supported barcode formats and warn before QR fallback (#757)
+8e46a70 2026-11-07 Alexander Linder | Content provider notify (#790)
+e88fd31 2026-11-07 dependabot[bot] | Bump the kotlin group with 3 updates (#786)
+7d3df51 2026-11-04 dependabot[bot] | Bump nixpkgs from `3ec6363` to `1c89083` in the inputs group (#787)
+5524f1d 2026-10-28 dependabot[bot] | Bump the kotlin group with 17 updates (#784)
+58b7203 2026-10-28 dependabot[bot] | Bump nixpkgs from `fe13242` to `3ec6363` in the inputs group (#785)
+e8905b2 2026-10-21 dependabot[bot] | Bump nixpkgs from `6510408` to `fe13242` in the inputs group (#782)
+1a4cf70 2026-10-21 dependabot[bot] | Bump the kotlin group with 4 updates (#781)
+8fbabf3 2026-10-14 dependabot[bot] | Bump the kotlin group with 3 updates (#778)
+44718f8 2026-10-14 dependabot[bot] | Bump nixpkgs from `c59305b` to `6510408` in the inputs group (#777)
+04d449f 2026-10-10 Alexander Linder | Bump version to v0.51.0
+ae82b78 2026-10-10 Weblate (bot) | Translated using Weblate (#745)
+0a27b79 2026-10-10 seb1220 | Fix quick settings tile appearing greyed out and unresponsive (#751)
+061a71e 2026-10-07 dependabot[bot] | Bump nixpkgs from `e158d9e` to `c59305b` in the inputs group (#774)
+5220468 2026-10-05 Alexander Linder | Keep the create pass form in a SavedStateHandle backed ViewModel (#773)
+3b3aadc 2026-10-04 Alexander Linder | Keep create pass form in ViewModel (#772)
+2fb5930 2026-10-04 Alexander Linder | Import passes through one ViewModel flow instead of the Loader showing toasts (#771)
+38fd156 2026-10-04 Alexander Linder | Return scan results through a typed ActivityResultContract (#770)
+13d26e2 2026-10-04 Alexander Linder | Use typed routes for all navigation (#769)
+37a756c 2026-10-04 Alexander Linder | Keep the raw bytes of scanned barcodes (#768)
+5a28836 2026-10-04 Alexander Linder | Improve PassbookApi spec compliance (#705)
+b7d325c 2026-10-04 Alexander Linder | Show last updated date on updatable passes (#765)
+e49c453 2026-10-04 Alexander Linder | Show missing calendar and map app errors in the screen's snackbar host (#764)
+a291f04 2026-10-04 Niels Mündler-Sasahara | Refactor/typed barcode navigation (#756)
+d314d10 2026-10-04 Alexander Linder | Allow swiping between fullscreen barcodes (#763)
+878a924 2026-10-04 Alexander Linder | Add option to only increase brightness in fullscreen barcode view (#762)
+b161549 2026-10-04 Alexander Linder | Allow SVG files as custom pass images (#761)
+1327299 2026-09-30 dependabot[bot] | Bump the kotlin group with 2 updates (#760)
+7f362a1 2026-09-30 dependabot[bot] | Bump nixpkgs from `20b1ddd` to `e158d9e` in the inputs group (#759)
+4a55513 2026-09-28 Niels Mündler-Sasahara | Bump BCBPParser to 0.2.1 (#753)
+be40494 2026-09-23 dependabot[bot] | Bump com.github.skydoves:colorpicker-compose in the kotlin group (#750)
+be3ebd7 2026-09-23 dependabot[bot] | Bump nixpkgs from `eaad089` to `20b1ddd` in the inputs group (#749)
+8d474a5 2026-09-17 Alexander Linder | Bump version to v0.50.0
+f03a64c 2026-09-17 Alexander Linder | Add additional share targets (#744)
+7347288 2026-09-17 Weblate (bot) | Added translation using Weblate (Icelandic) (#708)
+255a0c4 2026-09-16 dependabot[bot] | Bump the kotlin group with 3 updates (#741)
+0414e3d 2026-09-16 dependabot[bot] | Bump nixpkgs from `c043004` to `eaad089` in the inputs group (#740)
+cca3dda 2026-09-09 dependabot[bot] | Bump nixpkgs from `83199d0` to `c043004` in the inputs group (#737)
+45932f0 2026-09-09 dependabot[bot] | Bump org.jetbrains.kotlinx:kotlinx-coroutines-test in the kotlin group (#736)
+5375ba6 2026-09-08 Alexander Linder | Use roboelectric auto archiving test (#734)
+2cac95f 2026-09-02 dependabot[bot] | Bump nixpkgs from `2c423e0` to `83199d0` in the inputs group (#731)
+fcda067 2026-09-02 dependabot[bot] | Bump the kotlin group with 4 updates (#730)
+7146c18 2026-09-02 dependabot[bot] | Bump actions/setup-java from 5 to 6 in the actions group (#729)
+7e3db8a 2026-08-26 dependabot[bot] | Bump nixpkgs from `0ae2bc1` to `2c423e0` in the inputs group (#727)
+0d113af 2026-08-26 dependabot[bot] | Bump the kotlin group with 6 updates (#726)
+093bcb7 2026-08-19 dependabot[bot] | Bump nixpkgs from `2fcb964` to `0e251e2` in the inputs group (#722)
+26dfe7c 2026-08-19 dependabot[bot] | Bump org.json:json from 20260719 to 20260814 in the kotlin group (#721)
+c36b823 2026-08-16 Alexander Linder | Enable cachix push
+9842580 2026-08-12 dependabot[bot] | Bump the kotlin group with 2 updates (#716)
+29e4423 2026-08-12 dependabot[bot] | Bump nixpkgs from `e72e4f2` to `f13ff45` in the inputs group (#717)
+3dd5122 2026-08-10 Alexander Linder | Fix brightness on swiping passes (#715)
+63d46e5 2026-08-07 Alexander Linder | Refactor shortcut logic (#711)
+caa514b 2026-08-07 Alexander Linder | Localize barcode alt texts (#707)
+05e63d3 2026-08-05 Alexander Linder | Allow user certs (#706)
+246df46 2026-08-05 dependabot[bot] | Bump nixpkgs from `624af66` to `148bab9` in the inputs group (#704)
+c5e7e85 2026-08-05 dependabot[bot] | Bump gradle/actions from 4 to 6 in the actions group (#703)
+255ce14 2026-08-04 Alexander Linder | Use shared release workflow
+2a524dd 2026-08-01 Alexander Linder | Bump version to v0.49.1
+5133e60 2026-08-01 Alexander Linder | Harden localization loading (#698)
+9357fa1 2026-08-01 Alexander Linder | Bump version to v0.49.0
+c015fc0 2026-08-01 Alexander Linder | Improve performance (#697)
+a8d75fd 2026-08-01 Alexander Linder | Migrate from deprecated validation action (#696)
+d1c2008 2026-08-01 Weblate (bot) | Translated using Weblate (#693)
+940e56b 2026-08-01 scauloste | Improve the shape and the primaries of a pass card (#677)
+671b413 2026-08-01 Alexander Linder | Build in offline mode for about libraries
+a22ac49 2026-07-30 Alexander Linder | Bump version to v0.48.2
+2dfea60 2026-07-30 Alexander Linder | Update dependencies
+d652b8a 2026-07-30 Weblate (bot) | Translated using Weblate (#691)
+d38441b 2026-07-30 Alexander Linder | Fix time printing (#692)
+068f37f 2026-07-29 Alexander Linder | Use compose-kit about (#688)
+9a94b6b 2026-07-29 Alexander Linder | Bump version to v0.48.1
+04f9246 2026-07-29 Alexander Linder | Update dependencies
+95e57bd 2026-07-29 Weblate (bot) | Translated using Weblate (#675)
+6d0f949 2026-07-29 Alexander Linder | Refactor time handling (#684)
+d3881e1 2026-07-29 dependabot[bot] | Bump nixpkgs from `241313f` to `624af66` in the inputs group (#687)
+b65874b 2026-07-29 dependabot[bot] | Bump the kotlin group with 2 updates (#686)
+49db2d0 2026-07-26 Alexander Linder | Replace hand-rolled strings parser with dd-plist (#685)
+9e3b4f6 2026-07-25 Alexander Linder | Fix linkify breaking localization keys
+3f79852 2026-07-22 dependabot[bot] | Bump nixpkgs from `18b9261` to `241313f` in the inputs group (#683)
+5002891 2026-07-22 dependabot[bot] | Bump the kotlin group with 5 updates (#682)
+db8df2e 2026-07-15 dependabot[bot] | Bump nixpkgs from `d407951` to `18b9261` in the inputs group (#678)
+e929d11 2026-07-15 dependabot[bot] | Bump the kotlin group with 2 updates (#679)
+6a63329 2026-07-13 Alexander Linder | Fix local build
+530c6e7 2026-07-13 Alexander Linder | Bump version to v0.48.0
+71e9a53 2026-07-13 Alexander Linder | Revert "Declutter the main screen (#628)"
+f99fa67 2026-07-13 Alexander Linder | Revert "Fix merge artifact"
+8541306 2026-07-13 Weblate (bot) | Translated using Weblate (#661)
+ad3dc1f 2026-07-13 JSchmerling | Spruce up insert function (#649)
+ec3ff4a 2026-07-13 JSchmerling | Replace SubmittableInputField by SettingsTextField (#644)
+a662018 2026-07-13 JSchmerling | Toast when a pass has been imported and auto-archived (#645)
+6dfeb84 2026-07-12 Alexander Linder | Migrate back to jitpack dependency
+ea15961 2026-07-12 Simon McCabe | Make pass bundle export/import honest and resilient (#668)
+31a9d48 2026-07-12 Alexander Linder | Fix deprecated usage
+39e1c96 2026-07-12 Alexander Linder | Fix merge artifact
+809795d 2026-07-12 JSchmerling | Declutter the main screen (#628)
+3eba0fb 2026-07-08 Alexander Linder | Use dependabot groups
+00a733d 2026-07-08 dependabot[bot] | Bump nixpkgs from `b5aa0fb` to `d407951` (#674)
+f7bff0b 2026-07-08 dependabot[bot] | Bump hiltAndroid from 2.60 to 2.60.1 (#672)
+542c6ef 2026-07-08 dependabot[bot] | Bump io.github.zxing-cpp:android from 3.0.2 to 3.1.0 (#673)
+3b835c1 2026-07-05 Alexander Linder | Update compose-kit to v0.4.0
+3272d0b 2026-07-05 JSchmerling | Move the code from UpdateButton to ComposeKit (#660)
+128292e 2026-07-02 scauloste | Fix vertical alignment of the pass in the pass screen (#664)
+85a8aa3 2026-07-02 scauloste | Save the background image when importing a pass (#663)
+1570c85 2026-06-30 dependabot[bot] | Bump gradle-wrapper from 9.5.1 to 9.6.1 (#658)
+49691b9 2026-06-30 dependabot[bot] | Bump hiltAndroid from 2.59.2 to 2.60 (#655)
+ffd1101 2026-06-30 Alexander Linder | Bump compose-kit to 0.3.0
+ed8ad06 2026-06-30 Alexander Linder | Update dependencies
+5592b2a 2026-06-30 Alexander Linder | Auto merge dependabot prs
+f69388a 2026-06-30 Alexander Linder | Add dev shell (#654)
+1d51dc4 2026-06-30 Alexander Linder | Bump version to v0.47.2
+6da7e86 2026-06-30 Alexander Linder | Only show pager indicator if there are multiple passes
+53f90bb 2026-06-30 Alexander Linder | Fix empty pass view when pass is ungrouped (#653)
+eae8ecc 2026-06-29 Alexander Linder | Bump version to v0.47.1
+e7a9558 2026-06-29 Alexander Linder | Remove extraneous translation string
+baabc9d 2026-06-29 Alexander Linder | Bump version to v0.47.0
+567e937 2026-06-29 Alexander Linder | Add swiping between grouped passes (#650)
+7eb5d94 2026-06-29 Weblate (bot) | Translated using Weblate (#623)
+a176f57 2026-06-22 dependabot[bot] | Bump actions/checkout from 6 to 7 (#648)
+dd916dd 2026-06-21 Alexander Linder | Add encoding to barcode hash
+c857122 2026-06-21 Alexander Linder | Remove pass log output
+5053f57 2026-06-21 Alexander Linder | Improve PassbookApi
+17f8389 2026-06-21 Alexander Linder | Inline MessageDigest
+857f4ff 2026-06-21 Alexander Linder | Update compose-kit
+386e08e 2026-06-21 Alexander Linder | Use extracted compose kit composables
+677af6c 2026-06-21 Alexander Linder | Align env variable for local compose-kit dep
+3514813 2026-06-20 Alexander Linder | Update compose-kit dependency config
+79ed144 2026-06-16 Alexander Linder | Update compose-kit
+dae823b 2026-06-16 Alexander Linder | Update dependencies
+972ed9e 2026-06-16 Alexander Linder | Initial support for pdf shares (#647)
+dba3a43 2026-06-10 Alexander Linder | Use compose-kit library (#646)
+16669a3 2026-05-26 soshial | show frequent flyer number for boardpasses (#626)
+dacd97c 2026-05-24 Alexander Linder | Bump version to v0.46.1
+0aff378 2026-05-24 Weblate (bot) | Translated using Weblate (#618)
+90d38f4 2026-05-24 Alexander Linder | Add harder trying options to barcode reader (#621)
+105b08b 2026-05-22 Alexander Linder | Bump version to v0.46.0
+3a5a6ba 2026-05-22 Alexander Linder | Update dependencies
+8360e64 2026-05-22 Alexander Linder | Display label colors (#617)
+c128944 2026-05-22 Weblate (bot) | Translated using Weblate (#611)
+85579d7 2026-05-22 scauloste | Improve the barcode composable and the size of the barcode for better readability (#612)
+0cd0900 2026-05-22 Alexander Linder | Support dashed locale codes (#616)
+f9f928c 2026-05-22 JSchmerling | Extend the linkify function (#552)
+d451d06 2026-05-22 soshial | Move some fields to "Back fields" (#606)
+01c6ff6 2026-05-21 scauloste | Use the smallest possible size of the barcode for the legacy representation check (#589)
+95171d9 2026-05-21 Alexander Linder | Fix back navigation from scan view (#615)
+957e3da 2026-05-21 Alexander Linder | Show date on short pass card (#607)
+a7e0d98 2026-05-21 Niels Mündler | Bump BCBParser dependency (#613)
+677ea12 2026-05-17 Alexander Linder | Bump version to v0.45.1
+c990851 2026-05-17 Weblate (bot) | Translated using Weblate (#600)
+e332633 2026-05-17 scauloste | Improve the icons of the different types of a boarding pass (#601)
+4c11315 2026-05-17 scauloste | Use foreground color if label color does not exist (#602)
+0f8fef8 2026-05-17 Alexander Linder | Fix auto archiver logic (#605)
+964d3d5 2026-05-13 Alexander Linder | Bump version to v0.45.0
+9e0fbda 2026-05-13 Alexander Linder | Change background tint and padding
+6ed3af8 2026-05-13 Alexander Linder | Update gradle wrapper
+2f9dd7f 2026-05-13 Alexander Linder | Enable resource shrinking
+86855d5 2026-05-13 Alexander Linder | Update target sdk to 37
+89cb38d 2026-05-13 Alexander Linder | Update dependencies
+03e76e8 2026-05-13 Alexander Linder | Update AGP to 9.2.1
+357a227 2026-05-13 Alexander Linder | Remove when-guard compiler option
+42dab60 2026-05-13 Weblate (bot) | Translated using Weblate (#583)
+c38efb0 2026-05-05 scauloste | Fix auto archive test (#598)
+3ae1c25 2026-05-05 Alexander Linder | Clarify sort naming (#597)
+8d6a568 2026-05-05 Alexander Linder | Update gradle wrapper
+3f27e76 2026-05-05 Alexander Linder | Update dependencies
+438d9af 2026-05-05 Alexander Linder | Simplify SwipeToDismiss
+749f0af 2026-05-05 Alexander Linder | Implement attachment support (#590)
+807621a 2026-05-05 JSchmerling | Color swipe to delete icon red (#554)
+ad37eb7 2026-05-05 JSchmerling | Add focus handling to FilterBar component (#586)
+63f5aa0 2026-04-26 Alexander Linder | Update dependencies
+9b622d1 2026-04-19 Weblate (bot) | Translated using Weblate (#582)
+8003a9f 2026-04-17 Alexander Linder | Bump version to v0.44.0
+4ca7d75 2026-04-17 Alexander Linder | Update dependencies
+eef147a 2026-04-17 Weblate (bot) | Translated using Weblate (#564)
+1427f6b 2026-04-17 Alexander Linder | Add bcbp importer (#580)
+6c2b94b 2026-04-17 Alexander Linder | Open url from scanned qr code (#579)
+6193dfd 2026-04-17 Alexander Linder | Factor out scanning view from create view (#578)
+c33ef58 2026-04-16 Alexander Linder | Factor out mutable pass metadata from Pass entity (#569)
+0ca694d 2026-04-16 Alexander Linder | Update AGP to 9.1.1
+55aa62e 2026-04-16 Alexander Linder | Use logoText instead of custom primary for name of manually created pass (#575)
+b3d5c3b 2026-04-14 Alexander Linder | Bump version to v0.43.0
+01d758a 2026-04-14 Alexander Linder | Implement catima compatible content provider (#567)
+e3e993a 2026-04-14 Alexander Linder | Bump version to v0.42.4
+7481258 2026-04-14 Alexander Linder | Deselect passes in wallet view on back gesture in (#573)
+0e6bcef 2026-04-13 dependabot[bot] | Bump softprops/action-gh-release from 2 to 3 (#570)
+6acebd6 2026-04-12 Alexander Linder | Bump version to v0.42.3
+0e8f202 2026-04-12 Alexander Linder | Fix  expired cards are archived and not easily found" (#568)
+3e502f2 2026-04-10 Alexander Linder | Move modifier
+bf88140 2026-04-10 Alexander Linder | Fix wrong refactor
+e68d300 2026-04-10 Alexander Linder | Encode url on io dispatcher
+a4f94b5 2026-04-10 Alexander Linder | Use ktx extension function
+c2792f6 2026-04-10 Alexander Linder | Fix flow operators outside of remember
+8f1c613 2026-04-10 Alexander Linder | Remove screenOrientation tag from Manifest
+d779481 2026-04-10 Alexander Linder | Fix non primitive stateOf
+f15fc22 2026-04-10 Alexander Linder | Update gradle wrapper
+3625a72 2026-04-10 Alexander Linder | Update dependencies
+76123fd 2026-04-10 Alexander Linder | Bump version to v0.42.2
+43b73a3 2026-04-10 Alexander Linder | Add warning about non-exportability of created passes (#563)
+fb6c672 2026-04-10 Alexander Linder | Add link to barcode formats to create view (#562)
+7f1e1d8 2026-04-09 Alexander Linder | Bump version to v0.42.1
+2a3d721 2026-04-09 Alexander Linder | Show warning on broken barcode instead of crashing (#561)
+aface30 2026-04-09 Alexander Linder | Bump version to v0.42.0
+c92fc86 2026-04-09 Alexander Linder | Add Ktlint (#556)
+e24e3bc 2026-04-09 Weblate (bot) | Translated using Weblate (#534)
+b825896 2026-04-09 Alexander Linder | Rename the boarding primary
+c023973 2026-04-09 Pavel | Use adaptive icons for shortcuts (#551)
+f298c55 2026-04-09 scauloste | Improve layout of pass fields and rows (#540)
+c0c6110 2026-04-09 JSchmerling | Launch coroutines from the viewmodel (#536)
+7c6bd1f 2026-04-05 Julian Feder | Fix time zone handling in pretty printing of dates (#539)
+9668589 2026-04-02 Alexander Linder | Simplify CONTRIBUTING.md
+7da5ffe 2026-04-02 Alexander Linder | Update CONTRIBUTING.md
+cdf5391 2026-03-30 dependabot[bot] | Bump gradle/actions from 5 to 6 (#550)
+d3dd40e 2026-03-28 Alexander Linder | Add keepandroidopen banner to README
+180ee80 2026-03-26 Alexander Linder | Create CONTRIBUTING.md
+74e4582 2026-03-25 scauloste | Make entire settings switch toggleable (#544)
+e42e0ee 2026-03-23 scauloste | Remove double click event of ShortPassCard because this causes an additional delay when opening the pass (#543)
+8fea237 2026-03-13 Alexander Linder | Bump version to v0.41.1
+b4c4587 2026-03-13 Alexander Linder | Update gradle wrapper
+8737404 2026-03-13 Alexander Linder | Update AGP to 9.1.0
+5595dc3 2026-03-13 Weblate (bot) | Translated using Weblate (#530)
+a03a67a 2026-03-12 Alexander Linder | Bump version to v0.41.0
+b461aea 2026-03-12 Alexander Linder | Update dependencies
+c2f8eee 2026-03-12 Alexander Linder | Fix crashes in new scanner
+fc3505a 2026-03-09 Niels Mündler | Migrate scanner flow to zxing-cpp with CameraX (#515)
+e536074 2026-03-05 Alexander Linder | Bump version to v0.40.2
+62bff21 2026-03-05 Weblate (bot) | Translated using Weblate (#521)
+b6201c7 2026-03-05 Alexander Linder | Add delete confirmation dialog to pass view (#529)
+5bbea17 2026-03-05 JSchmerling | Add archive as noun (#526)
+db5e6d0 2026-03-02 dependabot[bot] | Bump actions/download-artifact from 7 to 8 (#523)
+f99269b 2026-03-02 dependabot[bot] | Bump actions/upload-artifact from 6 to 7 (#522)
+f19c21e 2026-03-01 Alexander Linder | Bump version to v0.40.1
+e20578f 2026-03-01 Weblate (bot) | Translated using Weblate (#519)
+bec76c0 2026-03-01 JSchmerling | Fix crash when unarchiving in pass view (#520)
+2919234 2026-03-01 Alexander Linder | Add missing plugin to project wide gradle build config
+33ae719 2026-02-28 Alexander Linder | Bump version to v0.40.0
+4f98473 2026-02-28 Alexander Linder | Update dependencies
+997ef9f 2026-02-28 Niels Mündler | Rewire select, delete, archive (#517)
+21d4ee3 2026-02-28 Alexander Linder | Fix translation
+62b055d 2026-02-28 Weblate (bot) | Translated using Weblate (#510)
+02ede50 2026-02-28 Niels Mündler | Auto-archive expired passes (#518)
+0f783a2 2026-02-26 Niels Mündler | Image sharing (#514)
+cfac219 2026-02-26 Niels Mündler | Rework the pass addition flow (#511)
+30557dc 2026-02-25 JSchmerling | Update WalletScaffold.kt (#490)
+da00df2 2026-02-25 Alexander Linder | Fix time formatting (#508)
+ea9f39c 2026-02-24 JSchmerling | Add archive icon to the 3 dot menu (#507)
+8192552 2026-02-23 Weblate (bot) | Translated using Weblate (#509)
+cf176d5 2026-02-21 JSchmerling | Add settings button to archive screen (#506)
+b2efe82 2026-02-21 Weblate (bot) | Translated using Weblate (#501)
+cf24bb7 2026-02-20 JSchmerling | Linkify URLs (#485)
+747c0ed 2026-02-15 Alexander Linder | Split off PassViewModel from WalletViewModel
+1f60424 2026-02-15 Weblate (bot) | Translated using Weblate (#499)
+d72ff47 2026-02-13 Alexander Linder | Restrict width in pass view depending on dimensionality
+3b98498 2026-02-13 Alexander Linder | Add navigation bars padding to create view
+9f0ca74 2026-02-13 Alexander Linder | Reorder create view
+9f37bba 2026-02-13 Alexander Linder | Minor cleanups
+20296cb 2026-02-13 Alexander Linder | Replace context#getString with resources#getString
+dc58fb4 2026-02-13 Niels Mündler | Extend the create pass view with additional fields (#496)
+efe4b10 2026-02-13 Alexander Linder | Migrate to new AGP 9 project structure
+abbbe0d 2026-02-13 Niels Mündler | Add multi-barcode wallet display (#498)
+d6cb1a6 2026-02-12 Alexander Linder | Use debug test in job
+1a52131 2026-02-12 Alexander Linder | Bump version to v0.39.0
+014bf18 2026-02-12 Alexander Linder | Update dependencies
+bd5fd92 2026-02-12 Alexander Linder | Update gradle wrapper
+76fc33f 2026-02-12 Alexander Linder | Update AGP to v9.0.0
+dd3dcc3 2026-02-12 Alexander Linder | Make sort option persistent (#495)
+a681faf 2026-02-12 Weblate (bot) | Translated using Weblate (#483)
+658eb7a 2026-02-09 JSchmerling | Replace deprecated functions (#474)
+f9f2ca7 2026-02-09 JSchmerling | Spruce up extension functions (#488)
+e9eeb0a 2026-02-04 JSchmerling | Update WebviewView.kt (#489)
+e115187 2026-02-04 JSchmerling | Update SettingsView.kt (#487)
+b496247 2026-02-04 JSchmerling | Sprucing up the “Verification Info” section (#484)
+438917f 2026-01-26 Weblate (bot) | Translated using Weblate (#479)
+6a4f547 2026-01-24 JSchmerling | Spruce up SortOptions (#473)
+07a6a41 2026-01-24 JSchmerling | Replace the Log output with a snackbar (#477)
+cdaeae5 2026-01-24 Weblate (bot) | Translated using Weblate (#471)
+0c42b20 2026-01-24 JSchmerling | Remove the alpha channel from the hex code text + monospaced font (#472)
+8890577 2026-01-18 Alexander Linder | Bump version to v0.38.0
+fa42c8f 2026-01-18 Alexander Linder | Add qr code scanning from image to pass creator (#470)
+57932e7 2026-01-18 Alexander Linder | Fix increased brightness disappearing after leaving fullscreen barcode (#468)
+324f15d 2026-01-18 Weblate (bot) | Update translation files (#463)
+634665d 2026-01-18 Alexander Linder | Add additional supported barcodes (#467)
+f77831f 2026-01-17 Alexander Linder | Remove doubly escaped carriage returns as well (#466)
+2f24da3 2026-01-14 Weblate (bot) | Translated using Weblate (#462)
+73c7f1d 2026-01-10 Weblate (bot) | Translated using Weblate (#453)
+bcf7c8c 2026-01-07 JSchmerling | Clean up WalletScreen (#459)
+8b783ee 2026-01-06 Alexander Linder | Add color hex to tag creator (#458)
+da2a8ac 2026-01-06 JSchmerling | Update about screenshot (#456)
+0b0a65b 2026-01-05 Alexander Linder | Bump version to v0.37.0
+627246c 2026-01-05 Weblate (bot) | Translated using Weblate (#445)
+b5fe0ca 2026-01-05 Alexander Linder | Show toast with airport name on long click of airport code (#452)
+c23f7da 2026-01-05 Alexander Linder | Tolerate empty values in pass fields (#451)
+b1f4908 2026-01-04 Alexander Linder | Bump version to v0.36.0
+9d602d6 2026-01-04 Alexander Linder | Fix wallet icon not showing sometimes for empty wallets
+9686504 2026-01-04 Weblate (bot) | Translated using Weblate (#441)
+3ff4219 2026-01-04 Alexander Linder | Fix filter block disappearing when no passes are shown (#444)
+6b2a01c 2026-01-01 Weblate (bot) | Translated using Weblate (Catalan) (#440)
+721aeea 2025-12-31 Weblate (bot) | Translated using Weblate (German) (#439)
+0cbf0e7 2025-12-31 Alexander Linder | Add tags feature (#438)
+baa34dd 2025-12-27 Alexander Linder | Bump version to v0.35.3
+3d75b1c 2025-12-27 Weblate (bot) | Translated using Weblate (Czech) (#435)
+eeeae21 2025-12-27 scauloste | Fix barcode format when importing a pass (#436)
+58bb0db 2025-12-27 scauloste | Improve quick settings tile (#437)
+6cb291d 2025-12-25 Alexander Linder | Optimize build performance (#429)
+06e6482 2025-12-25 Alexander Linder | Add initial untranslated russian fastlane structure (#432)
+3cb994a 2025-12-25 Weblate (bot) | Translated using Weblate (Russian) (#431)
+9db93c0 2025-12-25 Alexander Linder | Bump version to v0.35.2
+bc2f3fd 2025-12-25 Weblate (bot) | Translated using Weblate (Swedish) (#426)
+eb6e966 2025-12-25 Alexander Linder | Fix crash on empty clipboard (#428)
+5a7872c 2025-12-23 Alexander Linder | Bump version to v0.35.1
+10cbf13 2025-12-23 Alexander Linder | Fix wallet view filter ignoring non-generic boarding pass types (#425)
+5c1fee8 2025-12-23 Alexander Linder | Improve build workflow performance
+ac67709 2025-12-23 Alexander Linder | Fix typo in release action
+a4d7a9c 2025-12-23 Alexander Linder | Split changelog and release note job
+f2f5b55 2025-12-23 Alexander Linder | Move release note preparing to single step
+dd310a2 2025-12-23 Alexander Linder | Use job output instead of step output
+f97f112 2025-12-23 Alexander Linder | Fix typo in changelog workflow
+12151ae 2025-12-23 Alexander Linder | Improve workflow log
+7383ec1 2025-12-23 Alexander Linder | Factor out play release note job
+8b32835 2025-12-22 Alexander Linder | Add missing checkout to changelog reader step
+5bae21c 2025-12-22 Alexander Linder | Bump version to v0.35.0
+83c0daf 2025-12-22 Alexander Linder | Update dependencies
+b62dd82 2025-12-22 Weblate (bot) | Translated using Weblate (German) (#423)
+76d01aa 2025-12-22 Alexander Linder | Add chips to filter wallet view by type (#422)
+a4e6fba 2025-12-22 Alexander Linder | Add icon/logo chooser to pass creator (#421)
+ed9332f 2025-12-22 scauloste | Fix scroll position of passes list (#419)
+1528f64 2025-12-22 Alexander Linder | Use surface variant for passes without colors (#420)
+bd9d73d 2025-12-22 Alexander Linder | Add changelog to github releases (#413)
+249d8d8 2025-12-22 Hosted Weblate | Translated using Weblate (Czech)
+1b5082d 2025-12-21 Alexander Linder | Bump version to v0.34.1
+d737554 2025-12-21 Hosted Weblate | Translated using Weblate (Italian)
+9811e33 2025-12-20 Hosted Weblate | Translated using Weblate (Estonian)
+f883855 2025-12-20 Alexander Linder | Add weblate link to about page (#410)
+9e1d2fa 2025-12-20 Alexander Linder | Improve barcode validation for created passes (#408)
+03e818f 2025-12-19 Weblate (bot) | Translations update from Hosted Weblate (#402)
+31e1081 2025-12-18 Alexander Linder | Bump version to v0.34.0
+d6950d4 2025-12-18 Alexander Linder | Update AGP to v8.13.2
+7ac9595 2025-12-18 Alexander Linder | Migrate relevant date to relevant dates (#404)
+ee20514 2025-12-18 pH-Valiu | Feature: Added support for relevantDates (startDate, endDate) attribute (#387)
+0e682b5 2025-12-18 Alexander Linder | Clean up full screen barcode (#399)
+c4c4c5d 2025-12-16 Weblate (bot) | Translations update from Hosted Weblate (#401)
+f7fb434 2025-12-16 Weblate (bot) | Translations update from Hosted Weblate (#400)
+b59d4f3 2025-12-16 JSchmerling | Long click on ShortPassCard shows the QR-code (#398)
+95ae332 2025-12-16 Airyzz | Group passes on import (#397)
+fd2b61c 2025-12-16 Airyzz | Trim trailing slash from web service urls (#396)
+15f901b 2025-12-16 Airyzz | Support importing multiple passes from webview (#395)
+abad9dc 2025-12-15 Weblate (bot) | Translations update from Hosted Weblate (#393)
+1061606 2025-12-15 dependabot[bot] | Bump actions/upload-artifact from 5 to 6 (#392)
+34f6114 2025-12-15 dependabot[bot] | Bump actions/download-artifact from 6 to 7 (#391)
+20d0931 2025-12-14 Weblate (bot) | Translations update from Hosted Weblate (#390)
+045a70a 2025-12-14 Weblate (bot) | Translations update from Hosted Weblate (#379)
+a69f2a8 2025-12-14 Alexander Linder | Webview for importing passes (#389)
+55db838 2025-12-14 Alexander Linder | Create Passes from existing codes (#388)
+59c1073 2025-12-13 JSchmerling | Simplify PassCard and ShortPassCard (#385)
+5cbf331 2025-12-10 JSchmerling | Update README (#381)
+abd6615 2025-12-10 JSchmerling | Add support for mime-type application/vnd.apple.pkpasses (#384)
+0a5e59b 2025-12-07 scauloste | Add support for attributedValue in pass field (#380)
+6e8d145 2025-12-05 Alexander Linder | Bump version to v0.33.0
+3c252c1 2025-12-05 Weblate (bot) | Translations update from Hosted Weblate (#372)
+c895f14 2025-12-05 Alexander Linder | Update dependencies
+378ff1c 2025-12-05 Alexander Linder | Fix comparators working on wrong type (#378)
+7194fd8 2025-12-05 Alexander Linder | Add sort options to readme (#377)
+b9a93be 2025-12-05 scauloste | Add parsing of hex color codes (#370)
+9c6d0d4 2025-11-24 dependabot[bot] | Bump actions/checkout from 5 to 6 (#373)
+3431a40 2025-11-23 Weblate (bot) | Translations update from Hosted Weblate (#366)
+3f3bf91 2025-11-17 Alexander Linder | Bump version to v0.32.0
+56f4599 2025-11-17 Alexander Linder | Upgrade gradle wrapper to 9.2.0
+f4e6baa 2025-11-17 Alexander Linder | Perform some minor clean ups
+65d6848 2025-11-17 Alexander Linder | Use new api for tooltip position
+d27712f 2025-11-17 Alexander Linder | Update dependencies
+6db91c2 2025-11-17 Alexander Linder | Update AGP to v8.13.1
+b6c0b8f 2025-11-17 Alexander Linder | Prevent updates from resetting pass settings (#365)
+2fb1059 2025-11-17 Alexander Linder | Render 1d barcodes wide (#364)
+f41c629 2025-11-13 Weblate (bot) | Translated using Weblate (French) (#361)
+eec8612 2025-11-11 Weblate (bot) | Translations update from Hosted Weblate (#359)
+91dd968 2025-11-09 Alexander Linder | Bump version to v0.31.0
+2ec33cb 2025-11-09 Alexander Linder | Remove different night background color
+ca5e883 2025-11-08 Weblate (bot) | Translations update from Hosted Weblate (#358)
+cb28ce7 2025-11-03 Weblate (bot) | Translations update from Hosted Weblate (#355)
+4474aaf 2025-11-02 Alexander Linder | Remove explicit spacing between calendar and location button
+dff6727 2025-11-02 Alexander Linder | Refactor passes flow to fix missing change events (#353)
+fce76bb 2025-11-02 Alexander Linder | Update gitignore
+c42268f 2025-11-02 Alexander Linder | Fix timezone handling (#350)
+aa23b99 2025-11-02 Alexander Linder | Fix change detection working on unlocalized pass (#352)
+339cf23 2025-11-01 Alexander Linder | Make find a transaction
+27f74c3 2025-11-01 JSchmerling | Add label to infiniteTransition in UpdateButton (#351)
+3231cd6 2025-10-31 Alexander Linder | Fix wrong dropdown menu item location
+62712f7 2025-10-30 Weblate (bot) | Translations update from Hosted Weblate (#346)
+b92bfa0 2025-10-30 Weblate (bot) | Translations update from Hosted Weblate (#345)
+dc4b1ce 2025-10-30 Weblate (bot) | Added translation using Weblate (Swedish) (#343)
+69b22d0 2025-10-29 JSchmerling | Add shortcut option to PassScreen dropdown menu (#338)
+d27c5f9 2025-10-29 Weblate (bot) | Translations update from Hosted Weblate (#342)
+13fbde5 2025-10-29 JSchmerling | Add Swedish translation for 'date' string (#341)
+cbe906b 2025-10-29 Weblate (bot) | Translations update from Hosted Weblate (#340)
+4f8e97d 2025-10-28 Weblate (bot) | Translations update from Hosted Weblate (#337)
+945be03 2025-10-27 Weblate (bot) | Translations update from Hosted Weblate (#336)
+1109afb 2025-10-27 JSchmerling | Clean up misc stuff (#334)
+136ecc3 2025-10-27 Alexander Linder | Fix crash on pass deletion from context menu
+62869fe 2025-10-27 Alexander Linder | Improve settings components look
+f1ad031 2025-10-27 dependabot[bot] | Bump actions/download-artifact from 5 to 6 (#335)
+62fbc49 2025-10-27 dependabot[bot] | Bump actions/upload-artifact from 4 to 5 (#333)
+badb030 2025-10-26 JSchmerling | dessociate -> dissociate (#332)
+29fbc0e 2025-10-25 Weblate (bot) | Translated using Weblate (Czech) (#331)
+742522f 2025-10-23 Weblate (bot) | Translations update from Hosted Weblate (#330)
+c21482e 2025-10-23 Alexander Linder | Bump version to v0.30.0
+440592d 2025-10-23 Alexander Linder | Update dependencies
+f02e55c 2025-10-23 Alexander Linder | Improve quick settings tile design (#329)
+5e8eb16 2025-10-23 Weblate (bot) | Translated using Weblate (Czech) (#327)
+0a911e0 2025-10-21 Alexander Linder |  Fix field content localizations (#326)
+8239b1e 2025-10-20 Alexander Linder | Bump version to v0.29.0
+59424cb 2025-10-20 Alexander Linder | Update dependencies
+e5bbbfe 2025-10-20 bluebrother | Add rounded box background to QR view (#321)
+3c0b1f0 2025-10-20 Alexander Linder | Add missing transaction annotations
+efc425b 2025-10-20 Weblate (bot) | Translations update from Hosted Weblate (#324)
+9fef534 2025-10-20 bluebrother | Restore full strip width (#323)
+492e672 2025-10-18 Alexander Linder | Implement timezone and relative time handling (#319)
+6f3228c 2025-10-18 Alexander Linder | Merge pull request #320 from JSchmerling/text
+9023df6 2025-10-18 JSchmerling | Update export section heading in SettingsView
+d88c328 2025-10-18 JSchmerling | Clarify data transmission details in privacy policy
+0b1d352 2025-10-14 Weblate (bot) | Translations update from Hosted Weblate (#317)
+58f26d8 2025-10-14 Weblate (bot) | Merge pull request #316 from weblate/weblate-fosswallet-app
+b8d4b3a 2025-10-12 Alexander Linder | Bump version to v0.28.5
+6510f9f 2025-10-12 Alexander Linder | Merge pull request #315 from SeineEloquenz/312-lot-unable-to-board
+17c494e 2025-10-12 Alexander Linder | Make legacy rendering setting persist per pass
+07cae17 2025-10-12 Alexander Linder | Only show compatibility mode button if barcode has a differing legacy icon
+0ced8de 2025-10-12 Weblate (bot) | Translated using Weblate (Czech) (#313)
+c6cd8ab 2025-10-12 Alexander Linder | Add compatibility mode for pass rendering
+27045f0 2025-10-10 Alexander Linder | Remove work manager manifest entry
+4919e6b 2025-10-10 Alexander Linder | Bump version to v0.28.4
+ecabb3d 2025-10-10 Alexander Linder | Update dependencies
+761904d 2025-10-10 Alexander Linder | Clean up project warnings
+2ee2045 2025-10-10 Alexander Linder | Fix archive button in archive (#311)
+24f4c76 2025-10-10 Alexander Linder | Fix layout of strip and footer if they are portrait images (#310)
+9dab589 2025-10-09 Weblate (bot) | Translated using Weblate (Italian) (#308)
+3b44258 2025-10-07 Weblate (bot) | Translated using Weblate (Dutch) (#307)
+c2f4bbb 2025-10-06 dependabot[bot] | Bump gradle/actions from 4 to 5 (#305)
+cb908d9 2025-10-05 JSchmerling | Update README.md (#303)
+718caf2 2025-10-05 Weblate (bot) | Translations update from Hosted Weblate (#302)
+7ff0e19 2025-10-02 Weblate (bot) | Translated using Weblate (Russian) (#300)
+7a6810d 2025-10-01 Weblate (bot) | Translated using Weblate (Italian) (#298)
+5f48235 2025-10-01 JSchmerling | Typo corrected (Fastlane) (#297)
+cf7cba3 2025-09-27 JSchmerling | Deleting deleted string (#295)
+97d134d 2025-09-27 Weblate (bot) | Translations update from Hosted Weblate (#294)
+e4c088c 2025-09-25 Weblate (bot) | Translations update from Hosted Weblate (#293)
+f755ed1 2025-09-24 JSchmerling | Improvements of some strings (#291)
+9878e7a 2025-09-23 Alexander Linder | Bump version to v0.28.3
+649ddba 2025-09-23 Alexander Linder | Fix wrong insets in some screens
+1267ab0 2025-09-23 Alexander Linder | Fix wrong option save names (#290)
+7dc0fe9 2025-09-21 Weblate (bot) | Translated using Weblate (French) (#289)
+12d480f 2025-09-17 JSchmerling | Squash (#15) (#287)
+3f99dac 2025-09-17 Weblate (bot) | Translated using Weblate (Estonian) (#286)
+5ebf8f4 2025-09-16 Alexander Linder | Bump version to v0.28.2
+03b89e1 2025-09-16 Alexander Linder | Fix london stansted express crash (#283)
+0c3ecea 2025-09-16 Weblate (bot) | Translated using Weblate (Polish) (#281)
+923cc71 2025-09-14 Weblate (bot) | Translations update from Hosted Weblate (#280)
+bd2f713 2025-09-12 Alexander Linder | Bump version to v0.28.1
+38332c3 2025-09-12 Alexander Linder | Bump version to v0.28.0
+a117a65 2025-09-12 Weblate (bot) | Translations update from Hosted Weblate (#279)
+49074f0 2025-09-12 Alexander Linder | Add third party library license information screen
+d888356 2025-09-12 Alexander Linder | Update dependencies
+f6f35ec 2025-09-12 Alexander Linder | Allow adding of multiple files at once (#274)
+41a14ed 2025-09-12 Alexander Linder | Add json sanitizer (#278)
+b4aff1e 2025-09-11 Alexander Linder | Add insets for button navigation bar (#277)
+33de105 2025-09-10 Weblate (bot) | Translated using Weblate (Chinese (Traditional Han script)) (#276)
+68efe39 2025-09-09 Alexander Linder | Fix FABs location under navigation bar (#273)
+81944fb 2025-09-09 Weblate (bot) | Added translation using Weblate (Chinese (Traditional Han script)) (#271)
+077e6df 2025-09-07 Weblate (bot) | Translated using Weblate (Italian) (#268)
+7faa709 2025-09-05 Alexander Linder | Add badge sources to repo
+a62ceb5 2025-09-05 Alexander Linder | Bump version to v0.27.1
+0338d04 2025-09-05 Alexander Linder | Make content display under navigation bar (#267)
+54ce736 2025-09-05 Alexander Linder | Change icon in readme (#265)
+6abfbca 2025-09-05 Alexander Linder | Remove action label from successful pass update snackbar (#264)
+2ebe3c4 2025-09-04 Alexander Linder | Bump version to v0.27.0
+03e9050 2025-09-04 Alexander Linder | Add new logo (#258)
+dd7750e 2025-09-04 Alexander Linder | Improve selection indication (#260)
+32ed753 2025-09-04 Weblate (bot) | Translated using Weblate (French) (#259)
+c37c9c3 2025-09-02 Alexander Linder | Improve pass background color deriving (#255)
+e4ce250 2025-09-02 Alexander Linder | Correctly inject wallet db (#254)
+9ad8660 2025-09-02 Alexander Linder | Allow content to scroll fully if keyboard is up (#253)
+5f930ee 2025-09-01 Alexander Linder | Update dependencies
+b3ce8a7 2025-09-01 Weblate (bot) | Translated using Weblate (Greek) (#248)
+0d5ca87 2025-08-30 Weblate (bot) | Translations update from Hosted Weblate (#246)
+d6999b3 2025-08-27 Weblate (bot) | Translated using Weblate (Polish) (#245)
+604ae52 2025-08-25 dependabot[bot] | Bump actions/setup-java from 4 to 5 (#243)
+48a55e0 2025-08-25 Alexander Linder | Update ksp
+37e773d 2025-08-25 Alexander Linder | Bump version to v0.26.0
+4bef4e3 2025-08-25 Alexander Linder | Downgrade AGP to 8.11.1
+e5a978b 2025-08-25 Weblate (bot) | Merge pull request #242 from weblate/weblate-fosswallet-app
+3ea0532 2025-08-24 Alexander Linder | Update dependencies
+24fdef4 2025-08-24 Alexander Linder | Update AGP to v8.12.1
+ba8ff75 2025-08-24 Alexander Linder | Merge pull request #240 from SeineEloquenz/149-sort-options
+1401883 2025-08-24 Alexander Linder | Make sorting state survive navigation
+58d4833 2025-08-24 Alexander Linder | Change pass dates to nullable fields
+400cbe9 2025-08-24 Alexander Linder | Add sort option to wallet view
+fe46c44 2025-08-24 Alexander Linder | Add sort option class
+0afef66 2025-08-21 JSchmerling | Grammar and expression improved (#238)
+1c4107f 2025-08-20 Weblate (bot) | Translated using Weblate (Italian) (#237)
+d248da4 2025-08-18 Weblate (bot) | Translations update from Hosted Weblate (#236)
+a7ac3cb 2025-08-18 Alexander Linder | Merge pull request #235 from SeineEloquenz/dependabot/github_actions/actions/checkout-5
+dc542f8 2025-08-18 dependabot[bot] | Bump actions/checkout from 4 to 5
+e77ae87 2025-08-17 Alexander Linder | Merge pull request #233 from SeineEloquenz/116-support-pkpasses
+3d2f0f0 2025-08-17 Alexander Linder | Update dependencies
+a3e37f8 2025-08-17 Alexander Linder | Externalize string
+ba9c741 2025-08-17 Alexander Linder | Move group card actions to drop down menu
+4bbbaae 2025-08-17 Alexander Linder | Remove obsolete code
+0db11e7 2025-08-17 Alexander Linder | Factor out common selection actions from archive and wallet screen
+3c80fa0 2025-08-17 Alexander Linder | Add share button to selection menu
+1b6c5ca 2025-08-17 Alexander Linder | Add share button to GroupCard
+416ea6b 2025-08-17 Alexander Linder | Implement pkpasses export
+b415175 2025-08-16 Alexander Linder | Add loading spinner while importing passes
+fb83528 2025-08-16 Alexander Linder | Enable gradle configuration cache
+8845457 2025-08-16 Alexander Linder | Add importing of pkpasses files
+5b353ca 2025-08-16 drift8797 | Add support for RGBA colors (#231)
+414f6d7 2025-08-15 Alexander Linder | Update gradle wrapper to v9.0.0
+a1cef53 2025-08-15 Weblate (bot) | Translations update from Hosted Weblate (#230)
+49c6da1 2025-08-12 Alexander Linder | Bump version to v0.25.0
+c682954 2025-08-12 Alexander Linder | Show archive instead of wallet icon in empty archive
+79a05f2 2025-08-12 Alexander Linder | Add delete button on pass view drop down menu
+c864ef0 2025-08-12 Alexander Linder | Restructure view and screens packages
+2c71a89 2025-08-12 Alexander Linder | Move actions on pass view into dropdown menu
+87a7978 2025-08-12 Alexander Linder | Factor actions out of pass screen
+0293c4b 2025-08-12 Alexander Linder | Remove pass view bottom bar
+af1a861 2025-08-12 Alexander Linder | Fix settings navigation button content description
+f35576d 2025-08-12 Alexander Linder | Update AGP
+2255155 2025-08-12 Alexander Linder | Implement pass archive (#228)
+8524b83 2025-08-12 JSchmerling | Calendar bug (#5) (#226)
+6ee11cf 2025-08-11 dependabot[bot] | Bump actions/download-artifact from 4 to 5 (#227)
+b7e1ce9 2025-08-07 JSchmerling | Fix default EndTime (#225)
+6aee464 2025-08-04 Alexander Linder | Bump version to v0.24.2
+41ae1df 2025-08-04 Alexander Linder | Merge pull request #224 from SeineEloquenz/223-lock-orientation-in-pass-view
+acae894 2025-08-04 Alexander Linder | Force orientation in pass view
+0c4f3ab 2025-08-04 Alexander Linder | Add effects package
+7d5f0d2 2025-08-03 Alexander Linder | Bump version to v0.24.1
+ad4e295 2025-08-03 Alexander Linder | Merge pull request #222 from SeineEloquenz/221-pass-text-not-readable-in-light-mode-in-case-colors-are-not-defined-in-passjson
+cfb8f05 2025-08-03 Alexander Linder | Fix color coercing for logos with fully translucent borders
+9d7fda5 2025-08-01 Alexander Linder | Bump version to v0.24.0
+d17d35c 2025-08-01 Alexander Linder | Update dependencies
+737c74d 2025-08-01 Alexander Linder | Merge pull request #220 from weblate/weblate-fosswallet-app
+f25d15e 2025-07-31 JSchmerling | Translated using Weblate (Dutch)
+faf23a7 2025-07-30 Alexander Linder | Merge pull request #218 from weblate/weblate-fosswallet-app
+8e84f6b 2025-07-30 JSchmerling | Translated using Weblate (Galician)
+4f9943d 2025-07-30 Adrián F | Translated using Weblate (Galician)
+402644e 2025-07-30 Alexander Linder | Merge pull request #219 from JSchmerling/Clear-Icon
+25941b6 2025-07-30 JSchmerling | Update FilterBar.kt
+c24510e 2025-07-28 Alexander Linder | Translations update from Hosted Weblate (#217)
+d6bd01b 2025-07-28 JSchmerling | Translated using Weblate (Russian)
+393da7f 2025-07-28 skrzacikus | Translated using Weblate (Polish)
+24aa060 2025-07-28 JSchmerling | Translated using Weblate (Polish)
+3b859db 2025-07-28 JSchmerling | Translated using Weblate (Estonian)
+71be134 2025-07-28 JSchmerling | Translated using Weblate (French)
+46c40d1 2025-07-28 Iñigo Coca | Translated using Weblate (Spanish)
+1f71099 2025-07-27 Weblate (bot) | Translations update from Hosted Weblate (#216)
+450d70a 2025-07-27 JSchmerling | Simplify strings (#215)
+40807b9 2025-07-26 Alexander Linder | Merge pull request #213 from platelminto/fix-android14-pkpass-intents
+530887e 2025-07-26 Alexander Linder | Merge pull request #214 from platelminto/toast-on-duplicate-pass
+a381d6d 2025-07-26 Giorgio Momigliano | Avoid hard-coded message
+2938f69 2025-07-26 Giorgio Momigliano | Allow intents to work with .pkpass with different MIME types
+56796d6 2025-07-26 Giorgio Momigliano | Toast when trying to add a pre-existing pass
+bdcc301 2025-07-24 Alexander Linder | Update hilt dependency
+7dfc6e7 2025-07-24 Alexander Linder | Bump version to v0.23.1
+b3d1ee3 2025-07-24 Alexander Linder | Merge pull request #209 from weblate/weblate-fosswallet-app
+17e395a 2025-07-24 Yurt Page | Translated using Weblate (Russian)
+bb545f2 2025-07-24 Yurt Page | Added translation using Weblate (Russian)
+2938299 2025-07-24 Iñigo Coca | Translated using Weblate (Spanish)
+3ee5307 2025-07-22 JSchmerling | Translated using Weblate (Dutch)
+9cc15a8 2025-07-22 Priit Jõerüüt | Translated using Weblate (Estonian)
+31403f2 2025-07-22 JSchmerling | Translated using Weblate (Italian)
+6ab1740 2025-07-22 Fjuro | Translated using Weblate (Czech)
+ace7821 2025-07-20 Alexander Linder | Bump version to v0.23.0
+08997a7 2025-07-20 Alexander Linder | Update pass view localization
+c97bbe4 2025-07-20 Alexander Linder | Fix broken shadows in wallet view
+ae07ad2 2025-07-20 Alexander Linder | Enable hilt aggregating task
+d1770ab 2025-07-20 Alexander Linder | Update dependencies
+bbaa686 2025-07-20 Alexander Linder | Update gradle wrapper
+f98077a 2025-07-20 Weblate (bot) | Translated using Weblate (Dutch) (#206)
+a50e104 2025-07-20 Alexander Linder | Merge pass view settings into same section
+c0ef991 2025-07-20 Alexander Linder | Refactor barcode position setting to use combo box
+a4891cf 2025-07-20 Alexander Linder | Merge pull request #207 from SeineEloquenz/205-automatically-increase-screen-brightness-when-viewing-pass-in-normal-view
+e68c2b2 2025-07-20 Alexander Linder | Add setting to increase brightness in pass view
+8be46f9 2025-07-19 Alexander Linder | Bump version to v0.22.4
+81ead79 2025-07-19 Alexander Linder | Merge pull request #204 from SeineEloquenz/184-s-bahn-semesterticket---aztec-code-has-wrong-format
+91947e1 2025-07-19 Alexander Linder | Merge pull request #202 from weblate/weblate-fosswallet-app
+6f73790 2025-07-19 Alexander Linder | Roll back zxing version
+f493f35 2025-07-18 Sergi Font | Translated using Weblate (Catalan)
+5283c0e 2025-07-18 Sergi Font | Translated using Weblate (Catalan)
+1524589 2025-07-17 Sergi Font | Added translation using Weblate (Catalan)
+717bf98 2025-07-15 Daniel Jacob Butcher | Translated using Weblate (Hebrew)
+aa68a76 2025-07-15 Daniel Jacob Butcher | Translated using Weblate (Hebrew)
+ed71ab0 2025-07-14 Alexander Linder | Bump version to v0.22.3
+470edb1 2025-07-14 Alexander Linder | Merge pull request #200 from SeineEloquenz/199-rtl-layout
+de96d4b 2025-07-14 Alexander Linder | Add auto-mirrored version of FlightTakeoff icon for RTL languages
+66ea3fd 2025-07-14 Alexander Linder | Remove absolute arrangements
+05b701e 2025-07-14 Alexander Linder | Merge pull request #196 from weblate/weblate-fosswallet-app
+d53d2a6 2025-07-14 Daniel Jacob Butcher | Translated using Weblate (French)
+3e66e42 2025-07-14 Daniel Jacob Butcher | Translated using Weblate (Hebrew)
+6007713 2025-07-14 Daniel Jacob Butcher | Translated using Weblate (Hebrew)
+5247300 2025-07-14 Daniel Jacob Butcher | Translated using Weblate (Hebrew)
+2650422 2025-07-14 Daniel Jacob Butcher | Translated using Weblate (Hebrew)
+415843c 2025-07-14 Daniel Jacob Butcher | Translated using Weblate (Hebrew)
+4594d12 2025-07-14 Daniel Jacob Butcher | Translated using Weblate (Hebrew)
+f588790 2025-07-14 Daniel Jacob Butcher | Translated using Weblate (Hebrew)
+5755612 2025-07-14 Alexander Linder | Merge pull request #197 from JSchmerling/JSchmerling-patch-1
+0e9c62a 2025-07-14 JSchmerling | log.i -> log.e (PassParser.kt)
+cfc818a 2025-07-14 Alexander Linder | Merge pull request #195 from quokkawiki/fix-grammar
+db37a89 2025-07-14 Daniel Jacob Butcher | Fixed grammar. In English, we do not capitalize nouns as is done in German. Also, hyphenation is fixed.
+1629827 2025-07-14 Alexander Linder | Update changelog
+f57611f 2025-07-14 Alexander Linder | Bump version to v0.22.2
+628c508 2025-07-14 Alexander Linder | Remove whats new directory
+7eed688 2025-07-13 Alexander Linder | Merge pull request #193 from weblate/weblate-fosswallet-app
+a34a36a 2025-07-13 Daniel Jacob Butcher | Added translation using Weblate (Hebrew)
+798f7cb 2025-07-13 Alexander Linder | Remove trailing slash
+300ad72 2025-07-13 Alexander Linder | Fix typo in workflow
+0664b7f 2025-07-13 Alexander Linder | Remove userfraction setting
+31665c8 2025-07-13 Alexander Linder | Fix workflow file
+ca09a52 2025-07-13 Alexander Linder | Bump version to v0.22.1
+aee1c86 2025-07-13 Alexander Linder | Merge pull request #97 from SeineEloquenz/96-google-play-publishing
+a154e2e 2025-07-13 Alexander Linder | Merge pull request #192 from SeineEloquenz/191-derive-background-color-from-logo-if-missing
+2278707 2025-07-13 Alexander Linder | Implement color deriving based on logo
+4aa06a2 2025-07-11 Alexander Linder | Bump version to v0.22.0
+67c5023 2025-07-11 Alexander Linder | Migrate to new jvm target option
+7bae7cc 2025-07-11 Alexander Linder | Fix warnings from update
+7aa41f8 2025-07-11 Alexander Linder | Use auto-mirrored icon
+27cf837 2025-07-11 Alexander Linder | Fix outdated condition
+aa8d94a 2025-07-11 Alexander Linder | Update dependencies
+7316ddd 2025-07-11 Alexander Linder | Merge pull request #190 from SeineEloquenz/fix_vector_pass
+1555b6b 2025-07-11 Alexander Linder | Make pass field labels optional
+0b959ae 2025-07-09 Alexander Linder | Merge pull request #188 from weblate/weblate-fosswallet-app
+be3fa2f 2025-07-09 skrzacikus | Translated using Weblate (Polish)
+876804e 2025-07-08 lebennington lee | Translated using Weblate (Chinese (Simplified Han script))
+364a86c 2025-07-07 lebennington lee | Added translation using Weblate (Chinese (Simplified Han script))
+b044bcb 2025-07-05 Alexander Linder | Merge pull request #187 from weblate/weblate-fosswallet-app
+e0a3755 2025-07-05 JSchmerling | Translated using Weblate (Dutch)
+b83936b 2025-07-05 JSchmerling | Translated using Weblate (German)
+a2c6dbd 2025-07-04 Alexander Linder | Merge pull request #185 from JSchmerling/JSchmerling-icon
+5b54284 2025-07-04 JSchmerling | Update AboutView.kt
+7c41997 2025-07-04 Alexander Linder | Merge pull request #186 from weblate/weblate-fosswallet-app
+a4aa424 2025-07-04 Fjuro | Translated using Weblate (Czech)
+bf26685 2025-07-04 Fjuro | Translated using Weblate (Czech)
+bc7aaa5 2025-07-03 JSchmerling | Update AboutView.kt
+943476d 2025-07-03 Alexander Linder | Use encoding from pass to render barcode
+e0478ae 2025-07-02 Alexander Linder | Update AGP to v8.11.0
+6e82268 2025-07-02 Alexander Linder | Bump version to v0.21.1
+2afcfd5 2025-07-02 Alexander Linder | Add animation on update button
+6092505 2025-07-02 Alexander Linder | Merge pull request #183 from weblate/weblate-fosswallet-app
+14194a6 2025-06-21 Alexander Linder | Run tests before play publishing
+11f8d04 2025-06-21 Alexander Linder | Add play workflow
+5c04ac1 2025-06-21 Alexander Linder | Run tests before build in CI
+21927cf 2025-06-21 Alexander Linder | Remove example unit test
+641ded7 2025-06-21 Alexander Linder | Add more example passes for Parser test
+eb097aa 2025-06-21 Alexander Linder | Bump version to v0.20.0
+29a7db4 2025-06-21 Alexander Linder | Render strip on short pass card if primary field contents are empty
+2cb3a8e 2025-06-21 Alexander Linder | Merge pull request #139 from SeineEloquenz/138-app-constantly-crashing-after-adding-pkpass
+3df6429 2025-06-21 Alexander Linder | Use ZonedDateTime for parsing
+da159fa 2025-06-21 Alexander Linder | Merge pull request #135 from weblate/weblate-fosswallet-app
+f75b5b0 2025-06-21 Alexander Linder | Delete fastlane/metadata/android/et/title.txt
+ba67c22 2025-06-20 Priit Jõerüüt | Translated using Weblate (Estonian)
+a8551f8 2025-06-20 Priit Jõerüüt | Translated using Weblate (Estonian)
+bcb004a 2025-06-20 Priit Jõerüüt | Added translation using Weblate (Estonian)
+07c73e7 2025-06-20 Alexander Linder | Merge pull request #138 from SeineEloquenz/137-pass-parser-test-framework
+b178362 2025-06-20 Alexander Linder | Implement pass parser test
+b4dba2f 2025-06-20 Alexander Linder | Specify material3 version
+833f0ae 2025-06-20 Alexander Linder | Update README
+5941996 2025-06-20 Alexander Linder | Merge pull request #134 from weblate/weblate-fosswallet-app
+de63438 2025-06-20 Michael Moroni | Translated using Weblate (Italian)
+7f0b941 2025-06-20 Michael Moroni | Translated using Weblate (Italian)
+bd04e8d 2025-06-20 Alexander Linder | Merge pull request #133 from JSchmerling/JSchmerling-simplify-strings
+6aca4df 2025-06-20 JSchmerling | Update strings.xml
+8d47977 2025-06-20 JSchmerling | simplify
+a99a4bd 2025-06-19 Alexander Linder | Merge pull request #132 from SeineEloquenz/readme_update
+442840e 2025-06-19 Alexander Linder | Update README
+d2300c4 2025-06-19 Alexander Linder | Bump version to v0.19.0
+943a08c 2025-06-19 Alexander Linder | Rename zxing dependency

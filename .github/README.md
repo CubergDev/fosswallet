@@ -1,12 +1,11 @@
-# FossWallet fork (CubergDev)
+# Keeppu
 
-A downstream fork of **[FossWallet](https://github.com/SeineEloquenz/fosswallet)** by SeineEloquenz and its
+Keeppu is a downstream fork of **[FossWallet](https://github.com/SeineEloquenz/fosswallet)** by SeineEloquenz and its
 contributors: a free and open-source Android app for Apple Wallet passes (`.pkpass`) and boarding passes.
 
 > [!NOTE]
-> Work in progress. There are no releases of this fork yet, and its name and application id are still to be
-> chosen. To use FossWallet today, install the
-> [upstream app](https://github.com/SeineEloquenz/fosswallet#installation).
+> Work in progress. There are no releases yet, and the app still installs as FossWallet. To use FossWallet
+> today, install the [upstream app](https://github.com/SeineEloquenz/fosswallet#installation).
 
 ## What this fork is
 - It follows upstream: upstream releases are merged in, and fixes that help every FossWallet user are sent

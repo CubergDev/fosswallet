@@ -1,0 +1,1936 @@
+[
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": null,
+    "comments": [],
+    "createdAt": "2026-12-02T10:07:37Z",
+    "headRefName": "dependabot/gradle/kotlin-797f4b2755",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "java"
+    ],
+    "mergeable": "MERGEABLE",
+    "mergedAt": null,
+    "number": 822,
+    "state": "OPEN",
+    "title": "Bump the kotlin group across 1 directory with 15 updates",
+    "updatedAt": "2026-12-02T10:07:42Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-12-02T10:11:32Z",
+    "comments": [],
+    "createdAt": "2026-12-02T10:06:17Z",
+    "headRefName": "dependabot/nix/inputs-fc5bc9d0d6",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "nix"
+    ],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-12-02T10:11:32Z",
+    "number": 821,
+    "state": "MERGED",
+    "title": "Bump nixpkgs from `2786a2a` to `78cc855` in the inputs group",
+    "updatedAt": "2026-12-02T10:11:34Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-12-02T10:07:12Z",
+    "comments": [
+      {
+        "author": "dependabot",
+        "createdAt": "2026-12-02T10:07:06Z"
+      }
+    ],
+    "createdAt": "2026-11-25T10:07:30Z",
+    "headRefName": "dependabot/gradle/kotlin-116a957b12",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "java"
+    ],
+    "mergeable": "MERGEABLE",
+    "mergedAt": null,
+    "number": 819,
+    "state": "CLOSED",
+    "title": "Bump the kotlin group with 10 updates",
+    "updatedAt": "2026-12-02T10:07:17Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-18T10:14:21Z",
+    "comments": [],
+    "createdAt": "2026-11-18T10:07:32Z",
+    "headRefName": "dependabot/gradle/kotlin-98a2a63cb8",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "java"
+    ],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-18T10:14:21Z",
+    "number": 817,
+    "state": "MERGED",
+    "title": "Bump the kotlin group with 4 updates",
+    "updatedAt": "2026-11-18T10:14:22Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-25T10:14:05Z",
+    "comments": [],
+    "createdAt": "2026-11-18T10:06:08Z",
+    "headRefName": "dependabot/nix/inputs-e8c3d66906",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "nix"
+    ],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-25T10:14:05Z",
+    "number": 816,
+    "state": "MERGED",
+    "title": "Bump nixpkgs from `f9a75f4` to `2786a2a` in the inputs group across 1 directory",
+    "updatedAt": "2026-11-25T10:14:07Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-11T10:13:30Z",
+    "comments": [],
+    "createdAt": "2026-11-11T10:06:58Z",
+    "headRefName": "dependabot/gradle/kotlin-2d4c2a2e56",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "java"
+    ],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-11T10:13:30Z",
+    "number": 815,
+    "state": "MERGED",
+    "title": "Bump the kotlin group with 4 updates",
+    "updatedAt": "2026-11-11T10:13:32Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-11T10:09:18Z",
+    "comments": [],
+    "createdAt": "2026-11-11T10:06:17Z",
+    "headRefName": "dependabot/nix/inputs-9d0fad437b",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "nix"
+    ],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-11T10:09:18Z",
+    "number": 814,
+    "state": "MERGED",
+    "title": "Bump nixpkgs from `1c89083` to `f9a75f4` in the inputs group",
+    "updatedAt": "2026-11-11T10:09:19Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-08T21:57:03Z",
+    "comments": [],
+    "createdAt": "2026-11-08T21:54:31Z",
+    "headRefName": "compose-kit-0.6.0",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-08T21:57:03Z",
+    "number": 813,
+    "state": "MERGED",
+    "title": "Bump compose-kit to v0.6.0",
+    "updatedAt": "2026-11-08T21:57:04Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-08T21:19:39Z",
+    "comments": [],
+    "createdAt": "2026-11-08T21:09:33Z",
+    "headRefName": "ktor",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-08T21:19:38Z",
+    "number": 812,
+    "state": "MERGED",
+    "title": "Replace OkHttp with Ktor",
+    "updatedAt": "2026-11-08T21:19:41Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-08T20:44:25Z",
+    "comments": [],
+    "createdAt": "2026-11-08T20:40:51Z",
+    "headRefName": "zxing-passthrough",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-08T20:44:25Z",
+    "number": 811,
+    "state": "MERGED",
+    "title": "Render barcodes without ECI segments and upgrade zxing to 3.5.4",
+    "updatedAt": "2026-11-08T20:44:27Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-08T19:34:59Z",
+    "comments": [],
+    "createdAt": "2026-11-08T19:25:05Z",
+    "headRefName": "room3",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-08T19:34:58Z",
+    "number": 810,
+    "state": "MERGED",
+    "title": "Migrate to Room 3",
+    "updatedAt": "2026-11-08T19:35:01Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-08T18:57:13Z",
+    "comments": [],
+    "createdAt": "2026-11-08T18:53:24Z",
+    "headRefName": "coil3",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-08T18:57:13Z",
+    "number": 809,
+    "state": "MERGED",
+    "title": "Upgrade to Coil 3",
+    "updatedAt": "2026-11-08T18:57:14Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-08T18:44:10Z",
+    "comments": [],
+    "createdAt": "2026-11-08T18:39:56Z",
+    "headRefName": "navigation3",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-08T18:44:10Z",
+    "number": 808,
+    "state": "MERGED",
+    "title": "Migrate to Navigation 3",
+    "updatedAt": "2026-11-08T18:44:11Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-08T18:20:48Z",
+    "comments": [],
+    "createdAt": "2026-11-08T18:17:34Z",
+    "headRefName": "worktree-predictive-back-transition",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-08T18:20:48Z",
+    "number": 807,
+    "state": "MERGED",
+    "title": "Use the slide transition for predictive back navigation",
+    "updatedAt": "2026-11-08T18:20:50Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-08T13:54:02Z",
+    "comments": [],
+    "createdAt": "2026-11-08T13:51:19Z",
+    "headRefName": "remove-semantics",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-08T13:54:02Z",
+    "number": 806,
+    "state": "MERGED",
+    "title": "Remove semantics",
+    "updatedAt": "2026-11-08T13:54:03Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-08T13:46:12Z",
+    "comments": [],
+    "createdAt": "2026-11-08T13:43:32Z",
+    "headRefName": "semantic-calendar",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-08T13:46:12Z",
+    "number": 805,
+    "state": "MERGED",
+    "title": "Build calendar entries from semantic tags",
+    "updatedAt": "2026-11-08T13:46:14Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-08T13:30:19Z",
+    "comments": [],
+    "createdAt": "2026-11-08T13:27:01Z",
+    "headRefName": "semantic-auto-archive",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-08T13:30:19Z",
+    "number": 804,
+    "state": "MERGED",
+    "title": "Auto-archive passes once their event or journey has ended",
+    "updatedAt": "2026-11-08T13:30:21Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-08T13:14:25Z",
+    "comments": [],
+    "createdAt": "2026-11-08T13:11:11Z",
+    "headRefName": "skip-idle-text-classifier",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-08T13:14:25Z",
+    "number": 803,
+    "state": "MERGED",
+    "title": "Skip the text classifier for fields without data detectors",
+    "updatedAt": "2026-11-08T13:14:26Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-08T13:17:18Z",
+    "comments": [],
+    "createdAt": "2026-11-08T12:57:12Z",
+    "headRefName": "action-links",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-08T13:17:18Z",
+    "number": 802,
+    "state": "MERGED",
+    "title": "Show pass action links in the pass view",
+    "updatedAt": "2026-11-08T13:17:20Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-08T12:58:27Z",
+    "comments": [],
+    "createdAt": "2026-11-08T12:55:37Z",
+    "headRefName": "voided-ui",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-08T12:58:27Z",
+    "number": 801,
+    "state": "MERGED",
+    "title": "Show voided passes and archive passes that become voided",
+    "updatedAt": "2026-11-08T12:58:28Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-08T12:52:10Z",
+    "comments": [],
+    "createdAt": "2026-11-08T12:49:05Z",
+    "headRefName": "additional-info-section",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-08T12:52:10Z",
+    "number": 800,
+    "state": "MERGED",
+    "title": "Show additionalInfoFields in the pass view",
+    "updatedAt": "2026-11-08T12:52:11Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-08T12:54:03Z",
+    "comments": [],
+    "createdAt": "2026-11-08T12:47:26Z",
+    "headRefName": "event-ticket-rows",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-08T12:54:03Z",
+    "number": 799,
+    "state": "MERGED",
+    "title": "Split event ticket auxiliary fields into rows",
+    "updatedAt": "2026-11-08T12:54:04Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-08T12:49:45Z",
+    "comments": [],
+    "createdAt": "2026-11-08T12:46:10Z",
+    "headRefName": "field-alignment",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-08T12:49:45Z",
+    "number": 798,
+    "state": "MERGED",
+    "title": "Handle field alignment from a pass",
+    "updatedAt": "2026-11-08T12:49:46Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-08T12:44:30Z",
+    "comments": [],
+    "createdAt": "2026-11-08T11:56:01Z",
+    "headRefName": "pass-data-model",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-08T12:44:30Z",
+    "number": 797,
+    "state": "MERGED",
+    "title": "Pass data model",
+    "updatedAt": "2026-11-08T12:44:33Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-08T11:11:18Z",
+    "comments": [],
+    "createdAt": "2026-11-08T11:07:39Z",
+    "headRefName": "localized-images",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-08T11:11:18Z",
+    "number": 796,
+    "state": "MERGED",
+    "title": "Support localized pass images",
+    "updatedAt": "2026-11-08T11:11:19Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-07T20:32:48Z",
+    "comments": [],
+    "createdAt": "2026-11-07T20:28:42Z",
+    "headRefName": "event-logo-text",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-07T20:32:48Z",
+    "number": 795,
+    "state": "MERGED",
+    "title": "Fall back to eventLogoText if logoText is missing",
+    "updatedAt": "2026-11-07T20:32:49Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-07T20:29:42Z",
+    "comments": [],
+    "createdAt": "2026-11-07T20:26:49Z",
+    "headRefName": "currency-formatting",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-07T20:29:42Z",
+    "number": 794,
+    "state": "MERGED",
+    "title": "Format currency fields with the locale's currency conventions",
+    "updatedAt": "2026-11-07T20:29:44Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-07T20:29:57Z",
+    "comments": [],
+    "createdAt": "2026-11-07T20:24:49Z",
+    "headRefName": "number-style",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-07T20:29:57Z",
+    "number": 793,
+    "state": "MERGED",
+    "title": "Format numeric fields according to numberStyle",
+    "updatedAt": "2026-11-07T20:29:59Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-07T20:27:31Z",
+    "comments": [],
+    "createdAt": "2026-11-07T20:19:43Z",
+    "headRefName": "localize-organization-and-logo-text",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-07T20:27:30Z",
+    "number": 792,
+    "state": "MERGED",
+    "title": "Localize organizationName and logoText",
+    "updatedAt": "2026-11-07T20:27:32Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-07T20:20:03Z",
+    "comments": [],
+    "createdAt": "2026-11-07T20:17:44Z",
+    "headRefName": "i2of5-barcode-format",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-07T20:20:03Z",
+    "number": 791,
+    "state": "MERGED",
+    "title": "Map Apple's PKBarcodeFormatI2of5 to ITF",
+    "updatedAt": "2026-11-07T20:20:04Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-07T11:09:36Z",
+    "comments": [],
+    "createdAt": "2026-11-07T11:04:01Z",
+    "headRefName": "content-provider-notify",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-07T11:09:36Z",
+    "number": 790,
+    "state": "MERGED",
+    "title": "Content provider notify",
+    "updatedAt": "2026-11-07T11:09:38Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-04T10:13:35Z",
+    "comments": [],
+    "createdAt": "2026-11-04T10:07:27Z",
+    "headRefName": "dependabot/nix/inputs-d1cc0bea92",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "nix"
+    ],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-04T10:13:35Z",
+    "number": 787,
+    "state": "MERGED",
+    "title": "Bump nixpkgs from `3ec6363` to `1c89083` in the inputs group",
+    "updatedAt": "2026-11-04T10:13:38Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-07T11:05:57Z",
+    "comments": [],
+    "createdAt": "2026-11-04T10:06:26Z",
+    "headRefName": "dependabot/gradle/kotlin-5b0651c280",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "java"
+    ],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-07T11:05:57Z",
+    "number": 786,
+    "state": "MERGED",
+    "title": "Bump the kotlin group with 3 updates",
+    "updatedAt": "2026-11-07T11:06:00Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-28T10:12:29Z",
+    "comments": [],
+    "createdAt": "2026-10-28T10:07:18Z",
+    "headRefName": "dependabot/nix/inputs-bea09edcc4",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "nix"
+    ],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-28T10:12:28Z",
+    "number": 785,
+    "state": "MERGED",
+    "title": "Bump nixpkgs from `fe13242` to `3ec6363` in the inputs group",
+    "updatedAt": "2026-10-28T10:12:30Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-28T10:15:30Z",
+    "comments": [],
+    "createdAt": "2026-10-28T10:06:51Z",
+    "headRefName": "dependabot/gradle/kotlin-edc27faab6",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "java"
+    ],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-28T10:15:30Z",
+    "number": 784,
+    "state": "MERGED",
+    "title": "Bump the kotlin group with 17 updates",
+    "updatedAt": "2026-10-28T10:15:32Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-21T10:11:57Z",
+    "comments": [],
+    "createdAt": "2026-10-21T10:05:47Z",
+    "headRefName": "dependabot/nix/inputs-43dc7e16fc",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "nix"
+    ],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-21T10:11:57Z",
+    "number": 782,
+    "state": "MERGED",
+    "title": "Bump nixpkgs from `6510408` to `fe13242` in the inputs group",
+    "updatedAt": "2026-10-21T10:11:58Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-21T10:10:13Z",
+    "comments": [],
+    "createdAt": "2026-10-21T10:05:16Z",
+    "headRefName": "dependabot/gradle/kotlin-9a3c085726",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "java"
+    ],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-21T10:10:13Z",
+    "number": 781,
+    "state": "MERGED",
+    "title": "Bump the kotlin group with 4 updates",
+    "updatedAt": "2026-10-21T10:10:15Z"
+  },
+  {
+    "author": {
+      "login": "neuos"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-07T12:00:07Z",
+    "comments": [
+      {
+        "author": "SeineEloquenz",
+        "createdAt": "2026-11-07T12:00:07Z"
+      }
+    ],
+    "createdAt": "2026-10-17T18:08:34Z",
+    "headRefName": "datamatrix-support",
+    "headRepositoryOwner": {
+      "login": "neuos"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "CONFLICTING",
+    "mergedAt": null,
+    "number": 779,
+    "state": "CLOSED",
+    "title": "Support DataMatrix barcodes in imported passes",
+    "updatedAt": "2026-11-07T12:00:08Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-14T20:38:19Z",
+    "comments": [],
+    "createdAt": "2026-10-14T20:31:52Z",
+    "headRefName": "dependabot/gradle/kotlin-ab81f791d2",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "java"
+    ],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-14T20:38:18Z",
+    "number": 778,
+    "state": "MERGED",
+    "title": "Bump the kotlin group with 3 updates",
+    "updatedAt": "2026-10-14T20:38:20Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-14T20:19:37Z",
+    "comments": [],
+    "createdAt": "2026-10-14T20:16:48Z",
+    "headRefName": "dependabot/nix/inputs-bd28dcd519",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "nix"
+    ],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-14T20:19:37Z",
+    "number": 777,
+    "state": "MERGED",
+    "title": "Bump nixpkgs from `c59305b` to `6510408` in the inputs group",
+    "updatedAt": "2026-10-14T20:19:38Z"
+  },
+  {
+    "author": {
+      "login": "weblate"
+    },
+    "baseRefName": "main",
+    "closedAt": null,
+    "comments": [],
+    "createdAt": "2026-10-10T21:22:43Z",
+    "headRefName": "weblate-fosswallet-app",
+    "headRepositoryOwner": {
+      "login": "weblate"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "MERGEABLE",
+    "mergedAt": null,
+    "number": 776,
+    "state": "OPEN",
+    "title": "Translations update from Hosted Weblate",
+    "updatedAt": "2026-12-02T15:51:33Z"
+  },
+  {
+    "author": {
+      "login": "nielstron"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-08T15:13:56Z",
+    "comments": [
+      {
+        "author": "SeineEloquenz",
+        "createdAt": "2026-11-08T15:13:48Z"
+      }
+    ],
+    "createdAt": "2026-10-07T15:27:29Z",
+    "headRefName": "feat/image-picker-reimagined",
+    "headRepositoryOwner": {
+      "login": "nielstron"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-08T15:13:56Z",
+    "number": 775,
+    "state": "MERGED",
+    "title": "Overhaul of the image picker",
+    "updatedAt": "2026-11-08T15:13:57Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-07T10:09:29Z",
+    "comments": [],
+    "createdAt": "2026-10-07T10:05:55Z",
+    "headRefName": "dependabot/nix/inputs-78bda920ce",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "nix"
+    ],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-07T10:09:29Z",
+    "number": 774,
+    "state": "MERGED",
+    "title": "Bump nixpkgs from `e158d9e` to `c59305b` in the inputs group",
+    "updatedAt": "2026-10-07T10:09:30Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-05T16:13:33Z",
+    "comments": [],
+    "createdAt": "2026-10-05T16:12:47Z",
+    "headRefName": "create-form-state",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-05T16:13:33Z",
+    "number": 773,
+    "state": "MERGED",
+    "title": "Keep the create pass form in a SavedStateHandle backed ViewModel",
+    "updatedAt": "2026-10-05T16:13:35Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-04T20:38:13Z",
+    "comments": [],
+    "createdAt": "2026-10-04T16:47:37Z",
+    "headRefName": "create-form-state",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-04T20:38:13Z",
+    "number": 772,
+    "state": "MERGED",
+    "title": "Keep the create pass form in a SavedStateHandle backed ViewModel",
+    "updatedAt": "2026-10-05T16:13:36Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-04T16:33:18Z",
+    "comments": [],
+    "createdAt": "2026-10-04T16:30:14Z",
+    "headRefName": "import-result",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-04T16:33:18Z",
+    "number": 771,
+    "state": "MERGED",
+    "title": "Import passes through one ViewModel flow instead of the Loader showin…",
+    "updatedAt": "2026-10-04T16:33:19Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-04T16:13:13Z",
+    "comments": [],
+    "createdAt": "2026-10-04T16:08:06Z",
+    "headRefName": "typed-scan-result",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-04T16:13:13Z",
+    "number": 770,
+    "state": "MERGED",
+    "title": "Return scan results through a typed ActivityResultContract",
+    "updatedAt": "2026-10-04T16:13:15Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-04T15:59:24Z",
+    "comments": [],
+    "createdAt": "2026-10-04T15:56:26Z",
+    "headRefName": "typed-navigation",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-04T15:59:24Z",
+    "number": 769,
+    "state": "MERGED",
+    "title": "Use typed routes for all navigation",
+    "updatedAt": "2026-10-04T15:59:25Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-04T15:34:59Z",
+    "comments": [],
+    "createdAt": "2026-10-04T15:27:36Z",
+    "headRefName": "725-possible-issue-aztec-code-scans-resulting-in-utf-codes",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-04T15:34:59Z",
+    "number": 768,
+    "state": "MERGED",
+    "title": "Keep the raw bytes of scanned barcodes",
+    "updatedAt": "2026-10-04T15:35:02Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-04T13:31:05Z",
+    "comments": [],
+    "createdAt": "2026-10-04T13:25:08Z",
+    "headRefName": "557-feature-request-update-date-displayed-on-card",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-04T13:31:05Z",
+    "number": 765,
+    "state": "MERGED",
+    "title": "Show last updated date on updatable passes",
+    "updatedAt": "2026-10-04T13:31:06Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-04T13:29:12Z",
+    "comments": [],
+    "createdAt": "2026-10-04T13:10:29Z",
+    "headRefName": "missing-app-snackbar",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-04T13:29:12Z",
+    "number": 764,
+    "state": "MERGED",
+    "title": "Show missing calendar and map app errors in the screen's snackbar host",
+    "updatedAt": "2026-10-04T13:29:14Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-04T11:57:10Z",
+    "comments": [],
+    "createdAt": "2026-10-04T11:54:16Z",
+    "headRefName": "719-cannot-swipe-between-multiple-barcodes-in-fullscreen-mode",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-04T11:57:10Z",
+    "number": 763,
+    "state": "MERGED",
+    "title": "Allow swiping between fullscreen barcodes",
+    "updatedAt": "2026-10-04T11:57:11Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-04T11:33:09Z",
+    "comments": [],
+    "createdAt": "2026-10-04T11:27:06Z",
+    "headRefName": "724-only-increase-brightness-when-fullscreen",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-04T11:33:09Z",
+    "number": 762,
+    "state": "MERGED",
+    "title": "Add option to only increase brightness in fullscreen barcode view",
+    "updatedAt": "2026-10-04T11:33:10Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-04T11:21:45Z",
+    "comments": [],
+    "createdAt": "2026-10-04T11:02:40Z",
+    "headRefName": "747-cant-pick-svg-files-as-custom-pass-assets-eg-icon-logo-etc",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-04T11:21:45Z",
+    "number": 761,
+    "state": "MERGED",
+    "title": "Allow SVG files as custom pass images",
+    "updatedAt": "2026-10-04T11:21:46Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-09-30T10:10:37Z",
+    "comments": [],
+    "createdAt": "2026-09-30T10:05:52Z",
+    "headRefName": "dependabot/gradle/kotlin-35c6d4150f",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "java"
+    ],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-09-30T10:10:37Z",
+    "number": 760,
+    "state": "MERGED",
+    "title": "Bump the kotlin group with 2 updates",
+    "updatedAt": "2026-09-30T10:10:39Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-09-30T10:09:04Z",
+    "comments": [],
+    "createdAt": "2026-09-30T10:05:41Z",
+    "headRefName": "dependabot/nix/inputs-e6a1d0a842",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "nix"
+    ],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-09-30T10:09:04Z",
+    "number": 759,
+    "state": "MERGED",
+    "title": "Bump nixpkgs from `20b1ddd` to `e158d9e` in the inputs group",
+    "updatedAt": "2026-09-30T10:09:05Z"
+  },
+  {
+    "author": {
+      "login": "nielstron"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-04T11:54:56Z",
+    "comments": [
+      {
+        "author": "SeineEloquenz",
+        "createdAt": "2026-10-04T11:54:56Z"
+      }
+    ],
+    "createdAt": "2026-09-29T11:49:23Z",
+    "headRefName": "fix/719-fullscreen-barcode-swiping",
+    "headRepositoryOwner": {
+      "login": "nielstron"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "CONFLICTING",
+    "mergedAt": null,
+    "number": 758,
+    "state": "CLOSED",
+    "title": "Allow swiping between fullscreen barcodes",
+    "updatedAt": "2026-10-04T11:54:57Z"
+  },
+  {
+    "author": {
+      "login": "nielstron"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-07T11:59:15Z",
+    "comments": [
+      {
+        "author": "SeineEloquenz",
+        "createdAt": "2026-11-07T11:57:26Z"
+      }
+    ],
+    "createdAt": "2026-09-29T11:00:56Z",
+    "headRefName": "fix/codabar-pass-import",
+    "headRepositoryOwner": {
+      "login": "nielstron"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-07T11:59:15Z",
+    "number": 757,
+    "state": "MERGED",
+    "title": "Preserve supported barcode formats and warn before QR fallback",
+    "updatedAt": "2026-11-07T11:59:15Z"
+  },
+  {
+    "author": {
+      "login": "nielstron"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-04T12:03:40Z",
+    "comments": [
+      {
+        "author": "SeineEloquenz",
+        "createdAt": "2026-10-04T12:03:34Z"
+      }
+    ],
+    "createdAt": "2026-09-29T10:57:25Z",
+    "headRefName": "refactor/typed-barcode-navigation",
+    "headRepositoryOwner": {
+      "login": "nielstron"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-04T12:03:40Z",
+    "number": 756,
+    "state": "MERGED",
+    "title": "Refactor/typed barcode navigation",
+    "updatedAt": "2026-10-04T12:03:41Z"
+  },
+  {
+    "author": {
+      "login": "nielstron"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-04T12:05:55Z",
+    "comments": [
+      {
+        "author": "SeineEloquenz",
+        "createdAt": "2026-10-04T12:05:55Z"
+      }
+    ],
+    "createdAt": "2026-09-29T08:58:18Z",
+    "headRefName": "fix/multiline-barcode-navigation",
+    "headRepositoryOwner": {
+      "login": "nielstron"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "CONFLICTING",
+    "mergedAt": null,
+    "number": 755,
+    "state": "CLOSED",
+    "title": "Encode scanned barcode fields when navigating to the editor",
+    "updatedAt": "2026-10-04T12:05:56Z"
+  },
+  {
+    "author": {
+      "login": "nielstron"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-09-28T19:42:36Z",
+    "comments": [],
+    "createdAt": "2026-09-28T19:29:15Z",
+    "headRefName": "bump/bcbp-0.2.1",
+    "headRepositoryOwner": {
+      "login": "nielstron"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-09-28T19:42:36Z",
+    "number": 753,
+    "state": "MERGED",
+    "title": "Bump BCBPParser to 0.2.1",
+    "updatedAt": "2026-09-28T19:42:36Z"
+  },
+  {
+    "author": {
+      "login": "seb1220"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-07T18:24:10Z",
+    "comments": [],
+    "createdAt": "2026-09-24T20:57:18Z",
+    "headRefName": "perf/lazy-workmanager-init",
+    "headRepositoryOwner": {
+      "login": "seb1220"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-11-07T18:24:10Z",
+    "number": 752,
+    "state": "MERGED",
+    "title": "Defer WorkManager initialization until its first use",
+    "updatedAt": "2026-11-07T18:24:11Z"
+  },
+  {
+    "author": {
+      "login": "seb1220"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-10T21:14:17Z",
+    "comments": [],
+    "createdAt": "2026-09-24T19:55:17Z",
+    "headRefName": "fix/qs-tile-greyed-out",
+    "headRepositoryOwner": {
+      "login": "seb1220"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-10T21:14:17Z",
+    "number": 751,
+    "state": "MERGED",
+    "title": "Fix quick settings tile appearing greyed out and unresponsive",
+    "updatedAt": "2026-10-10T21:14:17Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-09-23T10:09:36Z",
+    "comments": [],
+    "createdAt": "2026-09-23T10:05:26Z",
+    "headRefName": "dependabot/gradle/kotlin-ddbf0e163d",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "java"
+    ],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-09-23T10:09:36Z",
+    "number": 750,
+    "state": "MERGED",
+    "title": "Bump com.github.skydoves:colorpicker-compose from 1.2.0 to 1.3.0 in the kotlin group",
+    "updatedAt": "2026-09-23T10:09:37Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-09-23T10:08:24Z",
+    "comments": [],
+    "createdAt": "2026-09-23T10:05:17Z",
+    "headRefName": "dependabot/nix/inputs-c030b05641",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "nix"
+    ],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-09-23T10:08:24Z",
+    "number": 749,
+    "state": "MERGED",
+    "title": "Bump nixpkgs from `eaad089` to `20b1ddd` in the inputs group",
+    "updatedAt": "2026-09-23T10:08:25Z"
+  },
+  {
+    "author": {
+      "login": "weblate"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-10T21:22:34Z",
+    "comments": [],
+    "createdAt": "2026-09-18T22:51:44Z",
+    "headRefName": "weblate-fosswallet-app",
+    "headRepositoryOwner": {
+      "login": "weblate"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-10T21:22:34Z",
+    "number": 745,
+    "state": "MERGED",
+    "title": "Translations update from Hosted Weblate",
+    "updatedAt": "2026-10-10T21:22:34Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-09-17T20:45:55Z",
+    "comments": [],
+    "createdAt": "2026-09-17T20:40:47Z",
+    "headRefName": "699-feature-request-share-menu-file-association",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-09-17T20:45:55Z",
+    "number": 744,
+    "state": "MERGED",
+    "title": "Add additional share targets",
+    "updatedAt": "2026-09-17T20:45:57Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-09-16T10:12:08Z",
+    "comments": [],
+    "createdAt": "2026-09-16T10:06:48Z",
+    "headRefName": "dependabot/gradle/kotlin-f86a6edd71",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "java"
+    ],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-09-16T10:12:08Z",
+    "number": 741,
+    "state": "MERGED",
+    "title": "Bump the kotlin group with 3 updates",
+    "updatedAt": "2026-09-16T10:12:10Z"
+  },
+  {
+    "author": {
+      "login": "app/dependabot"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-09-16T10:08:48Z",
+    "comments": [],
+    "createdAt": "2026-09-16T10:06:00Z",
+    "headRefName": "dependabot/nix/inputs-fb49fa4d02",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [
+      "dependencies",
+      "nix"
+    ],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-09-16T10:08:48Z",
+    "number": 740,
+    "state": "MERGED",
+    "title": "Bump nixpkgs from `c043004` to `eaad089` in the inputs group",
+    "updatedAt": "2026-09-16T10:08:50Z"
+  },
+  {
+    "author": {
+      "login": "Vader77Darth"
+    },
+    "baseRefName": "main",
+    "closedAt": null,
+    "comments": [
+      {
+        "author": "SeineEloquenz",
+        "createdAt": "2026-09-13T16:11:49Z"
+      }
+    ],
+    "createdAt": "2026-09-12T09:48:37Z",
+    "headRefName": "gesture-bar-fix",
+    "headRepositoryOwner": {
+      "login": "Vader77Darth"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": null,
+    "number": 739,
+    "state": "OPEN",
+    "title": "Gesture Bar background fixed",
+    "updatedAt": "2026-09-13T16:11:49Z"
+  },
+  {
+    "author": {
+      "login": "JSchmerling"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-04T13:10:55Z",
+    "comments": [
+      {
+        "author": "SeineEloquenz",
+        "createdAt": "2026-09-08T11:34:44Z"
+      },
+      {
+        "author": "JSchmerling",
+        "createdAt": "2026-09-08T11:53:43Z"
+      },
+      {
+        "author": "SeineEloquenz",
+        "createdAt": "2026-09-08T20:54:37Z"
+      },
+      {
+        "author": "JSchmerling",
+        "createdAt": "2026-09-08T21:28:42Z"
+      },
+      {
+        "author": "SeineEloquenz",
+        "createdAt": "2026-09-12T12:29:11Z"
+      },
+      {
+        "author": "JSchmerling",
+        "createdAt": "2026-09-12T17:51:27Z"
+      },
+      {
+        "author": "JSchmerling",
+        "createdAt": "2026-09-15T11:14:34Z"
+      },
+      {
+        "author": "JSchmerling",
+        "createdAt": "2026-09-29T13:45:00Z"
+      },
+      {
+        "author": "SeineEloquenz",
+        "createdAt": "2026-10-04T13:10:55Z"
+      }
+    ],
+    "createdAt": "2026-09-08T11:21:26Z",
+    "headRefName": "em",
+    "headRepositoryOwner": {
+      "login": "JSchmerling"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "MERGEABLE",
+    "mergedAt": null,
+    "number": 735,
+    "state": "CLOSED",
+    "title": "BUGFIX: Error message if no matching app was found",
+    "updatedAt": "2026-10-04T13:11:40Z"
+  },
+  {
+    "author": {
+      "login": "JSchmerling"
+    },
+    "baseRefName": "main",
+    "closedAt": null,
+    "comments": [
+      {
+        "author": "JSchmerling",
+        "createdAt": "2026-09-01T12:30:04Z"
+      }
+    ],
+    "createdAt": "2026-08-13T17:17:10Z",
+    "headRefName": "Widget",
+    "headRepositoryOwner": {
+      "login": "JSchmerling"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": null,
+    "number": 718,
+    "state": "OPEN",
+    "title": "Add Widget",
+    "updatedAt": "2026-09-01T12:37:35Z"
+  },
+  {
+    "author": {
+      "login": "weblate"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-09-17T20:44:34Z",
+    "comments": [],
+    "createdAt": "2026-08-06T12:02:21Z",
+    "headRefName": "weblate-fosswallet-app",
+    "headRepositoryOwner": {
+      "login": "weblate"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-09-17T20:44:34Z",
+    "number": 708,
+    "state": "MERGED",
+    "title": "Translations update from Hosted Weblate",
+    "updatedAt": "2026-09-17T20:44:35Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-10-04T14:14:11Z",
+    "comments": [],
+    "createdAt": "2026-08-05T19:52:07Z",
+    "headRefName": "702-pass-updates-fail-for-issuers-requiring-device-registration-and-may-crash-on-http-204",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": "2026-10-04T14:14:10Z",
+    "number": 705,
+    "state": "MERGED",
+    "title": "Improve PassbookApi spec compliance",
+    "updatedAt": "2026-10-04T14:14:12Z"
+  },
+  {
+    "author": {
+      "login": "JSchmerling"
+    },
+    "baseRefName": "main",
+    "closedAt": null,
+    "comments": [],
+    "createdAt": "2026-07-19T07:58:12Z",
+    "headRefName": "Declutter2",
+    "headRepositoryOwner": {
+      "login": "JSchmerling"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": null,
+    "number": 681,
+    "state": "OPEN",
+    "title": "Declutter the main screen (fixed)",
+    "updatedAt": "2026-10-04T16:56:55Z"
+  },
+  {
+    "author": {
+      "login": "JSchmerling"
+    },
+    "baseRefName": "main",
+    "closedAt": "2026-11-07T18:18:44Z",
+    "comments": [
+      {
+        "author": "SeineEloquenz",
+        "createdAt": "2026-11-07T18:18:44Z"
+      }
+    ],
+    "createdAt": "2026-07-14T14:59:22Z",
+    "headRefName": "Rtl",
+    "headRepositoryOwner": {
+      "login": "JSchmerling"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "MERGEABLE",
+    "mergedAt": null,
+    "number": 676,
+    "state": "CLOSED",
+    "title": "Add rtl language aware string concatenation",
+    "updatedAt": "2026-11-07T18:18:45Z"
+  },
+  {
+    "author": {
+      "login": "7s26simon"
+    },
+    "baseRefName": "main",
+    "closedAt": null,
+    "comments": [],
+    "createdAt": "2026-07-05T10:04:48Z",
+    "headRefName": "export-to-storage",
+    "headRepositoryOwner": {
+      "login": "7s26simon"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": null,
+    "number": 669,
+    "state": "OPEN",
+    "title": "Add option to save pass export to device storage",
+    "updatedAt": "2026-07-05T10:04:48Z"
+  },
+  {
+    "author": {
+      "login": "7s26simon"
+    },
+    "baseRefName": "main",
+    "closedAt": null,
+    "comments": [],
+    "createdAt": "2026-07-05T09:24:46Z",
+    "headRefName": "oled-theme",
+    "headRepositoryOwner": {
+      "login": "7s26simon"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": null,
+    "number": 667,
+    "state": "OPEN",
+    "title": "Add theme selector and pure black (OLED) dark theme",
+    "updatedAt": "2026-07-05T10:23:08Z"
+  },
+  {
+    "author": {
+      "login": "7s26simon"
+    },
+    "baseRefName": "main",
+    "closedAt": null,
+    "comments": [],
+    "createdAt": "2026-07-05T08:46:34Z",
+    "headRefName": "persist-tag-filter",
+    "headRepositoryOwner": {
+      "login": "7s26simon"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": null,
+    "number": 666,
+    "state": "OPEN",
+    "title": "Persist tag filter and filter panel visibility in wallet view",
+    "updatedAt": "2026-07-05T09:12:19Z"
+  },
+  {
+    "author": {
+      "login": "JSchmerling"
+    },
+    "baseRefName": "main",
+    "closedAt": null,
+    "comments": [
+      {
+        "author": "JSchmerling",
+        "createdAt": "2026-06-10T19:54:58Z"
+      },
+      {
+        "author": "SeineEloquenz",
+        "createdAt": "2026-06-16T17:58:35Z"
+      },
+      {
+        "author": "JSchmerling",
+        "createdAt": "2026-07-16T16:52:23Z"
+      }
+    ],
+    "createdAt": "2026-06-04T14:24:21Z",
+    "headRefName": "Hex",
+    "headRepositoryOwner": {
+      "login": "JSchmerling"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "UNKNOWN",
+    "mergedAt": null,
+    "number": 638,
+    "state": "OPEN",
+    "title": "Manually entering the hex code in TagCreator",
+    "updatedAt": "2026-07-16T16:52:23Z"
+  },
+  {
+    "author": {
+      "login": "JSchmerling"
+    },
+    "baseRefName": "main",
+    "closedAt": null,
+    "comments": [],
+    "createdAt": "2026-05-24T15:47:52Z",
+    "headRefName": "readme-update",
+    "headRepositoryOwner": {
+      "login": "JSchmerling"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "MERGEABLE",
+    "mergedAt": null,
+    "number": 622,
+    "state": "OPEN",
+    "title": "Readme: Fix typos and adjust the logo",
+    "updatedAt": "2026-07-02T10:38:09Z"
+  },
+  {
+    "author": {
+      "login": "JSchmerling"
+    },
+    "baseRefName": "main",
+    "closedAt": null,
+    "comments": [
+      {
+        "author": "SeineEloquenz",
+        "createdAt": "2026-03-26T14:19:42Z"
+      },
+      {
+        "author": "JSchmerling",
+        "createdAt": "2026-03-26T14:34:02Z"
+      },
+      {
+        "author": "JSchmerling",
+        "createdAt": "2026-03-26T14:57:12Z"
+      },
+      {
+        "author": "JSchmerling",
+        "createdAt": "2026-03-27T09:36:46Z"
+      },
+      {
+        "author": "JSchmerling",
+        "createdAt": "2026-03-28T09:02:11Z"
+      },
+      {
+        "author": "JSchmerling",
+        "createdAt": "2026-03-28T12:55:16Z"
+      }
+    ],
+    "createdAt": "2026-03-26T14:02:31Z",
+    "headRefName": "dm",
+    "headRepositoryOwner": {
+      "login": "JSchmerling"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "CONFLICTING",
+    "mergedAt": null,
+    "number": 546,
+    "state": "OPEN",
+    "title": "Make passes without background color reactive to the dark mode",
+    "updatedAt": "2026-09-08T10:27:50Z"
+  },
+  {
+    "author": {
+      "login": "SeineEloquenz"
+    },
+    "baseRefName": "main",
+    "closedAt": null,
+    "comments": [],
+    "createdAt": "2026-03-09T19:58:00Z",
+    "headRefName": "528-search-for-locations",
+    "headRepositoryOwner": {
+      "login": "SeineEloquenz"
+    },
+    "isDraft": false,
+    "labels": [],
+    "mergeable": "CONFLICTING",
+    "mergedAt": null,
+    "number": 532,
+    "state": "OPEN",
+    "title": "Add initial geocoding implementation",
+    "updatedAt": "2026-03-09T19:58:00Z"
+  }
+]

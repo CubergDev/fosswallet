@@ -1,0 +1,5444 @@
+[
+{
+"branch": "7s26simon/386-global-scaling-settings-should-not-affect-pass-display",
+"tip": "167cd1e723",
+"unique": 2,
+"behind": 358,
+"last": "2025-12-21",
+"prs": {
+"415": "closed"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "167cd1e723",
+"date": "2025-12-21",
+"subject": "Increase default code size",
+"prs": [
+415
+]
+},
+{
+"sha": "cf6f62c42b",
+"date": "2025-12-21",
+"subject": "Prevent text scaling on pass card",
+"prs": [
+415
+]
+}
+]
+},
+{
+"branch": "7s26simon/528-search-for-locations",
+"tip": "009243e51d",
+"unique": 1,
+"behind": 253,
+"last": "2026-03-09",
+"prs": {
+"532": "open"
+},
+"label": "open-PR",
+"commits": [
+{
+"sha": "009243e51d",
+"date": "2026-03-09",
+"subject": "Add initial geocoding implementation",
+"prs": [
+532
+]
+}
+]
+},
+{
+"branch": "7s26simon/backup",
+"tip": "a9177b139b",
+"unique": 1,
+"behind": 149,
+"last": "2026-06-22",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "a9177b139b",
+"date": "2026-06-22",
+"subject": "Add initial backup impl",
+"prs": []
+}
+]
+},
+{
+"branch": "7s26simon/dependabot/gradle/aboutLibraries-15.0.3",
+"tip": "5202f2fe21",
+"unique": 1,
+"behind": 139,
+"last": "2026-06-30",
+"prs": {
+"656": "closed"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "5202f2fe21",
+"date": "2026-06-30",
+"subject": "Bump aboutLibraries from 14.2.0 to 15.0.3",
+"prs": [
+656
+]
+}
+]
+},
+{
+"branch": "7s26simon/export-tags",
+"tip": "04a7191f35",
+"unique": 3,
+"behind": 131,
+"last": "2026-07-05",
+"prs": {
+"668": "merged",
+"669": "open",
+"670": "closed"
+},
+"label": "open-PR",
+"commits": [
+{
+"sha": "04a7191f35",
+"date": "2026-07-05",
+"subject": "Export and restore pass tags in pass bundles",
+"prs": [
+670
+]
+},
+{
+"sha": "8c007ce7d7",
+"date": "2026-07-05",
+"subject": "Add option to save pass export to device storage",
+"prs": [
+669,
+670
+]
+},
+{
+"sha": "37957ffa25",
+"date": "2026-07-05",
+"subject": "Create gradle-daemon-jvm.properties",
+"prs": [
+668,
+669,
+670
+]
+}
+]
+},
+{
+"branch": "7s26simon/export-to-storage",
+"tip": "8c007ce7d7",
+"unique": 2,
+"behind": 131,
+"last": "2026-07-05",
+"prs": {
+"668": "merged",
+"669": "open",
+"670": "closed"
+},
+"label": "open-PR",
+"commits": [
+{
+"sha": "8c007ce7d7",
+"date": "2026-07-05",
+"subject": "Add option to save pass export to device storage",
+"prs": [
+669,
+670
+]
+},
+{
+"sha": "37957ffa25",
+"date": "2026-07-05",
+"subject": "Create gradle-daemon-jvm.properties",
+"prs": [
+668,
+669,
+670
+]
+}
+]
+},
+{
+"branch": "7s26simon/fix-backup-import",
+"tip": "9487e59ab6",
+"unique": 2,
+"behind": 131,
+"last": "2026-07-12",
+"prs": {
+"668": "merged",
+"669": "open",
+"670": "closed"
+},
+"label": "open-PR",
+"commits": [
+{
+"sha": "9487e59ab6",
+"date": "2026-07-12",
+"subject": "Delete gradle/gradle-daemon-jvm.properties",
+"prs": [
+668
+]
+},
+{
+"sha": "37957ffa25",
+"date": "2026-07-05",
+"subject": "Create gradle-daemon-jvm.properties",
+"prs": [
+668,
+669,
+670
+]
+}
+]
+},
+{
+"branch": "7s26simon/main",
+"tip": "03b171cebf",
+"unique": 7,
+"behind": 96,
+"last": "2026-07-30",
+"prs": {
+"666": "open",
+"667": "open",
+"668": "merged",
+"669": "open",
+"670": "closed"
+},
+"label": "open-PR",
+"commits": [
+{
+"sha": "04a7191f35",
+"date": "2026-07-05",
+"subject": "Export and restore pass tags in pass bundles",
+"prs": [
+670
+]
+},
+{
+"sha": "762a84e447",
+"date": "2026-07-05",
+"subject": "Add theme selector to choose system, light or dark mode",
+"prs": [
+667
+]
+},
+{
+"sha": "8c007ce7d7",
+"date": "2026-07-05",
+"subject": "Add option to save pass export to device storage",
+"prs": [
+669,
+670
+]
+},
+{
+"sha": "7393695a29",
+"date": "2026-07-05",
+"subject": "Add hint that the OLED theme applies in dark mode",
+"prs": [
+667
+]
+},
+{
+"sha": "37957ffa25",
+"date": "2026-07-05",
+"subject": "Create gradle-daemon-jvm.properties",
+"prs": [
+668,
+669,
+670
+]
+},
+{
+"sha": "6fea09d755",
+"date": "2026-07-05",
+"subject": "Add pure black (OLED) dark theme option",
+"prs": [
+667
+]
+},
+{
+"sha": "740ea6e9d4",
+"date": "2026-07-05",
+"subject": "Persist tag filter and filter panel visibility in wallet view",
+"prs": [
+666
+]
+}
+]
+},
+{
+"branch": "7s26simon/oled-theme",
+"tip": "762a84e447",
+"unique": 3,
+"behind": 131,
+"last": "2026-07-05",
+"prs": {
+"667": "open"
+},
+"label": "open-PR",
+"commits": [
+{
+"sha": "762a84e447",
+"date": "2026-07-05",
+"subject": "Add theme selector to choose system, light or dark mode",
+"prs": [
+667
+]
+},
+{
+"sha": "7393695a29",
+"date": "2026-07-05",
+"subject": "Add hint that the OLED theme applies in dark mode",
+"prs": [
+667
+]
+},
+{
+"sha": "6fea09d755",
+"date": "2026-07-05",
+"subject": "Add pure black (OLED) dark theme option",
+"prs": [
+667
+]
+}
+]
+},
+{
+"branch": "7s26simon/persist-tag-filter",
+"tip": "740ea6e9d4",
+"unique": 1,
+"behind": 132,
+"last": "2026-07-05",
+"prs": {
+"666": "open"
+},
+"label": "open-PR",
+"commits": [
+{
+"sha": "740ea6e9d4",
+"date": "2026-07-05",
+"subject": "Persist tag filter and filter panel visibility in wallet view",
+"prs": [
+666
+]
+}
+]
+},
+{
+"branch": "Airyzz/webview",
+"tip": "5b28133396",
+"unique": 1,
+"behind": 385,
+"last": "2025-12-08",
+"prs": {
+"382": "closed"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "1d6656783c",
+"date": "2025-12-08",
+"subject": "implement web view for importing passes",
+"prs": [
+382
+]
+}
+]
+},
+{
+"branch": "IslamKHALIL/copilot/build-testing-pipeline",
+"tip": "86e66ef543",
+"unique": 15,
+"behind": 301,
+"last": "2026-02-03",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "86e66ef543",
+"date": "2026-02-03",
+"subject": "Fix Material 3 Tooltip API for Compose BOM 2025.12.01 compatibility",
+"prs": []
+},
+{
+"sha": "b5b9be8c83",
+"date": "2026-02-02",
+"subject": "Fix GitHub Actions version errors - update to v4",
+"prs": []
+},
+{
+"sha": "76da066a32",
+"date": "2026-02-02",
+"subject": "Clean up documentation - remove confusing version change references",
+"prs": []
+},
+{
+"sha": "48fb8b0d08",
+"date": "2026-02-02",
+"subject": "Revert AGP version to 8.13.2 - version is valid and exists on Maven",
+"prs": []
+},
+{
+"sha": "b2e4bf8637",
+"date": "2026-02-02",
+"subject": "Add comprehensive implementation summary",
+"prs": []
+},
+{
+"sha": "873368b925",
+"date": "2026-02-02",
+"subject": "Fix Android Gradle Plugin version and document build environment",
+"prs": []
+},
+{
+"sha": "210d1cea02",
+"date": "2026-02-02",
+"subject": "Add branch protection setup and verification tools",
+"prs": []
+},
+{
+"sha": "9d4fcf262e",
+"date": "2026-02-02",
+"subject": "Add comprehensive implementation summary document",
+"prs": []
+},
+{
+"sha": "8f97ee1c61",
+"date": "2026-02-02",
+"subject": "Add explicit permissions to workflows for security (CodeQL fix)",
+"prs": []
+},
+{
+"sha": "b6c0f89592",
+"date": "2026-02-02",
+"subject": "Address code review feedback - improve test assertions",
+"prs": []
+},
+{
+"sha": "3686d530ad",
+"date": "2026-02-02",
+"subject": "Add comprehensive testing documentation and update README",
+"prs": []
+},
+{
+"sha": "24bd8f6ced",
+"date": "2026-02-02",
+"subject": "Add comprehensive unit, integration, and E2E tests",
+"prs": []
+},
+{
+"sha": "c58aec3dd8",
+"date": "2026-02-02",
+"subject": "Add CI/CD pipeline workflows and documentation",
+"prs": []
+},
+{
+"sha": "08ca7a88b1",
+"date": "2026-01-31",
+"subject": "Fix critical bugs from code review: reordering logic, missing import, and whitespace handling",
+"prs": []
+},
+{
+"sha": "55293fd1d0",
+"date": "2026-01-31",
+"subject": "Add manual sorting feature and new button for viewing barcode display functionality",
+"prs": []
+}
+]
+},
+{
+"branch": "IslamKHALIL/copilot/fix-failing-checks",
+"tip": "0708aec0d4",
+"unique": 15,
+"behind": 301,
+"last": "2026-02-02",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "0708aec0d4",
+"date": "2026-02-02",
+"subject": "Fix FUNDING file case - rename to lowercase yml extension",
+"prs": []
+},
+{
+"sha": "d5121186aa",
+"date": "2026-02-02",
+"subject": "Fix PlainTooltipBox deprecation - use new TooltipBox API",
+"prs": []
+},
+{
+"sha": "76da066a32",
+"date": "2026-02-02",
+"subject": "Clean up documentation - remove confusing version change references",
+"prs": []
+},
+{
+"sha": "48fb8b0d08",
+"date": "2026-02-02",
+"subject": "Revert AGP version to 8.13.2 - version is valid and exists on Maven",
+"prs": []
+},
+{
+"sha": "b2e4bf8637",
+"date": "2026-02-02",
+"subject": "Add comprehensive implementation summary",
+"prs": []
+},
+{
+"sha": "873368b925",
+"date": "2026-02-02",
+"subject": "Fix Android Gradle Plugin version and document build environment",
+"prs": []
+},
+{
+"sha": "210d1cea02",
+"date": "2026-02-02",
+"subject": "Add branch protection setup and verification tools",
+"prs": []
+},
+{
+"sha": "9d4fcf262e",
+"date": "2026-02-02",
+"subject": "Add comprehensive implementation summary document",
+"prs": []
+},
+{
+"sha": "8f97ee1c61",
+"date": "2026-02-02",
+"subject": "Add explicit permissions to workflows for security (CodeQL fix)",
+"prs": []
+},
+{
+"sha": "b6c0f89592",
+"date": "2026-02-02",
+"subject": "Address code review feedback - improve test assertions",
+"prs": []
+},
+{
+"sha": "3686d530ad",
+"date": "2026-02-02",
+"subject": "Add comprehensive testing documentation and update README",
+"prs": []
+},
+{
+"sha": "24bd8f6ced",
+"date": "2026-02-02",
+"subject": "Add comprehensive unit, integration, and E2E tests",
+"prs": []
+},
+{
+"sha": "c58aec3dd8",
+"date": "2026-02-02",
+"subject": "Add CI/CD pipeline workflows and documentation",
+"prs": []
+},
+{
+"sha": "08ca7a88b1",
+"date": "2026-01-31",
+"subject": "Fix critical bugs from code review: reordering logic, missing import, and whitespace handling",
+"prs": []
+},
+{
+"sha": "55293fd1d0",
+"date": "2026-01-31",
+"subject": "Add manual sorting feature and new button for viewing barcode display functionality",
+"prs": []
+}
+]
+},
+{
+"branch": "IslamKHALIL/copilot/full-app-revamp-analysis",
+"tip": "a7f1ffc87a",
+"unique": 2,
+"behind": 301,
+"last": "2026-02-15",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "a7f1ffc87a",
+"date": "2026-02-15",
+"subject": "Add executive summary for comprehensive analysis",
+"prs": []
+},
+{
+"sha": "9d06a117c3",
+"date": "2026-02-15",
+"subject": "Add comprehensive analysis documentation for fosswallet revamp",
+"prs": []
+}
+]
+},
+{
+"branch": "JSchmerling/Declutter2",
+"tip": "6fd8e56e6b",
+"unique": 11,
+"behind": 47,
+"last": "2026-10-04",
+"prs": {
+"681": "open"
+},
+"label": "open-PR",
+"commits": [
+{
+"sha": "6fd8e56e6b",
+"date": "2026-10-04",
+"subject": "Remove unused import for Screen in ArchiveScreen.kt",
+"prs": [
+681
+]
+},
+{
+"sha": "671d0981a3",
+"date": "2026-10-04",
+"subject": "Clean up imports in WalletScreen.kt",
+"prs": [
+681
+]
+},
+{
+"sha": "ddfd5e2e5c",
+"date": "2026-08-01",
+"subject": "Add SortOption import to FilterBlock.kt",
+"prs": [
+681
+]
+},
+{
+"sha": "15c0227f76",
+"date": "2026-08-01",
+"subject": "Refactor FilterBlock to use state from ViewModel",
+"prs": [
+681
+]
+},
+{
+"sha": "0712dfb8fc",
+"date": "2026-08-01",
+"subject": "Refactor imports in FilterBlock.kt",
+"prs": [
+681
+]
+},
+{
+"sha": "8d77d20dfd",
+"date": "2026-07-21",
+"subject": "Rename WalletScaffoldWithFilterBar to WalletScaffoldWithFilter",
+"prs": [
+681
+]
+},
+{
+"sha": "36b8a80249",
+"date": "2026-07-21",
+"subject": "Rename WalletScaffoldWithFilterBar to WalletScaffoldWithFilter",
+"prs": [
+681
+]
+},
+{
+"sha": "8147eefbfa",
+"date": "2026-07-21",
+"subject": "Replace WalletScaffoldWithFilterBar with WalletScaffoldWithFilter",
+"prs": [
+681
+]
+},
+{
+"sha": "fd27664b1d",
+"date": "2026-07-19",
+"subject": "Update import path for ArchiveSearch icon",
+"prs": [
+681
+]
+},
+{
+"sha": "4a7bb5ede5",
+"date": "2026-07-19",
+"subject": "Import PathFillType in ArchiveSearch.kt",
+"prs": [
+681
+]
+},
+{
+"sha": "bc3cec1e2e",
+"date": "2026-07-19",
+"subject": "Squash (#43)",
+"prs": [
+681
+]
+}
+]
+},
+{
+"branch": "JSchmerling/Hex",
+"tip": "fcea3315ab",
+"unique": 23,
+"behind": 130,
+"last": "2026-07-16",
+"prs": {
+"638": "open"
+},
+"label": "open-PR",
+"commits": [
+{
+"sha": "fcea3315ab",
+"date": "2026-07-16",
+"subject": "Refactor modifier formatting in TagCreator.kt",
+"prs": [
+638
+]
+},
+{
+"sha": "f1b3a9676b",
+"date": "2026-07-16",
+"subject": "fine tuning",
+"prs": [
+638
+]
+},
+{
+"sha": "921504662a",
+"date": "2026-07-03",
+"subject": "Validate label input in TagCreator component",
+"prs": [
+638
+]
+},
+{
+"sha": "3926b440e7",
+"date": "2026-06-16",
+"subject": "Remove extra newline in TagCreator.kt",
+"prs": [
+638
+]
+},
+{
+"sha": "cab6f229ac",
+"date": "2026-06-15",
+"subject": "Add a Column layout in TagCreator component",
+"prs": [
+638
+]
+},
+{
+"sha": "fc5d39bf97",
+"date": "2026-06-14",
+"subject": "Import TextStyle and FontFamily in TagCreator.kt",
+"prs": [
+638
+]
+},
+{
+"sha": "2316b5921e",
+"date": "2026-06-14",
+"subject": "Refactor TagCreator.kt for improved readability",
+"prs": [
+638
+]
+},
+{
+"sha": "b69286ff8c",
+"date": "2026-06-14",
+"subject": "Refactor TagCreator to use SimpleTextField",
+"prs": [
+638
+]
+},
+{
+"sha": "5cb928c5de",
+"date": "2026-06-09",
+"subject": "text field",
+"prs": [
+638
+]
+},
+{
+"sha": "6809486c3b",
+"date": "2026-06-07",
+"subject": "Refactor TextFieldDefaults colors in TagCreator",
+"prs": [
+638
+]
+},
+{
+"sha": "d330c372ab",
+"date": "2026-06-07",
+"subject": "Refactor TagCreator to use TextFieldDefaults for colors",
+"prs": [
+638
+]
+},
+{
+"sha": "4111bbfe3a",
+"date": "2026-06-05",
+"subject": "Enable button only if hex color is valid",
+"prs": [
+638
+]
+},
+{
+"sha": "0a3701906a",
+"date": "2026-06-04",
+"subject": "Simplify hex validation logic in TagCreator",
+"prs": [
+638
+]
+},
+{
+"sha": "19bdff2f27",
+"date": "2026-06-04",
+"subject": "Fix hex validation logic in TagCreator.kt",
+"prs": [
+638
+]
+},
+{
+"sha": "5ed96a6e65",
+"date": "2026-06-04",
+"subject": "lint",
+"prs": [
+638
+]
+},
+{
+"sha": "a5b5210f2b",
+"date": "2026-06-04",
+"subject": "simpler regex",
+"prs": [
+638
+]
+},
+{
+"sha": "ff4811cab1",
+"date": "2026-06-04",
+"subject": "lint",
+"prs": [
+638
+]
+},
+{
+"sha": "970c72f3ac",
+"date": "2026-06-04",
+"subject": "adjusting",
+"prs": [
+638
+]
+},
+{
+"sha": "010c294194",
+"date": "2026-05-27",
+"subject": "Update TagCreator.kt",
+"prs": [
+638
+]
+},
+{
+"sha": "52f629ba1f",
+"date": "2026-05-27",
+"subject": "Replace TonedTextField with TextField in TagCreator",
+"prs": [
+638
+]
+},
+{
+"sha": "6b0e29e6a2",
+"date": "2026-05-27",
+"subject": "Reduce width of TagCreator input field to 80dp",
+"prs": [
+638
+]
+},
+{
+"sha": "7bb616e6ac",
+"date": "2026-05-27",
+"subject": "Update TagCreator to use TonedTextField",
+"prs": [
+638
+]
+},
+{
+"sha": "15893cb26c",
+"date": "2026-05-27",
+"subject": "Add hex input validation and color selection",
+"prs": [
+638
+]
+}
+]
+},
+{
+"branch": "JSchmerling/Rtl",
+"tip": "b8b20fcbb0",
+"unique": 4,
+"behind": 113,
+"last": "2026-07-14",
+"prs": {
+"676": "closed"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "e95bbf64b6",
+"date": "2026-07-14",
+"subject": "fixing",
+"prs": [
+676
+]
+},
+{
+"sha": "86b231cb07",
+"date": "2026-07-13",
+"subject": "Enhance toast message for export warning",
+"prs": [
+676
+]
+},
+{
+"sha": "5c72cac4fa",
+"date": "2026-07-13",
+"subject": "Refactor export string handling in SettingsView",
+"prs": [
+676
+]
+},
+{
+"sha": "20d0838b03",
+"date": "2026-07-13",
+"subject": "Add joinToStringRtlAware function for CharSequences",
+"prs": [
+676
+]
+}
+]
+},
+{
+"branch": "JSchmerling/Spruce-up-insert",
+"tip": "4e1c63511a",
+"unique": 2,
+"behind": 148,
+"last": "2026-06-28",
+"prs": {
+"649": "merged"
+},
+"label": "merged-via-PR",
+"commits": [
+{
+"sha": "4e1c63511a",
+"date": "2026-06-28",
+"subject": "Refactor auto-archiving logic in PassRepository",
+"prs": [
+649
+]
+},
+{
+"sha": "7eb7dcae30",
+"date": "2026-06-28",
+"subject": "Refactor pass metadata handling in PassRepository",
+"prs": [
+649
+]
+}
+]
+},
+{
+"branch": "JSchmerling/Triple-toggle",
+"tip": "1627e32ced",
+"unique": 1,
+"behind": 165,
+"last": "2026-05-24",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "1627e32ced",
+"date": "2026-05-24",
+"subject": "Rename LabeledVerticalToggle to TripleToggleButton",
+"prs": []
+}
+]
+},
+{
+"branch": "JSchmerling/Widget",
+"tip": "2b53ff3e11",
+"unique": 126,
+"behind": 78,
+"last": "2026-09-01",
+"prs": {
+"718": "open"
+},
+"label": "open-PR",
+"commits": [
+{
+"sha": "2b53ff3e11",
+"date": "2026-09-01",
+"subject": "fine-tuning",
+"prs": [
+718
+]
+},
+{
+"sha": "d097698826",
+"date": "2026-08-29",
+"subject": "Update content descriptions for barcode images",
+"prs": [
+718
+]
+},
+{
+"sha": "66e5ec4a7e",
+"date": "2026-08-29",
+"subject": "Use LocalContext for content description in Barcode",
+"prs": [
+718
+]
+},
+{
+"sha": "a06fe869a7",
+"date": "2026-08-29",
+"subject": "Add StoreCard shape handling in PassCard.kt",
+"prs": [
+718
+]
+},
+{
+"sha": "6fe7ed357f",
+"date": "2026-08-29",
+"subject": "Add store_card_shape.xml drawable resource",
+"prs": [
+718
+]
+},
+{
+"sha": "4443a98289",
+"date": "2026-08-29",
+"subject": "Modify barcode_widget_preview.xml path data",
+"prs": [
+718
+]
+},
+{
+"sha": "e34b199533",
+"date": "2026-08-29",
+"subject": "Change barcode widget colors and path data",
+"prs": [
+718
+]
+},
+{
+"sha": "3e28872308",
+"date": "2026-08-29",
+"subject": "Increase maxLines from 1 to 2 in Barcode.kt",
+"prs": [
+718
+]
+},
+{
+"sha": "44e0cf666d",
+"date": "2026-08-28",
+"subject": "Update text resource for dropdown menu item",
+"prs": [
+718
+]
+},
+{
+"sha": "4ac114f2af",
+"date": "2026-08-28",
+"subject": "Update strings.xml by removing and adding widget strings",
+"prs": [
+718
+]
+},
+{
+"sha": "5b64ddf67a",
+"date": "2026-08-28",
+"subject": "ktlinting",
+"prs": [
+718
+]
+},
+{
+"sha": "f5dd7f8be4",
+"date": "2026-08-28",
+"subject": "ktlinting",
+"prs": [
+718
+]
+},
+{
+"sha": "e345111a74",
+"date": "2026-08-28",
+"subject": "fixing and fine-tuning",
+"prs": [
+718
+]
+},
+{
+"sha": "2278222edc",
+"date": "2026-08-25",
+"subject": "Change Flip-to-back icon alignment to BottomEnd",
+"prs": [
+718
+]
+},
+{
+"sha": "b3e224ccb6",
+"date": "2026-08-25",
+"subject": "Change Flip-to-front icon alignment to BottomEnd",
+"prs": [
+718
+]
+},
+{
+"sha": "b503cd9097",
+"date": "2026-08-25",
+"subject": "fixing and fine-tuning",
+"prs": [
+718
+]
+},
+{
+"sha": "c70010d498",
+"date": "2026-08-25",
+"subject": "fixing and fine-tuning",
+"prs": [
+718
+]
+},
+{
+"sha": "67baf0144f",
+"date": "2026-08-25",
+"subject": "fixing and fine-tuning",
+"prs": [
+718
+]
+},
+{
+"sha": "9ce60c9b08",
+"date": "2026-08-20",
+"subject": "fixing",
+"prs": [
+718
+]
+},
+{
+"sha": "5358c054c8",
+"date": "2026-08-20",
+"subject": "fixing",
+"prs": [
+718
+]
+},
+{
+"sha": "323ef89404",
+"date": "2026-08-17",
+"subject": "Refactor boarding pass check to use PassType",
+"prs": [
+718
+]
+},
+{
+"sha": "4990067deb",
+"date": "2026-08-17",
+"subject": "Simplify pass type checks and padding in PassCardFront",
+"prs": [
+718
+]
+},
+{
+"sha": "04fb9e05d0",
+"date": "2026-08-17",
+"subject": "Refactor padding in PassCardBack.kt",
+"prs": [
+718
+]
+},
+{
+"sha": "a3daec1a7a",
+"date": "2026-08-17",
+"subject": "Refactor shapeDrawableRes assignment using pass.type",
+"prs": [
+718
+]
+},
+{
+"sha": "2aef466e6e",
+"date": "2026-08-17",
+"subject": "Update icon import to use auto-mirrored version",
+"prs": [
+718
+]
+},
+{
+"sha": "f3619b77fe",
+"date": "2026-08-17",
+"subject": "Add unsupported widget message to strings.xml",
+"prs": [
+718
+]
+},
+{
+"sha": "104b9bd8d8",
+"date": "2026-08-17",
+"subject": "Fix draw size in Icon.kt",
+"prs": [
+718
+]
+},
+{
+"sha": "f092f73f24",
+"date": "2026-08-17",
+"subject": "Refactor drawing size in Icon.kt",
+"prs": [
+718
+]
+},
+{
+"sha": "75b99d59bb",
+"date": "2026-08-17",
+"subject": "Remove duplicate import of SCHEME",
+"prs": [
+718
+]
+},
+{
+"sha": "ae6610205a",
+"date": "2026-08-17",
+"subject": "Fix import statement for SHORTCUT_BASE_URI",
+"prs": [
+718
+]
+},
+{
+"sha": "38eb0680bf",
+"date": "2026-08-17",
+"subject": "Update import for SCHEME from launcher module",
+"prs": [
+718
+]
+},
+{
+"sha": "0d412f3bff",
+"date": "2026-08-17",
+"subject": "Import LocalContext and initialize context variable",
+"prs": [
+718
+]
+},
+{
+"sha": "43ecffe00b",
+"date": "2026-08-17",
+"subject": "Update transit icons to use Filled variants",
+"prs": [
+718
+]
+},
+{
+"sha": "1691437ac4",
+"date": "2026-08-17",
+"subject": "Remove duplicate import of Forward icon",
+"prs": [
+718
+]
+},
+{
+"sha": "eda648526d",
+"date": "2026-08-17",
+"subject": "Remove unused imports in LauncherService.kt",
+"prs": [
+718
+]
+},
+{
+"sha": "0aaaf223de",
+"date": "2026-08-17",
+"subject": "Rename package from shortcut to launcher",
+"prs": [
+718
+]
+},
+{
+"sha": "93836371b8",
+"date": "2026-08-17",
+"subject": "Refactor fixedColorProvider to accept a single color",
+"prs": [
+718
+]
+},
+{
+"sha": "c8e17d548c",
+"date": "2026-08-17",
+"subject": "Update icon imports to use filled variants",
+"prs": [
+718
+]
+},
+{
+"sha": "131035656f",
+"date": "2026-08-17",
+"subject": "Add new strings for widget functionality",
+"prs": [
+718
+]
+},
+{
+"sha": "d30e4619b5",
+"date": "2026-08-17",
+"subject": "Refactor PassCardFront to use shapeDrawable",
+"prs": [
+718
+]
+},
+{
+"sha": "b6a6b95e05",
+"date": "2026-08-17",
+"subject": "Change SCHEME to public and add SHORTCUT_BASE_URI",
+"prs": [
+718
+]
+},
+{
+"sha": "0ded91f0d6",
+"date": "2026-08-17",
+"subject": "Fix icon import and update launcher service method",
+"prs": [
+718
+]
+},
+{
+"sha": "730e6e964d",
+"date": "2026-08-17",
+"subject": "Update URI pattern to use SHORTCUT_BASE_URI",
+"prs": [
+718
+]
+},
+{
+"sha": "e089faecec",
+"date": "2026-08-17",
+"subject": "Clean up Icon.kt by removing unused imports",
+"prs": [
+718
+]
+},
+{
+"sha": "096b466c9e",
+"date": "2026-08-17",
+"subject": "Refactor icon imports and update context usage",
+"prs": [
+718
+]
+},
+{
+"sha": "2e83749ed3",
+"date": "2026-08-17",
+"subject": "Refactor shortcut scheme reference in MainActivity",
+"prs": [
+718
+]
+},
+{
+"sha": "81b273dee9",
+"date": "2026-08-17",
+"subject": "Refactor rememberVectorAsBitmap to include colorFilter",
+"prs": [
+718
+]
+},
+{
+"sha": "02f1d7f14f",
+"date": "2026-08-17",
+"subject": "Remove duplicate import of LauncherService",
+"prs": [
+718
+]
+},
+{
+"sha": "21c3f654bb",
+"date": "2026-08-17",
+"subject": "Replace ShortcutService with LauncherService in PassStore",
+"prs": [
+718
+]
+},
+{
+"sha": "7ddcb1ca91",
+"date": "2026-08-16",
+"subject": "Fix icon image vector from FlipToFont to FlipToFront",
+"prs": [
+718
+]
+},
+{
+"sha": "70b578bdfe",
+"date": "2026-08-16",
+"subject": "Remove unused import for java.io.File",
+"prs": [
+718
+]
+},
+{
+"sha": "9af8e1de98",
+"date": "2026-08-16",
+"subject": "Fix formatting in PassScreen.kt",
+"prs": [
+718
+]
+},
+{
+"sha": "043eeba355",
+"date": "2026-08-16",
+"subject": "Remove unnecessary whitespace in PassCardFooter.kt",
+"prs": [
+718
+]
+},
+{
+"sha": "c4630866e4",
+"date": "2026-08-16",
+"subject": "Refactor bitmap initialization for better readability",
+"prs": [
+718
+]
+},
+{
+"sha": "4bf58a6d01",
+"date": "2026-08-16",
+"subject": "Clean up imports in PrimaryContent.kt",
+"prs": [
+718
+]
+},
+{
+"sha": "896222b566",
+"date": "2026-08-16",
+"subject": "Fix formatting in LauncherButton.kt",
+"prs": [
+718
+]
+},
+{
+"sha": "9af06b1b6e",
+"date": "2026-08-16",
+"subject": "Fix ShareButton onClick lambda syntax",
+"prs": [
+718
+]
+},
+{
+"sha": "86cafd7bd9",
+"date": "2026-08-16",
+"subject": "Refactor barcode bitmap retrieval for clarity",
+"prs": [
+718
+]
+},
+{
+"sha": "77a89479da",
+"date": "2026-08-16",
+"subject": "Refactor Shortcut class and update package structure",
+"prs": [
+718
+]
+},
+{
+"sha": "410c8953d7",
+"date": "2026-08-16",
+"subject": "Refactor shortcut creation and disable methods",
+"prs": [
+718
+]
+},
+{
+"sha": "93d12a3069",
+"date": "2026-08-16",
+"subject": "Rename bitmapTargetSizePx to BITMAP_TARGET_SIZE_PX",
+"prs": [
+718
+]
+},
+{
+"sha": "0931026cef",
+"date": "2026-08-16",
+"subject": "Update transit icons to use AutoMirrored variants",
+"prs": [
+718
+]
+},
+{
+"sha": "138502b014",
+"date": "2026-08-16",
+"subject": "Refactor image rendering logic in PassCardBack",
+"prs": [
+718
+]
+},
+{
+"sha": "57611b5614",
+"date": "2026-08-16",
+"subject": "Refactor flip icon size and content description",
+"prs": [
+718
+]
+},
+{
+"sha": "c045efb5ac",
+"date": "2026-08-16",
+"subject": "Refactor Icon composable to include layout direction",
+"prs": [
+718
+]
+},
+{
+"sha": "df88aaa76c",
+"date": "2026-08-16",
+"subject": "Update icon handling in PrimaryContent.kt",
+"prs": [
+718
+]
+},
+{
+"sha": "d1cd0516ed",
+"date": "2026-08-16",
+"subject": "Delete app/src/main/res/drawable/ic_transit_boat.xml",
+"prs": [
+718
+]
+},
+{
+"sha": "0952973fbe",
+"date": "2026-08-16",
+"subject": "Delete app/src/main/res/drawable/ic_transit_bus.xml",
+"prs": [
+718
+]
+},
+{
+"sha": "833e8c1a84",
+"date": "2026-08-16",
+"subject": "Delete app/src/main/res/drawable/ic_transit_generic.xml",
+"prs": [
+718
+]
+},
+{
+"sha": "1b67812ea0",
+"date": "2026-08-16",
+"subject": "Delete app/src/main/res/drawable/ic_flip_to_back.xml",
+"prs": [
+718
+]
+},
+{
+"sha": "0ef72b59b5",
+"date": "2026-08-16",
+"subject": "Delete app/src/main/res/drawable/ic_transit_air.xml",
+"prs": [
+718
+]
+},
+{
+"sha": "864107382f",
+"date": "2026-08-16",
+"subject": "Delete app/src/main/res/drawable/ic_flip_to_front.xml",
+"prs": [
+718
+]
+},
+{
+"sha": "f9d8651dc5",
+"date": "2026-08-16",
+"subject": "Delete app/src/main/res/drawable/ic_transit_train.xml",
+"prs": [
+718
+]
+},
+{
+"sha": "d11ae3bcd0",
+"date": "2026-08-16",
+"subject": "Change flip icon to FlipToBack in PassCardFront",
+"prs": [
+718
+]
+},
+{
+"sha": "abf0074cc4",
+"date": "2026-08-16",
+"subject": "Replace Image with Icon for flip action",
+"prs": [
+718
+]
+},
+{
+"sha": "de8f7af608",
+"date": "2026-08-16",
+"subject": "Replace Image with Icon for flip action",
+"prs": [
+718
+]
+},
+{
+"sha": "9ec7f77118",
+"date": "2026-08-16",
+"subject": "Replace transit type icons with Material icons",
+"prs": [
+718
+]
+},
+{
+"sha": "451b2639d6",
+"date": "2026-08-16",
+"subject": "Add Icon composable for displaying vector images",
+"prs": [
+718
+]
+},
+{
+"sha": "06e4ed55bd",
+"date": "2026-08-16",
+"subject": "Add LauncherService for shortcut and widget management",
+"prs": [
+718
+]
+},
+{
+"sha": "ef4a137e19",
+"date": "2026-08-16",
+"subject": "Delete app/src/main/java/nz/eloque/foss_wallet/shortcut/LauncherService.kt",
+"prs": [
+718
+]
+},
+{
+"sha": "23dcf88e79",
+"date": "2026-08-16",
+"subject": "Refactor launcherService call in LauncherButton",
+"prs": [
+718
+]
+},
+{
+"sha": "ae3d831dc8",
+"date": "2026-08-16",
+"subject": "Refactor PassViewModel by removing launcherService",
+"prs": [
+718
+]
+},
+{
+"sha": "c9e9ca3e40",
+"date": "2026-08-16",
+"subject": "Use LauncherService in LauncherButton",
+"prs": [
+718
+]
+},
+{
+"sha": "c702b76d6b",
+"date": "2026-08-16",
+"subject": "Simplify createShortcut method parameters",
+"prs": [
+718
+]
+},
+{
+"sha": "18ee9e6d44",
+"date": "2026-08-16",
+"subject": "Add LauncherButton composable for adding pass to launcher",
+"prs": [
+718
+]
+},
+{
+"sha": "037c82d638",
+"date": "2026-08-16",
+"subject": "Add files via upload",
+"prs": [
+718
+]
+},
+{
+"sha": "eb334bb6e0",
+"date": "2026-08-16",
+"subject": "Refactor passRepository access and add widget preview refresh",
+"prs": [
+718
+]
+},
+{
+"sha": "d290d97db4",
+"date": "2026-08-16",
+"subject": "Replace ShortcutService with LauncherService in PassViewModel",
+"prs": [
+718
+]
+},
+{
+"sha": "b4f55f4f40",
+"date": "2026-08-16",
+"subject": "Add preview image to passcard widget info",
+"prs": [
+718
+]
+},
+{
+"sha": "be90b0e837",
+"date": "2026-08-16",
+"subject": "Add files via upload",
+"prs": [
+718
+]
+},
+{
+"sha": "47be282645",
+"date": "2026-08-16",
+"subject": "Rename package from shortcut to launcher",
+"prs": [
+718
+]
+},
+{
+"sha": "f7926cd6f8",
+"date": "2026-08-16",
+"subject": "Add LauncherService.kt to the shortcut package",
+"prs": [
+718
+]
+},
+{
+"sha": "85d053288e",
+"date": "2026-08-14",
+"subject": "Update buttons to use pass data for Launcher and Share",
+"prs": [
+718
+]
+},
+{
+"sha": "27aacc406a",
+"date": "2026-08-14",
+"subject": "Refactor icon resource assignment for transit types",
+"prs": [
+718
+]
+},
+{
+"sha": "f4364043b7",
+"date": "2026-08-14",
+"subject": "Add ShareButton composable for file sharing",
+"prs": [
+718
+]
+},
+{
+"sha": "6fad171b33",
+"date": "2026-08-14",
+"subject": "Remove add shortcut option from PassScreen",
+"prs": [
+718
+]
+},
+{
+"sha": "ba0ee484e8",
+"date": "2026-08-14",
+"subject": "Delete app/src/main/java/nz/eloque/foss_wallet/ui/screens/pass/PassShareButton.kt",
+"prs": [
+718
+]
+},
+{
+"sha": "891c6afe66",
+"date": "2026-08-14",
+"subject": "Add LauncherButton and ShareButton to PassCardFooter",
+"prs": [
+718
+]
+},
+{
+"sha": "e5761afee7",
+"date": "2026-08-13",
+"subject": "Fix formatting in libs.versions.toml",
+"prs": [
+718
+]
+},
+{
+"sha": "07a770d909",
+"date": "2026-08-13",
+"subject": "Simplify DropdownMenu structure in PassScreen",
+"prs": [
+718
+]
+},
+{
+"sha": "79e0875682",
+"date": "2026-08-13",
+"subject": "Update transit type icons for PrimaryContent",
+"prs": [
+718
+]
+},
+{
+"sha": "e0386f9657",
+"date": "2026-08-13",
+"subject": "Add ic_transit_generic vector drawable resource",
+"prs": [
+718
+]
+},
+{
+"sha": "f8ab71a391",
+"date": "2026-08-13",
+"subject": "Add vector drawable for transit train icon",
+"prs": [
+718
+]
+},
+{
+"sha": "47feb878f1",
+"date": "2026-08-13",
+"subject": "Add transit bus icon as vector drawable",
+"prs": [
+718
+]
+},
+{
+"sha": "3427cfae48",
+"date": "2026-08-13",
+"subject": "Add ic_transit_boat vector drawable resource",
+"prs": [
+718
+]
+},
+{
+"sha": "075c4a77ab",
+"date": "2026-08-13",
+"subject": "Add ic_transit_air vector drawable resource",
+"prs": [
+718
+]
+},
+{
+"sha": "1ae48cd407",
+"date": "2026-08-13",
+"subject": "Add support for boarding pass type in PassCardBack",
+"prs": [
+718
+]
+},
+{
+"sha": "15199982b8",
+"date": "2026-08-12",
+"subject": "Add handling for boarding passes in PassCardFront",
+"prs": [
+718
+]
+},
+{
+"sha": "289b8b3c7c",
+"date": "2026-08-12",
+"subject": "Implement BoardingPrimary composable for boarding passes",
+"prs": [
+718
+]
+},
+{
+"sha": "5b90896a5a",
+"date": "2026-08-12",
+"subject": "Add boarding pass image handling in PassCardFront",
+"prs": [
+718
+]
+},
+{
+"sha": "032aa3d9f9",
+"date": "2026-08-12",
+"subject": "Add boarding_pass_shape.xml vector drawable",
+"prs": [
+718
+]
+},
+{
+"sha": "e9fe4cbba5",
+"date": "2026-08-12",
+"subject": "Add ic_flip_to_front vector drawable resource",
+"prs": [
+718
+]
+},
+{
+"sha": "58a1abd81c",
+"date": "2026-08-12",
+"subject": "Add ic_flip_to_back vector drawable resource",
+"prs": [
+718
+]
+},
+{
+"sha": "3b877bf09b",
+"date": "2026-08-12",
+"subject": "Clean up PassCardFront by removing bitmap functions",
+"prs": [
+718
+]
+},
+{
+"sha": "419e634669",
+"date": "2026-08-12",
+"subject": "Add PrimaryContent composable for pass display",
+"prs": [
+718
+]
+},
+{
+"sha": "c2e001abd7",
+"date": "2026-08-12",
+"subject": "Change visibility of PassCardDefault and fixedColorProvider",
+"prs": [
+718
+]
+},
+{
+"sha": "300b427e0f",
+"date": "2026-08-12",
+"subject": "Add PassCardBack composable for wallet UI",
+"prs": [
+718
+]
+},
+{
+"sha": "ecc1dd5eab",
+"date": "2026-08-12",
+"subject": "Add showing_back preference to PassCardWidgetPrefs",
+"prs": [
+718
+]
+},
+{
+"sha": "1886920b13",
+"date": "2026-08-12",
+"subject": "Refactor Widget size mode to responsive with DpSize",
+"prs": [
+718
+]
+},
+{
+"sha": "4816468064",
+"date": "2026-08-12",
+"subject": "Update passcard widget configuration and properties",
+"prs": [
+718
+]
+},
+{
+"sha": "ec2e14948e",
+"date": "2026-08-12",
+"subject": "Replace PassCardGlance with PassCardFront",
+"prs": [
+718
+]
+},
+{
+"sha": "567540757a",
+"date": "2026-08-12",
+"subject": "Refactor PassCardGlance to PassCardFront and update defaults",
+"prs": [
+718
+]
+},
+{
+"sha": "235fcc002a",
+"date": "2026-08-12",
+"subject": "Remove unused import for ColorProvider",
+"prs": [
+718
+]
+},
+{
+"sha": "c22c73460e",
+"date": "2026-08-11",
+"subject": "fixing",
+"prs": [
+718
+]
+},
+{
+"sha": "8b7fa23c13",
+"date": "2026-08-11",
+"subject": "fixing",
+"prs": [
+718
+]
+},
+{
+"sha": "dfc83ea877",
+"date": "2026-08-09",
+"subject": "Squash",
+"prs": [
+718
+]
+}
+]
+},
+{
+"branch": "JSchmerling/dm",
+"tip": "b4c246d7a1",
+"unique": 10,
+"behind": 71,
+"last": "2026-09-08",
+"prs": {
+"546": "open"
+},
+"label": "open-PR",
+"commits": [
+{
+"sha": "b4c246d7a1",
+"date": "2026-09-08",
+"subject": "fine-tuning",
+"prs": [
+546
+]
+},
+{
+"sha": "68fd48d5f6",
+"date": "2026-09-04",
+"subject": "Refactor barcode indicator colors using contentColor",
+"prs": [
+546
+]
+},
+{
+"sha": "8dfa846ae5",
+"date": "2026-04-10",
+"subject": "Refactor Color extension functions for readability",
+"prs": [
+546
+]
+},
+{
+"sha": "3805a833d9",
+"date": "2026-03-26",
+"subject": "fixing",
+"prs": [
+546
+]
+},
+{
+"sha": "c2638bbff5",
+"date": "2026-03-26",
+"subject": "Update ExtensionFunctions.kt",
+"prs": [
+546
+]
+},
+{
+"sha": "1cfac2ceed",
+"date": "2026-03-26",
+"subject": "fixing",
+"prs": [
+546
+]
+},
+{
+"sha": "9525d7099c",
+"date": "2026-03-26",
+"subject": "Update ExtensionFunctions.kt",
+"prs": [
+546
+]
+},
+{
+"sha": "e110b40f49",
+"date": "2026-03-26",
+"subject": "Update ColorDeriving.kt",
+"prs": [
+546
+]
+},
+{
+"sha": "27fbcdebc6",
+"date": "2026-03-26",
+"subject": "Update ExtensionFunctions.kt",
+"prs": [
+546
+]
+},
+{
+"sha": "939c2aee54",
+"date": "2026-03-26",
+"subject": "Update ColorDeriving.kt",
+"prs": [
+546
+]
+}
+]
+},
+{
+"branch": "JSchmerling/readme-update",
+"tip": "a9352d47c5",
+"unique": 6,
+"behind": 162,
+"last": "2026-05-24",
+"prs": {
+"622": "open"
+},
+"label": "open-PR",
+"commits": [
+{
+"sha": "a9352d47c5",
+"date": "2026-05-24",
+"subject": "Update SVG metadata for fosswallet-icon",
+"prs": [
+622
+]
+},
+{
+"sha": "59281d64ab",
+"date": "2026-05-24",
+"subject": "Fix typos in Gadgetbridge integration instructions",
+"prs": [
+622
+]
+},
+{
+"sha": "b84c0bf40f",
+"date": "2026-05-24",
+"subject": "Reduce logo size in README.md",
+"prs": [
+622
+]
+},
+{
+"sha": "2607a2f89d",
+"date": "2026-05-24",
+"subject": "Adjust logo size in README",
+"prs": [
+622
+]
+},
+{
+"sha": "a6ef3243bf",
+"date": "2026-05-24",
+"subject": "Update logo and Gadgetbridge integration details",
+"prs": [
+622
+]
+},
+{
+"sha": "6ea4808ab9",
+"date": "2026-05-24",
+"subject": "Add fosswallet icon SVG file",
+"prs": [
+622
+]
+}
+]
+},
+{
+"branch": "JSchmerling/suspend-addendum",
+"tip": "312c0a32f2",
+"unique": 10,
+"behind": 161,
+"last": "2026-06-05",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "312c0a32f2",
+"date": "2026-06-05",
+"subject": "Refactor navigation to use coroutine for saving pass",
+"prs": []
+},
+{
+"sha": "006973ed9c",
+"date": "2026-06-05",
+"subject": "Change saveBcbpPass to a suspend function",
+"prs": []
+},
+{
+"sha": "723364802d",
+"date": "2026-06-05",
+"subject": "Refactor ViewModel functions to use suspend",
+"prs": []
+},
+{
+"sha": "303841d4ea",
+"date": "2026-05-24",
+"subject": "Simplify delete call in PassScreen",
+"prs": []
+},
+{
+"sha": "524776ad56",
+"date": "2026-05-23",
+"subject": "Change saveBcbpPass to use coroutine scope",
+"prs": []
+},
+{
+"sha": "7370f2dfd3",
+"date": "2026-05-23",
+"subject": "Refactor ScanView to remove coroutine scope usage",
+"prs": []
+},
+{
+"sha": "c70a8a806d",
+"date": "2026-05-23",
+"subject": "Change preference functions to suspend functions",
+"prs": []
+},
+{
+"sha": "89a12b7746",
+"date": "2026-05-23",
+"subject": "Refactor suspend functions to use viewModelScope",
+"prs": []
+},
+{
+"sha": "c78b6d6419",
+"date": "2026-05-23",
+"subject": "Refactor SettingsView to remove coroutine scope usage",
+"prs": []
+},
+{
+"sha": "7f9e1a498f",
+"date": "2026-05-23",
+"subject": "Refactor settings methods to use IO dispatcher",
+"prs": []
+}
+]
+},
+{
+"branch": "LeechCoder3/main",
+"tip": "5ad9cda900",
+"unique": 20,
+"behind": 41,
+"last": "2026-10-15",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "5ad9cda900",
+"date": "2026-10-15",
+"subject": "Fix size2",
+"prs": []
+},
+{
+"sha": "c86605a7ff",
+"date": "2026-10-15",
+"subject": "Fix size",
+"prs": []
+},
+{
+"sha": "ffe5e4152c",
+"date": "2026-10-14",
+"subject": "Fix persistent APK debug signing",
+"prs": []
+},
+{
+"sha": "959832f99b",
+"date": "2026-10-14",
+"subject": "APK Sig_fix",
+"prs": []
+},
+{
+"sha": "82ffc9a9e9",
+"date": "2026-10-14",
+"subject": "APK Sig",
+"prs": []
+},
+{
+"sha": "af34a12672",
+"date": "2026-10-14",
+"subject": "Widget V7 rounded corners and stable APK updates",
+"prs": []
+},
+{
+"sha": "8a15b6f2da",
+"date": "2026-10-14",
+"subject": "Align compact widget with launcher grid",
+"prs": []
+},
+{
+"sha": "f72cde220d",
+"date": "2026-10-14",
+"subject": "Add Liquid Glass widgets V6",
+"prs": []
+},
+{
+"sha": "d61576138c",
+"date": "2026-10-14",
+"subject": "Fix widget RemoteViews inflation",
+"prs": []
+},
+{
+"sha": "4e133991a6",
+"date": "2026-10-14",
+"subject": "Add original pass colors and logos to widget",
+"prs": []
+},
+{
+"sha": "1a07d6ffb7",
+"date": "2026-10-14",
+"subject": "Fix Android SDK 37 and workflow syntax",
+"prs": []
+},
+{
+"sha": "b07c1e6458",
+"date": "2026-10-14",
+"subject": "Remove empty line from build-pass-widget.yml",
+"prs": []
+},
+{
+"sha": "451fb66fe4",
+"date": "2026-10-14",
+"subject": "Fix duplicate APK upload step in workflow",
+"prs": []
+},
+{
+"sha": "d827542f2b",
+"date": "2026-10-14",
+"subject": "Correct artifact upload configuration",
+"prs": []
+},
+{
+"sha": "1ecf81885d",
+"date": "2026-10-14",
+"subject": "Update Android SDK setup in build workflow",
+"prs": []
+},
+{
+"sha": "2a6467ce02",
+"date": "2026-10-14",
+"subject": "Update GitHub Actions workflow for Android build",
+"prs": []
+},
+{
+"sha": "8b94400b74",
+"date": "2026-10-14",
+"subject": "Fix indentation in build-pass-widget.yml",
+"prs": []
+},
+{
+"sha": "b647d3a839",
+"date": "2026-10-14",
+"subject": "Fix Android SDK installation",
+"prs": []
+},
+{
+"sha": "c2027aa09d",
+"date": "2026-10-14",
+"subject": "Fix Android SDK installation",
+"prs": []
+},
+{
+"sha": "7a41399ffc",
+"date": "2026-10-14",
+"subject": "Add FossWallet homescreen widget",
+"prs": []
+}
+]
+},
+{
+"branch": "PaperTobi/main",
+"tip": "4e8bc67ca1",
+"unique": 15,
+"behind": 1,
+"last": "2026-11-29",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "f38cbe505f",
+"date": "2026-11-10",
+"subject": "remove fastlane",
+"prs": []
+},
+{
+"sha": "297c591c30",
+"date": "2026-11-01",
+"subject": "Update build.gradle.kts",
+"prs": []
+},
+{
+"sha": "75083ea0ce",
+"date": "2026-11-01",
+"subject": "remove fastlane",
+"prs": []
+},
+{
+"sha": "2cbc2adfbd",
+"date": "2026-10-09",
+"subject": "Update version code and name to 0.0.6",
+"prs": []
+},
+{
+"sha": "42e88f4215",
+"date": "2026-09-19",
+"subject": "Remove instrumentation test runner",
+"prs": []
+},
+{
+"sha": "a8cc12a2f2",
+"date": "2026-09-19",
+"subject": "Update build.gradle.kts",
+"prs": []
+},
+{
+"sha": "025eaf2d07",
+"date": "2026-09-19",
+"subject": "Remove changelog metadata",
+"prs": []
+},
+{
+"sha": "e162ca8daa",
+"date": "2026-09-13",
+"subject": "Update build.gradle.kts",
+"prs": []
+},
+{
+"sha": "46ee450496",
+"date": "2026-09-04",
+"subject": "Bump versionCode to 3 and versionName to 0.0.3",
+"prs": []
+},
+{
+"sha": "88350e1f4d",
+"date": "2026-08-19",
+"subject": "Update dependabot.yml to remove unnecessary updates",
+"prs": []
+},
+{
+"sha": "2c6a6535a7",
+"date": "2026-08-19",
+"subject": "Update create-release.yml with permissions and concurrency",
+"prs": []
+},
+{
+"sha": "338cfea4f5",
+"date": "2026-08-11",
+"subject": "Update version code and name to 2 and 0.0.2",
+"prs": []
+},
+{
+"sha": "60d234af01",
+"date": "2026-08-04",
+"subject": "Remove unused GitHub workflow files",
+"prs": []
+},
+{
+"sha": "27ac9f41e5",
+"date": "2026-08-04",
+"subject": "Rename app name to Wallet",
+"prs": []
+},
+{
+"sha": "527b1675a7",
+"date": "2026-08-04",
+"subject": "Remove Fastlane metadata and Play release flow",
+"prs": []
+}
+]
+},
+{
+"branch": "Vader77Darth/gesture-bar-fix",
+"tip": "bdc6763064",
+"unique": 1,
+"behind": 68,
+"last": "2026-09-12",
+"prs": {
+"739": "open"
+},
+"label": "open-PR",
+"commits": [
+{
+"sha": "bdc6763064",
+"date": "2026-09-12",
+"subject": "Gesture Bar background fixed",
+"prs": [
+739
+]
+}
+]
+},
+{
+"branch": "adzwoolly/feature/pass-editing",
+"tip": "b91aeac23e",
+"unique": 1,
+"behind": 182,
+"last": "2026-05-17",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "b91aeac23e",
+"date": "2026-05-17",
+"subject": "Add pass editing, custom fields, and hex colour input",
+"prs": []
+}
+]
+},
+{
+"branch": "adzwoolly/main",
+"tip": "12ecc58da6",
+"unique": 105,
+"behind": 182,
+"last": "2026-06-05",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "12ecc58da6",
+"date": "2026-06-05",
+"subject": "fix: include background image in backup export",
+"prs": []
+},
+{
+"sha": "9a2ed19a43",
+"date": "2026-06-04",
+"subject": "feat: include date in backup filename",
+"prs": []
+},
+{
+"sha": "bfd642f10e",
+"date": "2026-06-04",
+"subject": "feat: auto-group boarding passes and event tickets by groupingIdentifier",
+"prs": []
+},
+{
+"sha": "3956bc83c0",
+"date": "2026-06-03",
+"subject": "fix: use hex integer from pass ID for tilt key instead of String.hashCode()",
+"prs": []
+},
+{
+"sha": "03c967311b",
+"date": "2026-06-03",
+"subject": "fix: use spec aspect ratio for strip image instead of fixed height",
+"prs": []
+},
+{
+"sha": "4540b1c2a0",
+"date": "2026-06-03",
+"subject": "fix: delete image file on disk when bitmap is null during save",
+"prs": []
+},
+{
+"sha": "1610eb9247",
+"date": "2026-06-03",
+"subject": "fix: use hex integer from pass ID for tilt key instead of String.hashCode()",
+"prs": []
+},
+{
+"sha": "770d7af54a",
+"date": "2026-06-02",
+"subject": "fix: log image load failures; clear Coil memory cache after saving a pass",
+"prs": []
+},
+{
+"sha": "3e1b8378ec",
+"date": "2026-06-01",
+"subject": "fix: log image load failures and invalidate Coil cache after saving a pass",
+"prs": []
+},
+{
+"sha": "8bece1bbd2",
+"date": "2026-06-01",
+"subject": "refactor: move background image into Appearance sheet; drop unevidenced gradient overlay",
+"prs": []
+},
+{
+"sha": "5346e9182f",
+"date": "2026-06-01",
+"subject": "feat: support background images on passes per PKPass spec",
+"prs": []
+},
+{
+"sha": "6b617e2483",
+"date": "2026-06-01",
+"subject": "fix: show strip images on generic and store card passes per PKPass spec",
+"prs": []
+},
+{
+"sha": "bd8e9b0999",
+"date": "2026-06-01",
+"subject": "fix: stop tall group fan cards clipping at the top of the collapsed card",
+"prs": []
+},
+{
+"sha": "dab689523d",
+"date": "2026-06-01",
+"subject": "fix: pass group display, archive grouping, and wallet scroll memory",
+"prs": []
+},
+{
+"sha": "8222899637",
+"date": "2026-05-31",
+"subject": "feat: enhance Realtime Tickets passes with train type and station locations",
+"prs": []
+},
+{
+"sha": "e6557f6414",
+"date": "2026-05-31",
+"subject": "style: apply ktlint formatting across the codebase",
+"prs": []
+},
+{
+"sha": "a173f04390",
+"date": "2026-05-31",
+"subject": "fix: give detail card top spacing so its shadow isn't clipped by the title bar",
+"prs": []
+},
+{
+"sha": "3744232953",
+"date": "2026-05-30",
+"subject": "fix: drop low-contrast border on detail card (shadow already separates it)",
+"prs": []
+},
+{
+"sha": "0ed0db6a8f",
+"date": "2026-05-30",
+"subject": "feat: faint border for cards that barely contrast with the app background",
+"prs": []
+},
+{
+"sha": "0075c402aa",
+"date": "2026-05-30",
+"subject": "fix: remove stray shape behind add FAB",
+"prs": []
+},
+{
+"sha": "2c9cf4374f",
+"date": "2026-05-30",
+"subject": "feat: remove logo background so pass logos blend into the card",
+"prs": []
+},
+{
+"sha": "778cab64c1",
+"date": "2026-05-30",
+"subject": "feat: pin top bar, keep status bar transparent, reduce blob blur",
+"prs": []
+},
+{
+"sha": "1bff1eacdf",
+"date": "2026-05-30",
+"subject": "fix: centre boarding transit icon on the value text",
+"prs": []
+},
+{
+"sha": "8a8b4d5304",
+"date": "2026-05-30",
+"subject": "fix: soften bottom inner-shadow gradient, strengthen card drop shadow",
+"prs": []
+},
+{
+"sha": "a3c4b1f2b7",
+"date": "2026-05-30",
+"subject": "fix: soften inset barcode panel shadow (6dp -> 2dp)",
+"prs": []
+},
+{
+"sha": "0bae5b29f8",
+"date": "2026-05-30",
+"subject": "fix: perforation notches are real cutouts, not painted circles",
+"prs": []
+},
+{
+"sha": "5cd7378029",
+"date": "2026-05-30",
+"subject": "feat: detail-card refinements \u2014 perforation, transit icon, shadows, editor labels",
+"prs": []
+},
+{
+"sha": "e2c81145b4",
+"date": "2026-05-30",
+"subject": "feat: add toggle arrow to group count and loosen stack spacing",
+"prs": []
+},
+{
+"sha": "77f4e5065c",
+"date": "2026-05-30",
+"subject": "fix: group stacks as one slot during collapse from a stacked state",
+"prs": []
+},
+{
+"sha": "3145cae83f",
+"date": "2026-05-30",
+"subject": "feat: group container replaces brace (phase 3 stage 2)",
+"prs": []
+},
+{
+"sha": "ba847e6e4f",
+"date": "2026-05-30",
+"subject": "fix: eliminate jumps in group morph (tilt, size, position)",
+"prs": []
+},
+{
+"sha": "d91b847322",
+"date": "2026-05-30",
+"subject": "fix: keep nearby pill on the card across the group morph",
+"prs": []
+},
+{
+"sha": "8b8b6668f5",
+"date": "2026-05-30",
+"subject": "feat: seamless scale-up morph for group expand/collapse",
+"prs": []
+},
+{
+"sha": "c4e3a68c3d",
+"date": "2026-05-30",
+"subject": "feat: collapsed group fans scaled real cards",
+"prs": []
+},
+{
+"sha": "31436143e7",
+"date": "2026-05-30",
+"subject": "feat: animate group expand/collapse from a stable position",
+"prs": []
+},
+{
+"sha": "286986a34a",
+"date": "2026-05-30",
+"subject": "feat: tune stack-pile density for more open shallow stacks",
+"prs": []
+},
+{
+"sha": "f8fb899971",
+"date": "2026-05-30",
+"subject": "refactor: rewrite wallet stack-pile with a single dynamic position model",
+"prs": []
+},
+{
+"sha": "853ebf5b10",
+"date": "2026-05-29",
+"subject": "feat: card realism overlays \u2014 noise grain and stronger top highlight",
+"prs": []
+},
+{
+"sha": "8f4d83833d",
+"date": "2026-05-29",
+"subject": "feat: pill background on nearby pass header",
+"prs": []
+},
+{
+"sha": "04c1ebbf65",
+"date": "2026-05-29",
+"subject": "feat: persist expanded group state across navigation",
+"prs": []
+},
+{
+"sha": "b1ae26099f",
+"date": "2026-05-29",
+"subject": "fix: last card scroll limit based on viewport and stack height",
+"prs": []
+},
+{
+"sha": "878129afc9",
+"date": "2026-05-29",
+"subject": "feat: dynamic group brace sizing in stack pile",
+"prs": []
+},
+{
+"sha": "3050abd361",
+"date": "2026-05-29",
+"subject": "feat: enforce 148dp minimum card height in wallet pile",
+"prs": []
+},
+{
+"sha": "842a477e20",
+"date": "2026-05-29",
+"subject": "fix: preserve stack pile scroll position across navigation",
+"prs": []
+},
+{
+"sha": "5ec4369ca5",
+"date": "2026-05-29",
+"subject": "fix: single-click pass navigation in stack pile",
+"prs": []
+},
+{
+"sha": "3d55de52c6",
+"date": "2026-05-29",
+"subject": "fix: stable height map and direct group expand in stack pile",
+"prs": []
+},
+{
+"sha": "023bb1c425",
+"date": "2026-05-29",
+"subject": "fix: include locationEnabled in backup/restore",
+"prs": []
+},
+{
+"sha": "de0c4621f3",
+"date": "2026-05-26",
+"subject": "feat: split Scan QR into Camera and Screenshot options",
+"prs": []
+},
+{
+"sha": "58246e4515",
+"date": "2026-05-26",
+"subject": "fix: remove drop zone from AddPassScreen \u2014 drag-and-drop isn't practical on Android",
+"prs": []
+},
+{
+"sha": "b1f85e4b3c",
+"date": "2026-05-26",
+"subject": "feat: add pass screen with from-file, from-URL, scan QR, and manual options",
+"prs": []
+},
+{
+"sha": "8076d6365f",
+"date": "2026-05-26",
+"subject": "fix: use monochrome icon in wallet header, larger size",
+"prs": []
+},
+{
+"sha": "0763cb5b4a",
+"date": "2026-05-26",
+"subject": "fix: filter pills extend edge-to-edge, no longer clipped",
+"prs": []
+},
+{
+"sha": "7874be8cb9",
+"date": "2026-05-26",
+"subject": "feat: replace wallet header text with app icon; fix FAB menu label visibility",
+"prs": []
+},
+{
+"sha": "d5062d867c",
+"date": "2026-05-26",
+"subject": "feat: full-screen blob backdrop with wonky blurred shapes + pill fixes",
+"prs": []
+},
+{
+"sha": "95ddc5594b",
+"date": "2026-05-25",
+"subject": "feat: design redesign \u2014 GroupCard title row, expand/collapse groups, InStackLiveHeader, second blob",
+"prs": []
+},
+{
+"sha": "a7cfc57923",
+"date": "2026-05-24",
+"subject": "chore: ignore plugin-generated screenshotTestDebug source set",
+"prs": []
+},
+{
+"sha": "a45c59f6af",
+"date": "2026-05-24",
+"subject": "feat: compose preview screenshot testing + GroupCard and PassEditor fixes",
+"prs": []
+},
+{
+"sha": "9d9aeb4b8e",
+"date": "2026-05-24",
+"subject": "feat: polish pass detail card and wallet backdrop",
+"prs": []
+},
+{
+"sha": "c4dbbf8aa8",
+"date": "2026-05-22",
+"subject": "feat: unified pass detail card with perforation strip",
+"prs": []
+},
+{
+"sha": "4e168426a6",
+"date": "2026-05-22",
+"subject": "fix: measure actual card height for pile spacing instead of fixed estimate",
+"prs": []
+},
+{
+"sha": "4b07acf74e",
+"date": "2026-05-22",
+"subject": "fix: keep filter chips visible when active filter yields no passes",
+"prs": []
+},
+{
+"sha": "c6f0cda375",
+"date": "2026-05-22",
+"subject": "feat: design pass card in detail, LiveBanner, tap-to-unstack",
+"prs": []
+},
+{
+"sha": "a237a60255",
+"date": "2026-05-22",
+"subject": "feat: replace FilterBlock with horizontally-scrollable chip filter row",
+"prs": []
+},
+{
+"sha": "c07d868fa0",
+"date": "2026-05-22",
+"subject": "feat: apply FossWallet design token colour palette",
+"prs": []
+},
+{
+"sha": "44b5b45ee9",
+"date": "2026-05-22",
+"subject": "feat: add LocationCard component and integrate into pass detail",
+"prs": []
+},
+{
+"sha": "8a27de1d03",
+"date": "2026-05-22",
+"subject": "feat: initial UI/UX rewrite - pass cards, pile home, fan-grid groups",
+"prs": []
+},
+{
+"sha": "87b5463dde",
+"date": "2026-05-22",
+"subject": "fix: remove artificial 29-char limit on pass name",
+"prs": []
+},
+{
+"sha": "9b997f2685",
+"date": "2026-05-22",
+"subject": "fix: resolve two build warnings",
+"prs": []
+},
+{
+"sha": "2ce3765dcd",
+"date": "2026-05-22",
+"subject": "refactor: replace SharedPreferences with DataStore in SettingsStore and NearbyPassesStore",
+"prs": []
+},
+{
+"sha": "3a13c31a83",
+"date": "2026-05-22",
+"subject": "refactor: fix Loader layering violation and move filters to ViewModel",
+"prs": []
+},
+{
+"sha": "df22532dae",
+"date": "2026-05-22",
+"subject": "refactor: eliminate tech debt across model, persistence, and DI layers",
+"prs": []
+},
+{
+"sha": "747d653d7d",
+"date": "2026-05-22",
+"subject": "chore: pin M3 to stable 1.4.0, drop accompanist, migrate date pickers, upgrade ZXing",
+"prs": []
+},
+{
+"sha": "b4d4357c9e",
+"date": "2026-05-21",
+"subject": "refactor: fix ViewModel scoping, inject PassLoader, drop LinkedList, upgrade Coil 3",
+"prs": []
+},
+{
+"sha": "21f4bb51cf",
+"date": "2026-05-21",
+"subject": "fix: six code-quality issues across persistence and UI layers",
+"prs": []
+},
+{
+"sha": "03d0e41974",
+"date": "2026-05-21",
+"subject": "fix: resolve five critical bugs in search, API, logging, and VM scoping",
+"prs": []
+},
+{
+"sha": "d9a7dd1a19",
+"date": "2026-05-20",
+"subject": "Improve widget appearance with border, shadow, logo, and spacing",
+"prs": []
+},
+{
+"sha": "64284b96d3",
+"date": "2026-05-20",
+"subject": "style: apply ktlint formatting",
+"prs": []
+},
+{
+"sha": "a91b06f3f3",
+"date": "2026-05-20",
+"subject": "Add nearby passes home screen widget",
+"prs": []
+},
+{
+"sha": "e55f223062",
+"date": "2026-05-19",
+"subject": "Fix logoText being overwritten by description on save",
+"prs": []
+},
+{
+"sha": "e7b59a4934",
+"date": "2026-05-19",
+"subject": "Show grouped passes as nearby and fix sort order in wallet",
+"prs": []
+},
+{
+"sha": "f88c06dca1",
+"date": "2026-05-19",
+"subject": "Switch location tracking to a foreground service to fix background notifications",
+"prs": []
+},
+{
+"sha": "929dbfaf48",
+"date": "2026-05-19",
+"subject": "Add create related pass feature",
+"prs": []
+},
+{
+"sha": "7c5c357e6f",
+"date": "2026-05-19",
+"subject": "Remove pass toning in group cards to preserve original pass colours",
+"prs": []
+},
+{
+"sha": "e604e8a239",
+"date": "2026-05-18",
+"subject": "Add per-pass maxDistance support and re-evaluate nearby passes on save",
+"prs": []
+},
+{
+"sha": "62fc95d4f9",
+"date": "2026-05-18",
+"subject": "Increase nearby pass detection radius from 50m to 100m",
+"prs": []
+},
+{
+"sha": "2a04bf5e40",
+"date": "2026-05-18",
+"subject": "Add relevantText field to location editor and nearby notifications",
+"prs": []
+},
+{
+"sha": "65127d6f30",
+"date": "2026-05-18",
+"subject": "Add location-based pass surfacing and app version footer",
+"prs": []
+},
+{
+"sha": "b8115b799c",
+"date": "2026-05-18",
+"subject": "Add AGENTS.md and CLAUDE.md for agent orientation",
+"prs": []
+},
+{
+"sha": "15f69701ad",
+"date": "2026-05-18",
+"subject": "Add full backup export and import (.fosswallet)",
+"prs": []
+},
+{
+"sha": "468eae7123",
+"date": "2026-05-18",
+"subject": "Support multiple locations in pass editor and view",
+"prs": []
+},
+{
+"sha": "d29464ff5f",
+"date": "2026-05-17",
+"subject": "Add descriptions to metadata sheet fields",
+"prs": []
+},
+{
+"sha": "61921fa981",
+"date": "2026-05-17",
+"subject": "Split appearance and metadata into separate editor sheets",
+"prs": []
+},
+{
+"sha": "ef9f08eabf",
+"date": "2026-05-17",
+"subject": "Parse and persist location relevantText; fix LocationButton string",
+"prs": []
+},
+{
+"sha": "ca09d78a46",
+"date": "2026-05-17",
+"subject": "Fix navigation stack and animation after editing a pass",
+"prs": []
+},
+{
+"sha": "2d5f75fccb",
+"date": "2026-05-17",
+"subject": "Make URLs in back fields tappable",
+"prs": []
+},
+{
+"sha": "041cf4b909",
+"date": "2026-05-17",
+"subject": "Add supporting description to barcode alt text field",
+"prs": []
+},
+{
+"sha": "3457f565e8",
+"date": "2026-05-17",
+"subject": "Add install.sh to deploy debug or release APK via adb",
+"prs": []
+},
+{
+"sha": "7fbd96f006",
+"date": "2026-05-17",
+"subject": "Gitignore build-release.sh for local signing script",
+"prs": []
+},
+{
+"sha": "84f169819c",
+"date": "2026-05-17",
+"subject": "Read release signing config from local.properties with env var fallback",
+"prs": []
+},
+{
+"sha": "12a641d71c",
+"date": "2026-05-17",
+"subject": "Change applicationId to uk.adamwoollen.fosswallet",
+"prs": []
+},
+{
+"sha": "47b4cae6c1",
+"date": "2026-05-17",
+"subject": "Add per-pass-type field examples to field editor sheet",
+"prs": []
+},
+{
+"sha": "d62d2b7c8e",
+"date": "2026-05-17",
+"subject": "Replace form-based editor with visual pass editor",
+"prs": []
+},
+{
+"sha": "d560e72cdc",
+"date": "2026-05-17",
+"subject": "Add missing transit_type string resource",
+"prs": []
+},
+{
+"sha": "2ce8814603",
+"date": "2026-05-17",
+"subject": "Restrict images to pass types that support them per PassKit spec",
+"prs": []
+},
+{
+"sha": "b91aeac23e",
+"date": "2026-05-17",
+"subject": "Add pass editing, custom fields, and hex colour input",
+"prs": []
+}
+]
+},
+{
+"branch": "airon90/82-deutschland-ticket-layout",
+"tip": "2a2e7a3c74",
+"unique": 2,
+"behind": 853,
+"last": "2025-06-06",
+"prs": {
+"101": "closed"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "2a2e7a3c74",
+"date": "2025-06-06",
+"subject": "Add additional padding around DTicket card",
+"prs": [
+101
+]
+},
+{
+"sha": "37858f3291",
+"date": "2025-06-06",
+"subject": "Add DeutschlandTicket display",
+"prs": [
+101
+]
+}
+]
+},
+{
+"branch": "airon90/83-swipe-between-grouped-passes-in-pass-view",
+"tip": "95b57352ed",
+"unique": 2,
+"behind": 863,
+"last": "2025-06-05",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "95b57352ed",
+"date": "2025-06-05",
+"subject": "Add rudimentary initial implementation",
+"prs": []
+},
+{
+"sha": "683fb4fb8b",
+"date": "2025-06-05",
+"subject": "Move passview to upper package",
+"prs": []
+}
+]
+},
+{
+"branch": "demrk58/main",
+"tip": "9ef7dbf456",
+"unique": 2,
+"behind": 191,
+"last": "2026-05-10",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "9ef7dbf456",
+"date": "2026-05-10",
+"subject": "Complete rebranding: FossWallet \u2192 Interwallet with Aksis development branding\\n\\n- Updated package name from nz.eloque.foss_wallet to com.aksis.interwallet\\n- Updated all theme references from Theme.FossWallet to Theme.Interwallet\\n- Updated app name in strings.xml to Interwallet\\n- Updated permission references and descriptions\\n- Updated deep link scheme from fosswallet to interwallet\\n- Updated about text to \\\"Made with \u2764 by Aksis Development\\\"\\n- All UI strings and manifest references updated",
+"prs": []
+},
+{
+"sha": "7633b2a4ea",
+"date": "2026-05-10",
+"subject": "Rebrand FossWallet to Interwallet - Add Aksis development attribution and credit original author SeineEloquenz",
+"prs": []
+}
+]
+},
+{
+"branch": "iByteABit256/fix/flipped-sort-options",
+"tip": "486a7f80d7",
+"unique": 1,
+"behind": 200,
+"last": "2026-04-22",
+"prs": {
+"588": "closed"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "486a7f80d7",
+"date": "2026-04-22",
+"subject": "Fixed newest/oldest sort options being opposite",
+"prs": [
+588
+]
+}
+]
+},
+{
+"branch": "kl3pt0gr4ph/feat/405-export-created-passes",
+"tip": "430656200e",
+"unique": 1,
+"behind": 79,
+"last": "2026-08-13",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "430656200e",
+"date": "2026-08-13",
+"subject": "add PassContentSerializer as the inverse of Field Parser",
+"prs": []
+}
+]
+},
+{
+"branch": "mintsoft/main",
+"tip": "feb27b9194",
+"unique": 6,
+"behind": 298,
+"last": "2026-02-05",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "08eca60789",
+"date": "2025-07-28",
+"subject": "ignore failures (it errors when there aren't changes)",
+"prs": []
+},
+{
+"sha": "2775665a9f",
+"date": "2025-07-27",
+"subject": "Swap to fork-sync",
+"prs": []
+},
+{
+"sha": "f3c1ec1b88",
+"date": "2025-07-27",
+"subject": "v1 is dead, latest?",
+"prs": []
+},
+{
+"sha": "e0b9fd7867",
+"date": "2025-07-27",
+"subject": "Add manual triggering",
+"prs": []
+},
+{
+"sha": "530474e0ca",
+"date": "2025-07-27",
+"subject": "main not master",
+"prs": []
+},
+{
+"sha": "d63ac195dd",
+"date": "2025-07-27",
+"subject": "Fork autosync",
+"prs": []
+}
+]
+},
+{
+"branch": "mintsoft/master",
+"tip": "5bac480b31",
+"unique": 1,
+"behind": 96,
+"last": "2026-08-01",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "2a9e0322da",
+"date": "2026-02-06",
+"subject": "New strat, sync into a branch and merge from there",
+"prs": []
+}
+]
+},
+{
+"branch": "mintsoft/names",
+"tip": "b2e0f23777",
+"unique": 17,
+"behind": 96,
+"last": "2026-08-01",
+"prs": {
+"212": "closed"
+},
+"label": "partly-PR+12-no-PR",
+"commits": [
+{
+"sha": "2a9e0322da",
+"date": "2026-02-06",
+"subject": "New strat, sync into a branch and merge from there",
+"prs": []
+},
+{
+"sha": "3648c1a120",
+"date": "2026-02-06",
+"subject": "Fixing merge messup and moving into the Footer vs the old DateRow",
+"prs": []
+},
+{
+"sha": "08eca60789",
+"date": "2025-07-28",
+"subject": "ignore failures (it errors when there aren't changes)",
+"prs": []
+},
+{
+"sha": "8ae5680cc0",
+"date": "2025-07-28",
+"subject": "Only displaying name on list view",
+"prs": []
+},
+{
+"sha": "c3abe59ba7",
+"date": "2025-07-27",
+"subject": "Padding this out so it works better",
+"prs": []
+},
+{
+"sha": "ca6b916241",
+"date": "2025-07-27",
+"subject": "See if we can get this to layout better",
+"prs": []
+},
+{
+"sha": "aaa9837882",
+"date": "2025-07-27",
+"subject": "Adding fallback mechanism for the variety of different keys for name, I've checked EasyJet, Tui, SwissAir, Brussels Air",
+"prs": []
+},
+{
+"sha": "2775665a9f",
+"date": "2025-07-27",
+"subject": "Swap to fork-sync",
+"prs": []
+},
+{
+"sha": "f3c1ec1b88",
+"date": "2025-07-27",
+"subject": "v1 is dead, latest?",
+"prs": []
+},
+{
+"sha": "e0b9fd7867",
+"date": "2025-07-27",
+"subject": "Add manual triggering",
+"prs": []
+},
+{
+"sha": "530474e0ca",
+"date": "2025-07-27",
+"subject": "main not master",
+"prs": []
+},
+{
+"sha": "d63ac195dd",
+"date": "2025-07-27",
+"subject": "Fork autosync",
+"prs": []
+},
+{
+"sha": "a838962cb0",
+"date": "2025-07-26",
+"subject": "Whitespace tidy",
+"prs": [
+212
+]
+},
+{
+"sha": "76d5c0d232",
+"date": "2025-07-26",
+"subject": "Removing the setting, we'll deal with it if neeed",
+"prs": [
+212
+]
+},
+{
+"sha": "7e97490e32",
+"date": "2025-07-26",
+"subject": "Actually, sod making this a setting",
+"prs": [
+212
+]
+},
+{
+"sha": "6481a9511f",
+"date": "2025-07-26",
+"subject": "Adding the name from the auxilary data, this is from an example EasyJet pkpass that I have to hand, no idea if it is valid for all",
+"prs": [
+212
+]
+},
+{
+"sha": "9cb0493773",
+"date": "2025-07-26",
+"subject": "Adding option to enable showing names in the lsit view",
+"prs": [
+212
+]
+}
+]
+},
+{
+"branch": "mintsoft/upstream-old",
+"tip": "d5e923d674",
+"unique": 6,
+"behind": 96,
+"last": "2026-08-01",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "d5e923d674",
+"date": "2026-08-01",
+"subject": "ignore failures (it errors when there aren't changes)",
+"prs": []
+},
+{
+"sha": "363b104a18",
+"date": "2026-08-01",
+"subject": "Swap to fork-sync",
+"prs": []
+},
+{
+"sha": "6799bfde5c",
+"date": "2026-08-01",
+"subject": "v1 is dead, latest?",
+"prs": []
+},
+{
+"sha": "392f0ff5c9",
+"date": "2026-08-01",
+"subject": "Add manual triggering",
+"prs": []
+},
+{
+"sha": "d72851eeff",
+"date": "2026-08-01",
+"subject": "main not master",
+"prs": []
+},
+{
+"sha": "bf078a83d7",
+"date": "2026-08-01",
+"subject": "Fork autosync",
+"prs": []
+}
+]
+},
+{
+"branch": "neuos/386-global-scaling-settings-should-not-affect-pass-display",
+"tip": "167cd1e723",
+"unique": 2,
+"behind": 358,
+"last": "2025-12-21",
+"prs": {
+"415": "closed"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "167cd1e723",
+"date": "2025-12-21",
+"subject": "Increase default code size",
+"prs": [
+415
+]
+},
+{
+"sha": "cf6f62c42b",
+"date": "2025-12-21",
+"subject": "Prevent text scaling on pass card",
+"prs": [
+415
+]
+}
+]
+},
+{
+"branch": "neuos/528-search-for-locations",
+"tip": "009243e51d",
+"unique": 1,
+"behind": 253,
+"last": "2026-03-09",
+"prs": {
+"532": "open"
+},
+"label": "open-PR",
+"commits": [
+{
+"sha": "009243e51d",
+"date": "2026-03-09",
+"subject": "Add initial geocoding implementation",
+"prs": [
+532
+]
+}
+]
+},
+{
+"branch": "neuos/535-full-screen-indicators-background-is-wrong",
+"tip": "de17d7b70a",
+"unique": 1,
+"behind": 82,
+"last": "2026-08-10",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "de17d7b70a",
+"date": "2026-08-10",
+"subject": "Fix navigation bar issue",
+"prs": []
+}
+]
+},
+{
+"branch": "neuos/backup",
+"tip": "800af4bd61",
+"unique": 1,
+"behind": 88,
+"last": "2026-08-02",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "800af4bd61",
+"date": "2026-08-02",
+"subject": "Add initial backup impl",
+"prs": []
+}
+]
+},
+{
+"branch": "neuos/datamatrix-support",
+"tip": "2144374cb5",
+"unique": 1,
+"behind": 41,
+"last": "2026-10-17",
+"prs": {
+"779": "closed"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "2144374cb5",
+"date": "2026-10-17",
+"subject": "Support DataMatrix barcodes in imported passes",
+"prs": [
+779
+]
+}
+]
+},
+{
+"branch": "nielstron/bump/bcbp",
+"tip": "b5f7326d4d",
+"unique": 2,
+"behind": 177,
+"last": "2026-05-21",
+"prs": {
+"613": "merged"
+},
+"label": "merged-via-PR",
+"commits": [
+{
+"sha": "b5f7326d4d",
+"date": "2026-05-21",
+"subject": "Fix",
+"prs": [
+613
+]
+},
+{
+"sha": "e2d4d790a0",
+"date": "2026-05-18",
+"subject": "Update BCBP parser dependency",
+"prs": [
+613
+]
+}
+]
+},
+{
+"branch": "nielstron/feat/add-flow-rework",
+"tip": "eb971aff12",
+"unique": 18,
+"behind": 275,
+"last": "2026-02-26",
+"prs": {
+"511": "merged",
+"512": "closed"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "eb971aff12",
+"date": "2026-02-26",
+"subject": "Rename qr scan -> scan and reorder add menu actions",
+"prs": [
+511
+]
+},
+{
+"sha": "554355dfaf",
+"date": "2026-02-26",
+"subject": "Refactor scanner permission flow helpers",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "19ca721a69",
+"date": "2026-02-26",
+"subject": "Improve scanner camera-permission fallback UX",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "25174e7378",
+"date": "2026-02-26",
+"subject": "Revert \"Remove unused strings\"",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "47cb8e1d92",
+"date": "2026-02-26",
+"subject": "Add german translation of new strings",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "b5522be6d9",
+"date": "2026-02-26",
+"subject": "Remove unused strings",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "24a277ae27",
+"date": "2026-02-26",
+"subject": "Fix missing super call",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "1607563bfa",
+"date": "2026-02-26",
+"subject": "Preserve barcode whitespace in create prefill paths",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "7b8580c9c5",
+"date": "2026-02-26",
+"subject": "Simplify scanner lifecycle and remove ZXing layout override",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "5670c2d6ca",
+"date": "2026-02-25",
+"subject": "Remove obsolete XML scanner overlay resources",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "a4e0d13fb2",
+"date": "2026-02-25",
+"subject": "Migrate QR scanner overlay UI to Jetpack Compose",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "e98af12cd5",
+"date": "2026-02-25",
+"subject": "Style QR gallery picker as larger white button",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "e1830913e7",
+"date": "2026-02-24",
+"subject": "Modernize scanner activity and remove action bar title",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "423881c08e",
+"date": "2026-02-24",
+"subject": "Refine create form interactions and additional fields UI",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "5697575981",
+"date": "2026-02-24",
+"subject": "Improve create flow CTA and simplify barcode fields",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "776d81aa57",
+"date": "2026-02-24",
+"subject": "Polish scanner and create UI spacing and labels",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "6bd379f107",
+"date": "2026-02-24",
+"subject": "Add gallery button to scanner and enable all barcode formats",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "2253b8de09",
+"date": "2026-02-24",
+"subject": "Refine add flow with scan-first menu and clipboard import",
+"prs": [
+511,
+512
+]
+}
+]
+},
+{
+"branch": "nielstron/feat/auto-archive-expired-passes",
+"tip": "f3eaee89d1",
+"unique": 4,
+"behind": 271,
+"last": "2026-02-28",
+"prs": {
+"518": "merged"
+},
+"label": "merged-via-PR",
+"commits": [
+{
+"sha": "f3eaee89d1",
+"date": "2026-02-28",
+"subject": "Simplify auto-archive tests and add non-expired case",
+"prs": [
+518
+]
+},
+{
+"sha": "eeea010265",
+"date": "2026-02-28",
+"subject": "Refine auto-archive instrumentation tests",
+"prs": [
+518
+]
+},
+{
+"sha": "6e6a98cc8d",
+"date": "2026-02-28",
+"subject": "Add instrumentation test for unarchive auto-archive behavior",
+"prs": [
+518
+]
+},
+{
+"sha": "b88d4602de",
+"date": "2026-02-28",
+"subject": "Add auto-archive flag that is disabled when unarchiving",
+"prs": [
+518
+]
+}
+]
+},
+{
+"branch": "nielstron/feat/bcbp-auto-pass-type",
+"tip": "46fa0ca388",
+"unique": 5,
+"behind": 275,
+"last": "2026-02-24",
+"prs": {
+"502": "closed"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "46fa0ca388",
+"date": "2026-02-24",
+"subject": "Move BCBP parsing out, and reduce duplicated computations",
+"prs": [
+502
+]
+},
+{
+"sha": "883687502a",
+"date": "2026-02-23",
+"subject": "Utilize linkify URLs",
+"prs": [
+502
+]
+},
+{
+"sha": "d95f6beefe",
+"date": "2026-02-18",
+"subject": "Add another test edge case",
+"prs": [
+502
+]
+},
+{
+"sha": "23b8650be5",
+"date": "2026-02-16",
+"subject": "Expand BCBP parser to structured multi-leg and security parsing",
+"prs": [
+502
+]
+},
+{
+"sha": "031e2a0452",
+"date": "2026-02-16",
+"subject": "Add BCBP boarding pass auto-detection and field extraction",
+"prs": [
+502
+]
+}
+]
+},
+{
+"branch": "nielstron/feat/bcbp-scan-choice-main",
+"tip": "69920a761c",
+"unique": 9,
+"behind": 271,
+"last": "2026-02-27",
+"prs": {
+"516": "closed"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "69920a761c",
+"date": "2026-02-27",
+"subject": "Simplify flow",
+"prs": [
+516
+]
+},
+{
+"sha": "a3df20bfcb",
+"date": "2026-02-27",
+"subject": "Use localized typed date for parsed BCBP flight field",
+"prs": [
+516
+]
+},
+{
+"sha": "b03c3fbe61",
+"date": "2026-02-27",
+"subject": "More cleanup",
+"prs": [
+516
+]
+},
+{
+"sha": "310457ddd0",
+"date": "2026-02-27",
+"subject": "Cleanup code",
+"prs": [
+516
+]
+},
+{
+"sha": "d55879d7fe",
+"date": "2026-02-27",
+"subject": "Refine BCBP modal flow and remove unused strings",
+"prs": [
+516
+]
+},
+{
+"sha": "05a68e3513",
+"date": "2026-02-27",
+"subject": "Fix",
+"prs": [
+516
+]
+},
+{
+"sha": "bc7257fbef",
+"date": "2026-02-27",
+"subject": "Shorting strings for choice",
+"prs": [
+516
+]
+},
+{
+"sha": "2acf25d174",
+"date": "2026-02-26",
+"subject": "Auto-set boarding pass expiration from BCBP flight date",
+"prs": [
+516
+]
+},
+{
+"sha": "33a74f070b",
+"date": "2026-02-26",
+"subject": "Add explicit BCBP scan choice in create flow",
+"prs": [
+516
+]
+}
+]
+},
+{
+"branch": "nielstron/feat/edit-pass-view",
+"tip": "a81fe9905e",
+"unique": 9,
+"behind": 296,
+"last": "2026-02-11",
+"prs": {
+"494": "closed"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "a81fe9905e",
+"date": "2026-02-11",
+"subject": "Warn that edited imported passes cannot be exported",
+"prs": [
+494
+]
+},
+{
+"sha": "c64ad94bfb",
+"date": "2026-02-11",
+"subject": "Remove pass color transparency and modernize edit color handling",
+"prs": [
+494
+]
+},
+{
+"sha": "a8e0fe0909",
+"date": "2026-02-11",
+"subject": "Remove unused create/edit string resources",
+"prs": [
+494
+]
+},
+{
+"sha": "52b1e0621b",
+"date": "2026-02-11",
+"subject": "Refine pass-name validation and center barcode gallery",
+"prs": [
+494
+]
+},
+{
+"sha": "151653d4f4",
+"date": "2026-02-11",
+"subject": "Support multiple barcodes in create/edit and pass view",
+"prs": [
+494
+]
+},
+{
+"sha": "1d8ff090ec",
+"date": "2026-02-11",
+"subject": "Polish edit pickers and geocoding UX",
+"prs": [
+494
+]
+},
+{
+"sha": "b35de2979e",
+"date": "2026-02-11",
+"subject": "Use per-image decode sizes in create/edit pass flow",
+"prs": [
+494
+]
+},
+{
+"sha": "3ce7818d2a",
+"date": "2026-02-11",
+"subject": "Collapse additional fields by default in create view",
+"prs": [
+494
+]
+},
+{
+"sha": "e69d87270f",
+"date": "2026-02-11",
+"subject": "Add reusable edit-pass view with collapsible advanced fields",
+"prs": [
+494
+]
+}
+]
+},
+{
+"branch": "nielstron/feat/extended-pass-addition-view",
+"tip": "a6c3b9c8a1",
+"unique": 12,
+"behind": 288,
+"last": "2026-02-13",
+"prs": {
+"496": "merged"
+},
+"label": "merged-via-PR",
+"commits": [
+{
+"sha": "a6c3b9c8a1",
+"date": "2026-02-13",
+"subject": "Revert unnecessary PassColors alpha normalization",
+"prs": [
+496
+]
+},
+{
+"sha": "e5b77d23ed",
+"date": "2026-02-13",
+"subject": "Adjust additional field ordering in create view",
+"prs": [
+496
+]
+},
+{
+"sha": "5d2fa4f551",
+"date": "2026-02-13",
+"subject": "Reorder additional create-pass fields",
+"prs": [
+496
+]
+},
+{
+"sha": "40a8576e70",
+"date": "2026-02-12",
+"subject": "Refactor pass creation flow and simplify save labels",
+"prs": [
+496
+]
+},
+{
+"sha": "92f7f700bd",
+"date": "2026-02-12",
+"subject": "fix default values, clean up string",
+"prs": [
+496
+]
+},
+{
+"sha": "9aa5688073",
+"date": "2026-02-12",
+"subject": "Drop edit-existing-pass flow from create view extension",
+"prs": [
+496
+]
+},
+{
+"sha": "ea4eca23b0",
+"date": "2026-02-12",
+"subject": "Remove pass color transparency and modernize edit color handling",
+"prs": [
+496
+]
+},
+{
+"sha": "07d5cb524e",
+"date": "2026-02-12",
+"subject": "Remove unused create/edit string resources",
+"prs": [
+496
+]
+},
+{
+"sha": "d6995924b1",
+"date": "2026-02-12",
+"subject": "Polish edit pickers and geocoding UX",
+"prs": [
+496
+]
+},
+{
+"sha": "9be5d821ac",
+"date": "2026-02-12",
+"subject": "Use per-image decode sizes in create/edit pass flow",
+"prs": [
+496
+]
+},
+{
+"sha": "9bc3a2dd3d",
+"date": "2026-02-12",
+"subject": "Collapse additional fields by default in create view",
+"prs": [
+496
+]
+},
+{
+"sha": "d4aa038340",
+"date": "2026-02-12",
+"subject": "Add reusable edit-pass view with collapsible advanced fields",
+"prs": [
+496
+]
+}
+]
+},
+{
+"branch": "nielstron/feat/image-picker-reimagined",
+"tip": "20a13ca3ad",
+"unique": 6,
+"behind": 14,
+"last": "2026-11-08",
+"prs": {
+"775": "merged"
+},
+"label": "merged-via-PR",
+"commits": [
+{
+"sha": "20a13ca3ad",
+"date": "2026-11-08",
+"subject": "Import only passes from the wallet picker",
+"prs": [
+775
+]
+},
+{
+"sha": "808e334110",
+"date": "2026-11-08",
+"subject": "Harden the file preview",
+"prs": [
+775
+]
+},
+{
+"sha": "c755f6b61f",
+"date": "2026-11-08",
+"subject": "Queue file previews without stacking results",
+"prs": [
+775
+]
+},
+{
+"sha": "91bc8f0bbe",
+"date": "2026-11-08",
+"subject": "Confirm file preview barcodes and report empty views",
+"prs": [
+775
+]
+},
+{
+"sha": "344c62d9dd",
+"date": "2026-11-08",
+"subject": "Remove unused file scanning entry points",
+"prs": [
+775
+]
+},
+{
+"sha": "45af05efb3",
+"date": "2026-11-08",
+"subject": "Preview picked and shared images and PDFs before scanning",
+"prs": [
+775
+]
+}
+]
+},
+{
+"branch": "nielstron/feat/material-main-view-gestures",
+"tip": "749d2a6aed",
+"unique": 11,
+"behind": 271,
+"last": "2026-02-27",
+"prs": {
+"517": "merged"
+},
+"label": "merged-via-PR",
+"commits": [
+{
+"sha": "749d2a6aed",
+"date": "2026-02-27",
+"subject": "Add double click for viewing barcode",
+"prs": [
+517
+]
+},
+{
+"sha": "c805081681",
+"date": "2026-02-27",
+"subject": "Fix select-all behavior in archive view",
+"prs": [
+517
+]
+},
+{
+"sha": "8570008789",
+"date": "2026-02-27",
+"subject": "Add top-bar select all/deselect all toggle in multiselect mode",
+"prs": [
+517
+]
+},
+{
+"sha": "a2a8b87db7",
+"date": "2026-02-27",
+"subject": "Require explicit long-press handler on short pass cards",
+"prs": [
+517
+]
+},
+{
+"sha": "5d0888e06e",
+"date": "2026-02-27",
+"subject": "Select entire group on tap and long press",
+"prs": [
+517
+]
+},
+{
+"sha": "e741ccfce5",
+"date": "2026-02-27",
+"subject": "Refresh settings state on resume",
+"prs": [
+517
+]
+},
+{
+"sha": "8260b59cc4",
+"date": "2026-02-27",
+"subject": "Simplify delete dialogue",
+"prs": [
+517
+]
+},
+{
+"sha": "9644d98d8a",
+"date": "2026-02-27",
+"subject": "Fix",
+"prs": [
+517
+]
+},
+{
+"sha": "93408de451",
+"date": "2026-02-27",
+"subject": "Clean up",
+"prs": [
+517
+]
+},
+{
+"sha": "4551e33057",
+"date": "2026-02-27",
+"subject": "Add ask-before-delete setting toggle",
+"prs": [
+517
+]
+},
+{
+"sha": "5303626b5d",
+"date": "2026-02-27",
+"subject": "Rework wallet gestures and add delete confirmation",
+"prs": [
+517
+]
+}
+]
+},
+{
+"branch": "nielstron/feat/multi-barcode-wallet-support",
+"tip": "6c413facfe",
+"unique": 3,
+"behind": 296,
+"last": "2026-02-13",
+"prs": {
+"498": "merged"
+},
+"label": "merged-via-PR",
+"commits": [
+{
+"sha": "6c413facfe",
+"date": "2026-02-13",
+"subject": "Correct string",
+"prs": [
+498
+]
+},
+{
+"sha": "ed00956d64",
+"date": "2026-02-12",
+"subject": "Add old-style multi-barcode create flow",
+"prs": [
+498
+]
+},
+{
+"sha": "730f7faa7f",
+"date": "2026-02-12",
+"subject": "Add multi-barcode wallet display with ordered persistence",
+"prs": [
+498
+]
+}
+]
+},
+{
+"branch": "nielstron/feat/share-image-to-create",
+"tip": "b32b376831",
+"unique": 19,
+"behind": 275,
+"last": "2026-02-26",
+"prs": {
+"511": "merged",
+"512": "closed"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "b32b376831",
+"date": "2026-02-26",
+"subject": "Show loading indicator while scanning shared image",
+"prs": [
+512
+]
+},
+{
+"sha": "d95a271491",
+"date": "2026-02-26",
+"subject": "Handle image shares with minimal create flow",
+"prs": [
+512
+]
+},
+{
+"sha": "554355dfaf",
+"date": "2026-02-26",
+"subject": "Refactor scanner permission flow helpers",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "19ca721a69",
+"date": "2026-02-26",
+"subject": "Improve scanner camera-permission fallback UX",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "25174e7378",
+"date": "2026-02-26",
+"subject": "Revert \"Remove unused strings\"",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "47cb8e1d92",
+"date": "2026-02-26",
+"subject": "Add german translation of new strings",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "b5522be6d9",
+"date": "2026-02-26",
+"subject": "Remove unused strings",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "24a277ae27",
+"date": "2026-02-26",
+"subject": "Fix missing super call",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "1607563bfa",
+"date": "2026-02-26",
+"subject": "Preserve barcode whitespace in create prefill paths",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "7b8580c9c5",
+"date": "2026-02-26",
+"subject": "Simplify scanner lifecycle and remove ZXing layout override",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "5670c2d6ca",
+"date": "2026-02-25",
+"subject": "Remove obsolete XML scanner overlay resources",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "a4e0d13fb2",
+"date": "2026-02-25",
+"subject": "Migrate QR scanner overlay UI to Jetpack Compose",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "e98af12cd5",
+"date": "2026-02-25",
+"subject": "Style QR gallery picker as larger white button",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "e1830913e7",
+"date": "2026-02-24",
+"subject": "Modernize scanner activity and remove action bar title",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "423881c08e",
+"date": "2026-02-24",
+"subject": "Refine create form interactions and additional fields UI",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "5697575981",
+"date": "2026-02-24",
+"subject": "Improve create flow CTA and simplify barcode fields",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "776d81aa57",
+"date": "2026-02-24",
+"subject": "Polish scanner and create UI spacing and labels",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "6bd379f107",
+"date": "2026-02-24",
+"subject": "Add gallery button to scanner and enable all barcode formats",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "2253b8de09",
+"date": "2026-02-24",
+"subject": "Refine add flow with scan-first menu and clipboard import",
+"prs": [
+511,
+512
+]
+}
+]
+},
+{
+"branch": "nielstron/feat/share-image-to-create2",
+"tip": "6610b33e01",
+"unique": 2,
+"behind": 271,
+"last": "2026-02-26",
+"prs": {
+"514": "merged"
+},
+"label": "merged-via-PR",
+"commits": [
+{
+"sha": "6610b33e01",
+"date": "2026-02-26",
+"subject": "Show loading indicator while scanning shared image",
+"prs": [
+514
+]
+},
+{
+"sha": "66a3e03e09",
+"date": "2026-02-26",
+"subject": "Handle image shares with minimal create flow",
+"prs": [
+514
+]
+}
+]
+},
+{
+"branch": "nielstron/feat/zxing-cpp-scanner",
+"tip": "c87402b8c6",
+"unique": 18,
+"behind": 275,
+"last": "2026-02-27",
+"prs": {
+"511": "merged",
+"512": "closed"
+},
+"label": "partly-PR+1-no-PR",
+"commits": [
+{
+"sha": "c87402b8c6",
+"date": "2026-02-27",
+"subject": "Add flashlight and camera switch to scanner",
+"prs": []
+},
+{
+"sha": "554355dfaf",
+"date": "2026-02-26",
+"subject": "Refactor scanner permission flow helpers",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "19ca721a69",
+"date": "2026-02-26",
+"subject": "Improve scanner camera-permission fallback UX",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "25174e7378",
+"date": "2026-02-26",
+"subject": "Revert \"Remove unused strings\"",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "47cb8e1d92",
+"date": "2026-02-26",
+"subject": "Add german translation of new strings",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "b5522be6d9",
+"date": "2026-02-26",
+"subject": "Remove unused strings",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "24a277ae27",
+"date": "2026-02-26",
+"subject": "Fix missing super call",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "1607563bfa",
+"date": "2026-02-26",
+"subject": "Preserve barcode whitespace in create prefill paths",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "7b8580c9c5",
+"date": "2026-02-26",
+"subject": "Simplify scanner lifecycle and remove ZXing layout override",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "5670c2d6ca",
+"date": "2026-02-25",
+"subject": "Remove obsolete XML scanner overlay resources",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "a4e0d13fb2",
+"date": "2026-02-25",
+"subject": "Migrate QR scanner overlay UI to Jetpack Compose",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "e98af12cd5",
+"date": "2026-02-25",
+"subject": "Style QR gallery picker as larger white button",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "e1830913e7",
+"date": "2026-02-24",
+"subject": "Modernize scanner activity and remove action bar title",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "423881c08e",
+"date": "2026-02-24",
+"subject": "Refine create form interactions and additional fields UI",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "5697575981",
+"date": "2026-02-24",
+"subject": "Improve create flow CTA and simplify barcode fields",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "776d81aa57",
+"date": "2026-02-24",
+"subject": "Polish scanner and create UI spacing and labels",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "6bd379f107",
+"date": "2026-02-24",
+"subject": "Add gallery button to scanner and enable all barcode formats",
+"prs": [
+511,
+512
+]
+},
+{
+"sha": "2253b8de09",
+"date": "2026-02-24",
+"subject": "Refine add flow with scan-first menu and clipboard import",
+"prs": [
+511,
+512
+]
+}
+]
+},
+{
+"branch": "nielstron/feat/zxing-cpp-scanner-2",
+"tip": "994d6716e1",
+"unique": 3,
+"behind": 271,
+"last": "2026-02-27",
+"prs": {
+"515": "merged"
+},
+"label": "merged-via-PR",
+"commits": [
+{
+"sha": "994d6716e1",
+"date": "2026-02-27",
+"subject": "Add flashlight and camera switch to scanner",
+"prs": [
+515
+]
+},
+{
+"sha": "7aac35667b",
+"date": "2026-02-26",
+"subject": "Silence deprecated tile API warning in Kotlin",
+"prs": [
+515
+]
+},
+{
+"sha": "644ef568c7",
+"date": "2026-02-26",
+"subject": "Fix scanner result constants in CreateView",
+"prs": [
+515
+]
+}
+]
+},
+{
+"branch": "nielstron/feature/improve-image-barcode-scanning",
+"tip": "18b6230752",
+"unique": 5,
+"behind": 177,
+"last": "2026-05-18",
+"prs": {
+"609": "closed"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "18b6230752",
+"date": "2026-05-18",
+"subject": "Keep scanner feedback visible briefly",
+"prs": [
+609
+]
+},
+{
+"sha": "1657c412b1",
+"date": "2026-05-18",
+"subject": "Keep static image correction separate",
+"prs": [
+609
+]
+},
+{
+"sha": "c204526b63",
+"date": "2026-05-18",
+"subject": "Deduplicate barcode reader configuration",
+"prs": [
+609
+]
+},
+{
+"sha": "3459e6eafa",
+"date": "2026-05-18",
+"subject": "Improve live barcode scanning feedback",
+"prs": [
+609
+]
+},
+{
+"sha": "df9feb333b",
+"date": "2026-05-18",
+"subject": "Improve image barcode scanning fallback",
+"prs": [
+609
+]
+}
+]
+},
+{
+"branch": "nielstron/feature/static-image-barcode-correction",
+"tip": "c204526b63",
+"unique": 3,
+"behind": 177,
+"last": "2026-05-18",
+"prs": {
+"609": "closed"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "c204526b63",
+"date": "2026-05-18",
+"subject": "Deduplicate barcode reader configuration",
+"prs": [
+609
+]
+},
+{
+"sha": "3459e6eafa",
+"date": "2026-05-18",
+"subject": "Improve live barcode scanning feedback",
+"prs": [
+609
+]
+},
+{
+"sha": "df9feb333b",
+"date": "2026-05-18",
+"subject": "Improve image barcode scanning fallback",
+"prs": [
+609
+]
+}
+]
+},
+{
+"branch": "nielstron/fix/codabar-pass-import",
+"tip": "f632ae2ecd",
+"unique": 4,
+"behind": 34,
+"last": "2026-11-07",
+"prs": {
+"757": "merged"
+},
+"label": "merged-via-PR",
+"commits": [
+{
+"sha": "f632ae2ecd",
+"date": "2026-11-07",
+"subject": "Warn before replacing unsupported scanned barcodes with QR",
+"prs": [
+757
+]
+},
+{
+"sha": "0a33f23cba",
+"date": "2026-11-07",
+"subject": "Warn when an imported barcode format falls back to QR",
+"prs": [
+757
+]
+},
+{
+"sha": "759f31bda4",
+"date": "2026-11-07",
+"subject": "Preserve all renderable barcode formats during pass import",
+"prs": [
+757
+]
+},
+{
+"sha": "a9bb50824e",
+"date": "2026-11-07",
+"subject": "Preserve Codabar format when importing passes",
+"prs": [
+757
+]
+}
+]
+},
+{
+"branch": "nielstron/fix/multiline-barcode-navigation",
+"tip": "8578d78fbf",
+"unique": 1,
+"behind": 61,
+"last": "2026-09-28",
+"prs": {
+"755": "closed",
+"756": "merged"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "8578d78fbf",
+"date": "2026-09-28",
+"subject": "Encode scanned barcode fields when navigating to the editor",
+"prs": [
+755,
+756
+]
+}
+]
+},
+{
+"branch": "nielstron/fix/scan-back-opens-wallet-menu",
+"tip": "b5177b425c",
+"unique": 2,
+"behind": 177,
+"last": "2026-05-18",
+"prs": {
+"610": "closed"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "b5177b425c",
+"date": "2026-05-18",
+"subject": "Keep add menu open after canceled add flows",
+"prs": [
+610
+]
+},
+{
+"sha": "b0cf7f4c31",
+"date": "2026-05-18",
+"subject": "Fix scan back navigation",
+"prs": [
+610
+]
+}
+]
+},
+{
+"branch": "nielstron/refactor/typed-barcode-navigation",
+"tip": "fa3ba52c0c",
+"unique": 2,
+"behind": 61,
+"last": "2026-09-29",
+"prs": {
+"755": "closed",
+"756": "merged"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "fa3ba52c0c",
+"date": "2026-09-29",
+"subject": "Use a typed route for barcode creation",
+"prs": [
+756
+]
+},
+{
+"sha": "8578d78fbf",
+"date": "2026-09-28",
+"subject": "Encode scanned barcode fields when navigating to the editor",
+"prs": [
+755,
+756
+]
+}
+]
+},
+{
+"branch": "pH-Valiu/feature-relevantDates(PLURAL)",
+"tip": "6c024508e3",
+"unique": 7,
+"behind": 369,
+"last": "2025-12-16",
+"prs": {
+"387": "merged"
+},
+"label": "merged-via-PR",
+"commits": [
+{
+"sha": "dda9c946e6",
+"date": "2025-12-16",
+"subject": "Update feature implementation to use Sealed Class",
+"prs": [
+387
+]
+},
+{
+"sha": "e8aa11494a",
+"date": "2025-12-12",
+"subject": "Add database version 19",
+"prs": [
+387
+]
+},
+{
+"sha": "98bf017e88",
+"date": "2025-12-12",
+"subject": "Added Database Migration for two new attributes",
+"prs": [
+387
+]
+},
+{
+"sha": "377843f74f",
+"date": "2025-12-12",
+"subject": "Added TypeConverters for List<ZonedDateTime> and List<Pair<ZonedDateTime, ZonedDateTime>>",
+"prs": [
+387
+]
+},
+{
+"sha": "356b67860f",
+"date": "2025-12-12",
+"subject": "Implemented parser functionality for relevantDateTimePoints and relevantDateTimeRanges",
+"prs": [
+387
+]
+},
+{
+"sha": "8c1221b732",
+"date": "2025-12-12",
+"subject": "add: CalendarButton adds calendar entry based on relevantDate(s) attributes",
+"prs": [
+387
+]
+},
+{
+"sha": "affed0f833",
+"date": "2025-12-12",
+"subject": "Added relevantDateTimePoints and relevantDateTimeRangers attribute in Pass.kt",
+"prs": [
+387
+]
+}
+]
+},
+{
+"branch": "pH-Valiu/main",
+"tip": "dda9c946e6",
+"unique": 7,
+"behind": 371,
+"last": "2025-12-16",
+"prs": {
+"387": "merged"
+},
+"label": "merged-via-PR",
+"commits": [
+{
+"sha": "dda9c946e6",
+"date": "2025-12-16",
+"subject": "Update feature implementation to use Sealed Class",
+"prs": [
+387
+]
+},
+{
+"sha": "e8aa11494a",
+"date": "2025-12-12",
+"subject": "Add database version 19",
+"prs": [
+387
+]
+},
+{
+"sha": "98bf017e88",
+"date": "2025-12-12",
+"subject": "Added Database Migration for two new attributes",
+"prs": [
+387
+]
+},
+{
+"sha": "377843f74f",
+"date": "2025-12-12",
+"subject": "Added TypeConverters for List<ZonedDateTime> and List<Pair<ZonedDateTime, ZonedDateTime>>",
+"prs": [
+387
+]
+},
+{
+"sha": "356b67860f",
+"date": "2025-12-12",
+"subject": "Implemented parser functionality for relevantDateTimePoints and relevantDateTimeRanges",
+"prs": [
+387
+]
+},
+{
+"sha": "8c1221b732",
+"date": "2025-12-12",
+"subject": "add: CalendarButton adds calendar entry based on relevantDate(s) attributes",
+"prs": [
+387
+]
+},
+{
+"sha": "affed0f833",
+"date": "2025-12-12",
+"subject": "Added relevantDateTimePoints and relevantDateTimeRangers attribute in Pass.kt",
+"prs": [
+387
+]
+}
+]
+},
+{
+"branch": "ramitha1111/528-search-for-locations",
+"tip": "009243e51d",
+"unique": 1,
+"behind": 253,
+"last": "2026-03-09",
+"prs": {
+"532": "open"
+},
+"label": "open-PR",
+"commits": [
+{
+"sha": "009243e51d",
+"date": "2026-03-09",
+"subject": "Add initial geocoding implementation",
+"prs": [
+532
+]
+}
+]
+},
+{
+"branch": "ramitha1111/backup",
+"tip": "800af4bd61",
+"unique": 1,
+"behind": 88,
+"last": "2026-08-02",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "800af4bd61",
+"date": "2026-08-02",
+"subject": "Add initial backup impl",
+"prs": []
+}
+]
+},
+{
+"branch": "ramitha1111/cloudtune/eval-member-02-r0628-3774dc52c39b-a",
+"tip": "b411701c75",
+"unique": 1,
+"behind": 1,
+"last": "2026-11-27",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "b411701c75",
+"date": "2026-11-27",
+"subject": "[skip ci] CloudTune eval-member-02-r0628 common-dispatch-harness",
+"prs": []
+}
+]
+},
+{
+"branch": "ramitha1111/cloudtune/eval-member-02-r0628-3774dc52c39b-b",
+"tip": "4c54c18dc4",
+"unique": 2,
+"behind": 1,
+"last": "2026-11-27",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "4c54c18dc4",
+"date": "2026-11-27",
+"subject": "[skip ci] CloudTune eval-member-02-r0628 B",
+"prs": []
+},
+{
+"sha": "b411701c75",
+"date": "2026-11-27",
+"subject": "[skip ci] CloudTune eval-member-02-r0628 common-dispatch-harness",
+"prs": []
+}
+]
+},
+{
+"branch": "ramitha1111/cloudtune/eval-member-02-r0628-3774dc52c39b-c",
+"tip": "c40cc470d1",
+"unique": 2,
+"behind": 1,
+"last": "2026-11-27",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "c40cc470d1",
+"date": "2026-11-27",
+"subject": "[skip ci] CloudTune eval-member-02-r0628 C",
+"prs": []
+},
+{
+"sha": "b411701c75",
+"date": "2026-11-27",
+"subject": "[skip ci] CloudTune eval-member-02-r0628 common-dispatch-harness",
+"prs": []
+}
+]
+},
+{
+"branch": "ramitha1111/dependabot/gradle/kotlin-116a957b12",
+"tip": "62ea176a36",
+"unique": 1,
+"behind": 2,
+"last": "2026-11-25",
+"prs": {
+"819": "closed"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "62ea176a36",
+"date": "2026-11-25",
+"subject": "Bump the kotlin group with 10 updates",
+"prs": [
+819
+]
+}
+]
+},
+{
+"branch": "ramitha1111/main",
+"tip": "c05839bf67",
+"unique": 1,
+"behind": 1,
+"last": "2026-11-27",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "c05839bf67",
+"date": "2026-11-27",
+"subject": "[skip ci] CloudTune eval-member-02-r0628 register-dispatch",
+"prs": []
+}
+]
+},
+{
+"branch": "seb1220/fix/qs-tile-greyed-out",
+"tip": "d674c108e6",
+"unique": 2,
+"behind": 61,
+"last": "2026-10-10",
+"prs": {
+"751": "merged"
+},
+"label": "merged-via-PR",
+"commits": [
+{
+"sha": "d674c108e6",
+"date": "2026-10-10",
+"subject": "Update app/src/main/java/nz/eloque/foss_wallet/quick_settings/WalletTileService.kt",
+"prs": [
+751
+]
+},
+{
+"sha": "0dc6c5ec9e",
+"date": "2026-10-04",
+"subject": "Fixed styling",
+"prs": [
+751
+]
+}
+]
+},
+{
+"branch": "seb1220/perf/lazy-workmanager-init",
+"tip": "1f69583b8f",
+"unique": 2,
+"behind": 31,
+"last": "2026-11-07",
+"prs": {
+"752": "merged"
+},
+"label": "merged-via-PR",
+"commits": [
+{
+"sha": "20f21c4539",
+"date": "2026-11-07",
+"subject": "Initialize WorkManager in the background on app start",
+"prs": [
+752
+]
+},
+{
+"sha": "44bca19564",
+"date": "2026-10-04",
+"subject": "Fixed styling",
+"prs": [
+752
+]
+}
+]
+},
+{
+"branch": "toldenburger/worktree-geofence-passes",
+"tip": "b89306c405",
+"unique": 3,
+"behind": 58,
+"last": "2026-10-04",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "b89306c405",
+"date": "2026-10-04",
+"subject": "Add location reminders spec with Google-free options",
+"prs": []
+},
+{
+"sha": "59ded9f5c3",
+"date": "2026-10-03",
+"subject": "Add per-pass location reminder toggle and radius",
+"prs": []
+},
+{
+"sha": "f0f5920619",
+"date": "2026-10-03",
+"subject": "Show passes near their locations with geofence reminders",
+"prs": []
+}
+]
+},
+{
+"branch": "weblate/82-deutschland-ticket-layout",
+"tip": "2a2e7a3c74",
+"unique": 2,
+"behind": 853,
+"last": "2025-06-06",
+"prs": {
+"101": "closed"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "2a2e7a3c74",
+"date": "2025-06-06",
+"subject": "Add additional padding around DTicket card",
+"prs": [
+101
+]
+},
+{
+"sha": "37858f3291",
+"date": "2025-06-06",
+"subject": "Add DeutschlandTicket display",
+"prs": [
+101
+]
+}
+]
+},
+{
+"branch": "weblate/83-swipe-between-grouped-passes-in-pass-view",
+"tip": "95b57352ed",
+"unique": 2,
+"behind": 863,
+"last": "2025-06-05",
+"prs": {},
+"label": "no-PR",
+"commits": [
+{
+"sha": "95b57352ed",
+"date": "2025-06-05",
+"subject": "Add rudimentary initial implementation",
+"prs": []
+},
+{
+"sha": "683fb4fb8b",
+"date": "2025-06-05",
+"subject": "Move passview to upper package",
+"prs": []
+}
+]
+},
+{
+"branch": "xmgz/main",
+"tip": "68bda2357e",
+"unique": 2,
+"behind": 940,
+"last": "2025-05-09",
+"prs": {
+"48": "closed"
+},
+"label": "closed/merged-PR",
+"commits": [
+{
+"sha": "68bda2357e",
+"date": "2025-05-09",
+"subject": "Create strings.xml for es_ES",
+"prs": [
+48
+]
+},
+{
+"sha": "88ce017dc6",
+"date": "2025-05-09",
+"subject": "Create strings.xml for gl_ES",
+"prs": [
+48
+]
+}
+]
+}
+]

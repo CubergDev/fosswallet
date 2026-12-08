@@ -1,0 +1,10 @@
+fw jdk21 rc=0 102s
+fw jdk25 rc=0 107s
+fw jdk27 rc=0 108s
+fw2 jdk21 rc=0 105s
+fw2 jdk25 rc=0 103s
+fw2 jdk27 rc=0 98s
+fw3 jdk21 rc=0 100s
+fw3 jdk25 rc=0 102s
+fw3 jdk27 rc=0 102s
+DONE

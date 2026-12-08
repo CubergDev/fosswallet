@@ -1,0 +1,44 @@
+--- a/gradle/libs.versions.toml
++++ b/gradle/libs.versions.toml
+@@ -5,7 +5,7 @@
+ androidGradlePlugin = "9.5.3"
+ androidxHilt = "1.4.0"
+ bcbpParser = "0.2.1"
+-coil = "3.6.3"
++coil = "3.7.0"
+ color-picker = "1.3.0"
+ composeBom = "2026.12.00"
+ composeKit = "v0.6.0"
+@@ -83,6 +83,8 @@
+ hilt-android = { module = "com.google.dagger:hilt-android", version.ref = "hiltAndroid" }
+ hilt-android-compiler = { module = "com.google.dagger:hilt-android-compiler", version.ref = "hiltAndroid" }
+ json = { module = "org.json:json", version.ref = "json" }
++# Hilt/Dagger reads Kotlin metadata with this library; keep it at the Kotlin version (google/dagger#5415).
++kotlin-metadata-jvm = { module = "org.jetbrains.kotlin:kotlin-metadata-jvm", version.ref = "jetbrainsKotlinAndroid" }
+ json-sanitizer = { module = "com.mikesamuel:json-sanitizer", version.ref = "json-sanitizer" }
+ junit = { module = "junit:junit", version.ref = "junit" }
+ kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "kotlinxCoroutines" }
+--- a/gradle/wrapper/gradle-wrapper.properties
++++ b/gradle/wrapper/gradle-wrapper.properties
+@@ -2,5 +2,6 @@
+ distributionBase=GRADLE_USER_HOME
+ distributionPath=wrapper/dists
+ distributionUrl=https\://services.gradle.org/distributions/gradle-9.9.3-bin.zip
++distributionSha256Sum=4f2135b741f272acc88c168a52202a0a63fceee0cd61ee753da79694cd2b1e4b
+ zipStoreBase=GRADLE_USER_HOME
+ zipStorePath=wrapper/dists
+--- a/app/build.gradle.kts
++++ b/app/build.gradle.kts
+@@ -149,8 +149,10 @@
+     // hilt
+     implementation(libs.hilt.android)
+     ksp(libs.hilt.android.compiler)
+-    // WORKAROUND: Hilt 2.61 bundles kotlin-metadata-jvm that only reads metadata <= 2.4
+-    ksp("org.jetbrains.kotlin:kotlin-metadata-jvm:2.5.0")
++    // WORKAROUND: Dagger/Hilt 2.61 depends on kotlin-metadata-jvm 2.3.21, which reads metadata only up to 2.4.
++    // Kotlin 2.5 writes 2.5 metadata, so pin the reader to the Kotlin version. Drop when Dagger ships >= 2.5
++    // (https://github.com/google/dagger/issues/5415).
++    ksp(libs.kotlin.metadata.jvm)
+     ksp(libs.androidx.hilt.compiler)
+ 
+     // http requests
