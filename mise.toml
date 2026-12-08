@@ -1,0 +1,12 @@
+# Developer tools for this fork, pinned. `mise install` puts them on PATH inside this folder; `just setup` also
+# installs the git hooks. The Android SDK and a JDK are not managed here: see the fork README (.github/README.md).
+# ktlint matches the engine that upstream's Gradle plugin (org.jlleitschuh.gradle.ktlint 15.0.0) runs by default,
+# so the hook and `./gradlew ktlintCheck` agree. Bump both together.
+[tools]
+prek = "0.6.1"
+gitleaks = "8.30.1"
+shellcheck = "0.12.0"
+shfmt = "3.15.0"
+ktlint = "1.8.0"
+typos = "1.53.0"
+just = "1.59.0"

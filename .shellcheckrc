@@ -1,0 +1,4 @@
+# Strict: every optional check, except brace-every-variable (SC2250), which only adds noise.
+enable=all
+disable=SC2250
+external-sources=true

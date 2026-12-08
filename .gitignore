@@ -14,3 +14,14 @@ local.properties
 fosswallet
 fosswallet-1-link
 keystore.jks
+
+# CubergDev fork: signing material and local agent notes never go into git
+*.jks
+*.keystore
+*.p12
+*.pk8
+signing.properties
+keystore.properties
+.env
+.env.*
+CLAUDE.local.md

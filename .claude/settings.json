@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "deny": [
+      "Read(**/signing.properties)",
+      "Read(**/*.p12)",
+      "Read(**/*.jks)",
+      "Read(**/*.keystore)",
+      "Read(**/lineage*.bin)",
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Read(~/.config/fosswallet-signing/**)",
+      "Edit(**/signing.properties)",
+      "Edit(~/.config/fosswallet-signing/**)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Read|Edit|Write|MultiEdit|NotebookEdit|Grep|Glob",
+        "hooks": [{ "type": "command", "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/guard.sh", "timeout": 5 }]
+      }
+    ]
+  }
+}

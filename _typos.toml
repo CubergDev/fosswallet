@@ -1,0 +1,31 @@
+[files]
+# Translations come from Weblate and typos only knows English. Research keeps raw API dumps, build logs and patches
+# verbatim. Room schemas and binaries are generated.
+extend-exclude = [
+  "**/res/values-*/",
+  "fastlane/metadata/android/*/",
+  "!fastlane/metadata/android/en-US/",
+  "app/schemas/",
+  "app/src/test/res/",
+  "research/**/raw/",
+  "research/**/logs/",
+  "research/**/*.json",
+  "research/**/*.diff",
+  "research/**/*.txt",
+  "*.png", "*.webp", "*.jar", "*.pkpass", "*.svg",
+  "gradle/wrapper/",
+]
+
+[default]
+# Commit hashes (59ded9f) are not words.
+extend-ignore-re = ["`[0-9a-f]{7,40}`"]
+
+[default.extend-words]
+# Apple VAS (Value Added Services, NFC loyalty); German strings in upstream tests and labels.
+VAS = "VAS"
+Titel = "Titel"
+oder = "oder"
+unparseable = "unparseable"
+# Upstream issue titles quoted verbatim in research.
+Surpressing = "Surpressing"
+Persistant = "Persistant"

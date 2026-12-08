@@ -1,0 +1,4 @@
+# Upstream test fixture (pkpass authenticationToken in app/src/test/res/swiss.json), not a live secret of this fork.
+b17836215638b9dd4acee622d67a4e59bf7dca71:app/src/test/res/swiss.json:generic-api-key:108
+# Upstream test sample boarding pass (DOE/JANE), not personal data.
+84b5b83dc35d71d1cb1e947bef1a3ae0ac561f7f:app/src/test/java/nz/eloque/foss_wallet/ui/screens/scan/ScanResultTest.kt:bcbp-barcode:33
