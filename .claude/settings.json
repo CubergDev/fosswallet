@@ -6,11 +6,16 @@
       "Read(**/*.p12)",
       "Read(**/*.jks)",
       "Read(**/*.keystore)",
+      "Read(**/*.pk8)",
+      "Read(**/*.pem)",
+      "Read(**/*.key)",
+      "Read(**/keystore.properties)",
       "Read(**/lineage*.bin)",
       "Read(**/.env)",
       "Read(**/.env.*)",
       "Read(~/.config/fosswallet-signing/**)",
       "Edit(**/signing.properties)",
+      "Edit(**/keystore.properties)",
       "Edit(~/.config/fosswallet-signing/**)"
     ]
   },

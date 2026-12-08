@@ -83,7 +83,6 @@ androidx-camera-view = { module = "androidx.camera:camera-view", version.ref = "
 hilt-android = { module = "com.google.dagger:hilt-android", version.ref = "hiltAndroid" }
 hilt-android-compiler = { module = "com.google.dagger:hilt-android-compiler", version.ref = "hiltAndroid" }
 json = { module = "org.json:json", version.ref = "json" }
-# Hilt/Dagger reads Kotlin metadata with this library; keep it at the Kotlin version (google/dagger#5415).
 kotlin-metadata-jvm = { module = "org.jetbrains.kotlin:kotlin-metadata-jvm", version.ref = "jetbrainsKotlinAndroid" }
 json-sanitizer = { module = "com.mikesamuel:json-sanitizer", version.ref = "json-sanitizer" }
 junit = { module = "junit:junit", version.ref = "junit" }

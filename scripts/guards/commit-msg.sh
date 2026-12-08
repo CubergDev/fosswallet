@@ -5,7 +5,7 @@
 set -eu
 
 # Case-insensitive, matched against the message without comment lines.
-pattern='^(co-authored-by:.*(claude|anthropic|openai|codex|copilot|gpt|gemini|noreply@anthropic)|claude-session:|.*generated with \[?(claude|codex|copilot|chatgpt))'
+pattern='^(co-authored-by:.*(claude|anthropic|openai|codex|copilot|gpt|gemini)|claude-session:|.*generated with \[?(claude|codex|copilot|chatgpt))'
 
 check() { # $1 = label, stdin = message
   hits=$(grep -v '^#' | grep -inE "$pattern" || true)

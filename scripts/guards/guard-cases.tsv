@@ -1,0 +1,95 @@
+# Cases for .claude/hooks/guard.sh, run by scripts/guards/test-guard.sh (`just test-guard`).
+# Columns, tab-separated: expected (deny|allow), tool, command or path. Paths are relative to the repo.
+deny	Bash	./gradlew --stop
+deny	Bash	./gradlew   --stop
+deny	Bash	gradle -q --stop
+deny	Bash	./gradlew	--stop
+deny	Bash	sh gradlew --stop
+deny	Bash	./gradlew --stop 2>&1
+deny	Bash	git push --force upstream
+deny	Bash	git -C x push upstream
+deny	Bash	git --git-dir=.git push upstream main
+deny	Bash	git push https://github.com/SeineEloquenz/fosswallet.git main
+deny	Bash	git push git@github.com:SeineEloquenz/fosswallet.git HEAD:main
+deny	Bash	git remote set-url --push upstream https://github.com/SeineEloquenz/fosswallet.git
+deny	Bash	git remote set-url upstream --push https://github.com/SeineEloquenz/fosswallet.git
+deny	Bash	git config remote.upstream.pushurl https://github.com/SeineEloquenz/fosswallet.git
+deny	Read	app/keystore.jks
+deny	Read	signing.properties
+deny	Read	keystore.properties
+deny	Read	.env
+deny	Read	.env.local
+deny	Read	release.pem
+deny	Read	release.key
+deny	Grep	signing.properties
+deny	Grep	~/.config
+deny	Read	~/.config/fosswallet-signing/release.jks
+deny	Bash	bat signing.properties
+deny	Bash	cat signing.properties
+deny	Bash	cat ./signing.properties
+deny	Bash	less app/keystore.jks
+deny	Bash	cat "signing.properties"
+deny	Bash	cat 'signing.properties'
+deny	Bash	cat keystore.properties
+deny	Bash	cat .env.local
+deny	Bash	cat <signing.properties
+deny	Bash	cat < signing.properties
+deny	Bash	vim signing.properties
+deny	Bash	python3 -c "print(open('signing.properties').read())"
+deny	Bash	sed -n p signing.properties
+deny	Bash	grep -r storePassword .
+deny	Bash	cat signing.properties | cut -d= -f1
+deny	Bash	keytool -list -v -keystore app/keystore.jks
+deny	Bash	ls ~/.config/fosswallet-signing
+deny	Bash	git commit -n -m x
+deny	Bash	git commit -nm x
+deny	Bash	git commit -am x -n
+deny	Bash	git commit --no-verify -m x
+deny	Bash	git push --no-verify origin main
+deny	Bash	git -c core.hooksPath=/dev/null commit -m x
+deny	Bash	git -c core.hooksPath=/dev/null push origin main
+deny	Bash	git config core.hooksPath /tmp/none
+deny	Bash	PREK_SKIP=1 git commit -m x
+deny	Bash	SKIP=gitleaks git commit -m x
+deny	Bash	gh repo edit --visibility public
+deny	Bash	gh repo edit CubergDev/fosswallet --visibility=public --accept-visibility-change-consequences
+deny	Bash	gh api -X PATCH repos/CubergDev/fosswallet -f private=false
+deny	Bash	gh api -X PATCH repos/CubergDev/fosswallet -F private=false
+# Known, accepted over-matches: any mention of a secret file name is denied, even in text.
+deny	Bash	rg -n 'signing.properties' .gitignore
+deny	Bash	echo "see .env docs" && ls
+allow	Bash	cut -d= -f1 signing.properties
+allow	Bash	git push origin cuberg/phase0
+allow	Bash	git push -u origin cuberg/phase0 && git log upstream/main -1
+allow	Bash	git push https://github.com/CubergDev/fosswallet.git cuberg/phase0
+allow	Bash	git log --oneline upstream/main..HEAD
+allow	Bash	git fetch upstream
+allow	Bash	git push origin HEAD # sync with upstream later
+allow	Bash	git push origin feature/upstream-merge
+allow	Bash	git push origin merge-upstream-1.2
+allow	Bash	git push origin upstream-sync
+allow	Bash	cat README.md .env.example
+allow	Bash	cat .env.example
+allow	Bash	grep -rn foo src/.environment
+allow	Bash	grep -n storeFile app/build.gradle.kts
+allow	Bash	grep -n jks .gitignore
+allow	Bash	git commit -m "Add -n flag to CLI"
+allow	Bash	git commit -m "Use head -n in script"
+allow	Bash	git commit --amend -m x
+allow	Bash	git rebase -i -n
+allow	Bash	git log -n 5
+allow	Bash	git merge --no-ff upstream/main -m "Merge upstream v1"
+allow	Bash	git diff --stat -n
+allow	Bash	ls ~/.gradle/daemon
+allow	Bash	./gradlew --no-daemon testDebugUnitTest
+allow	Bash	gh api repos/CubergDev/fosswallet --jq .visibility
+allow	Bash	gh repo view --json visibility
+allow	Bash	cat docs/how-to-create-keystore.md
+allow	Read	.envrc
+allow	Read	app/src/main/res/values/env.xml
+allow	Read	.env.example
+allow	Glob	**/*.kt
+allow	Grep	app/src
+allow	Bash	jq -r '.[].key' x.json
+allow	Bash	grep -rn it.key app/src
+allow	Bash	cat release.pem.md

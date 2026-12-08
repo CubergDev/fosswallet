@@ -1,7 +1,7 @@
 # Git hooks, run by prek (https://prek.j178.dev; `just setup` installs them). Every hook is local: nothing is
 # downloaded, the tools come from mise.toml. Checks run on the staged files only, so upstream code that predates
 # the fork is not reformatted (old ktlint findings are in config/ktlint-baseline.xml).
-# Gradle checks (Android Lint, unit tests) are `just lint` / `just test`. GitHub Actions is not used.
+# Gradle checks (Android Lint, unit tests) are `just lint` / `just test`.
 # research/ keeps sandbox scripts, logs and API dumps verbatim: only the secret and personal-data scans apply there.
 default_install_hook_types: [pre-commit, commit-msg, pre-push]
 default_stages: [pre-commit]
@@ -13,7 +13,6 @@ repos:
         args: [--maxkb=1024]
       - id: check-merge-conflict
       - id: check-case-conflict
-      - id: detect-private-key
       - id: check-yaml
       - id: check-toml
       - id: check-json
@@ -23,23 +22,15 @@ repos:
 
   - repo: local
     hooks:
-      - id: forbidden-files
-        name: no keys, keystores or local config in git
-        language: fail
-        entry: "signing material or machine-local config must stay out of git (see .gitignore):"
-        files: '(^|/)(signing\.properties|local\.properties|keystore\.properties|[^/]*\.(p12|jks|keystore|pk8|pem|key|idsig)|\.env(\.[^/]*)?|CLAUDE\.local\.md)$'
-        exclude: '\.(example|tpl)$'
+      - id: ignored-files
+        name: nothing .gitignore excludes (keys, local config) is force-added
+        language: system
+        entry: sh -c 'if git check-ignore --no-index -- "$@"; then echo "these files are gitignored (keys, local config); unstage them" >&2; exit 1; fi' --
 
       - id: gitleaks
-        name: gitleaks (secrets)
+        name: secrets and personal data (gitleaks + local rules in .git/info/gitleaks-pii.toml)
         language: system
-        entry: gitleaks git --no-banner --redact --pre-commit --staged .
-        pass_filenames: false
-
-      - id: pii
-        name: personal data (local rules in .git/info/gitleaks-pii.toml)
-        language: system
-        entry: scripts/guards/pii-staged.sh
+        entry: scripts/guards/scan.sh --pre-commit --staged
         pass_filenames: false
 
       - id: shellcheck
@@ -67,6 +58,13 @@ repos:
         language: system
         entry: typos --force-exclude
         types: [text]
+
+      - id: test-guard
+        name: agent guard cases
+        language: system
+        entry: scripts/guards/test-guard.sh
+        files: '^(\.claude/hooks/guard\.sh|scripts/guards/(guard-cases\.tsv|test-guard\.sh))$'
+        pass_filenames: false
 
       - id: no-ai-attribution
         name: no AI co-author or "Generated with" lines

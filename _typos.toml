@@ -12,8 +12,7 @@ extend-exclude = [
   "research/**/*.json",
   "research/**/*.diff",
   "research/**/*.txt",
-  "*.png", "*.webp", "*.jar", "*.pkpass", "*.svg",
-  "gradle/wrapper/",
+  "*.svg",
 ]
 
 [default]

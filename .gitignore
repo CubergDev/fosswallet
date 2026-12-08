@@ -20,6 +20,10 @@ keystore.jks
 *.keystore
 *.p12
 *.pk8
+*.pem
+*.key
+*.idsig
+lineage*.bin
 signing.properties
 keystore.properties
 .env
