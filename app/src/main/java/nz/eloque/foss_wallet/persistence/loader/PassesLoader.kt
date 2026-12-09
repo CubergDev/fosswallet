@@ -39,7 +39,7 @@ class PassesLoader(
         private const val TAG = "PassesLoader"
 
         /** Caps against zip bombs; every loaded pass also keeps its original bytes in memory until it is stored. */
-        private const val MAX_PASS_BYTES = 32L * 1024 * 1024
-        private const val MAX_TOTAL_BYTES = 128L * 1024 * 1024
+        private const val MAX_PASS_BYTES = 16L * 1024 * 1024
+        private const val MAX_TOTAL_BYTES = 64L * 1024 * 1024
     }
 }
