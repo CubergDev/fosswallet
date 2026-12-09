@@ -1,6 +1,7 @@
 package nz.eloque.foss_wallet.persistence.pass
 
 import android.content.Context
+import android.util.Log
 import dagger.hilt.android.qualifiers.ApplicationContext
 import jakarta.inject.Inject
 import kotlinx.coroutines.flow.Flow
@@ -15,8 +16,11 @@ import nz.eloque.foss_wallet.model.PassMetadata
 import nz.eloque.foss_wallet.model.PassTagCrossRef
 import nz.eloque.foss_wallet.model.PassWithMetadata
 import nz.eloque.foss_wallet.model.Tag
+import nz.eloque.foss_wallet.model.attachmentFileName
 import java.time.Instant
 import java.util.Locale
+
+private const val TAG = "PassRepository"
 
 class PassRepository
     @Inject
@@ -79,7 +83,11 @@ class PassRepository
             name: String,
             bytes: ByteArray,
         ) {
-            val attachment = Attachment(passId = pass.id, fileName = name)
+            val attachment = attachmentFileName(name)?.let { Attachment(passId = pass.id, fileName = it) }
+            if (attachment == null || !attachment.isInAttachmentsDirectory(context)) {
+                Log.w(TAG, "Refusing an attachment whose name is not a plain file name")
+                return
+            }
             attachment.save(context, bytes)
             passDao.insert(attachment)
         }

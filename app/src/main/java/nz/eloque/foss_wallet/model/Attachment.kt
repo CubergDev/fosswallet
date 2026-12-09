@@ -27,11 +27,16 @@ data class Attachment(
     val passId: String,
 ) {
     fun delete(context: Context) {
+        if (!isInAttachmentsDirectory(context)) return
         val file = File(context.filesDir, "$passId/attachments/$fileName")
         file.delete()
     }
 
     fun getFile(context: Context): File = File(context.filesDir, "$passId/attachments/$fileName")
+
+    /** Whether the file stays directly in this pass's attachments directory, so the name cannot reach other files. */
+    fun isInAttachmentsDirectory(context: Context): Boolean =
+        getFile(context).canonicalFile.parentFile == File(context.filesDir, "$passId/attachments").canonicalFile
 
     fun save(
         context: Context,
@@ -47,3 +52,9 @@ data class Attachment(
         }
     }
 }
+
+/**
+ * The file name to store an attachment under: the last segment of [name], which comes from a document provider
+ * and may hold a path, or null when nothing usable is left.
+ */
+fun attachmentFileName(name: String): String? = File(name).name.takeUnless { it.isBlank() || it == "." || it == ".." }
