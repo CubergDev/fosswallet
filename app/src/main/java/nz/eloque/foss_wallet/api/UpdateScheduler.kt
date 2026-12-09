@@ -2,8 +2,10 @@ package nz.eloque.foss_wallet.api
 
 import android.util.Log
 import androidx.work.BackoffPolicy
+import androidx.work.Constraints
 import androidx.work.Data
 import androidx.work.ExistingPeriodicWorkPolicy
+import androidx.work.NetworkType
 import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
 import dagger.Lazy
@@ -44,11 +46,13 @@ class UpdateScheduler
                     PeriodicWorkRequestBuilder<UpdateWorker>(settingsStore.syncInterval().toJavaDuration())
                         .setInputData(Data.Builder().putString("id", pass.id).build())
                         .addTag("update")
+                        .setConstraints(Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build())
                         .setBackoffCriteria(BackoffPolicy.EXPONENTIAL, 1, TimeUnit.MINUTES)
                         .build()
                 workManager.get().enqueueUniquePeriodicWork(
                     pass.id,
-                    ExistingPeriodicWorkPolicy.REPLACE,
+                    // UPDATE keeps the running schedule, so enqueueing again does not restart the period
+                    ExistingPeriodicWorkPolicy.UPDATE,
                     workRequest,
                 )
             }
