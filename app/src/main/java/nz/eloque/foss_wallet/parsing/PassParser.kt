@@ -2,11 +2,9 @@ package nz.eloque.foss_wallet.parsing
 
 import android.content.Context
 import android.util.Log
-import android.widget.Toast
 import androidx.compose.ui.graphics.Color
 import androidx.core.graphics.toColorInt
 import com.google.zxing.BarcodeFormat
-import nz.eloque.foss_wallet.R
 import nz.eloque.foss_wallet.model.BarCode
 import nz.eloque.foss_wallet.model.Pass
 import nz.eloque.foss_wallet.model.PassBeacon
@@ -207,7 +205,8 @@ class PassParser(
     private fun parseBarCode(barcodeJSON: JSONObject): BarCode? {
         val barcodeFormatString = barcodeJSON.stringOrNull("type") ?: barcodeJSON.stringOrNull("format")
         return if (barcodeFormatString == null) {
-            context?.let { Toast.makeText(it, it.getString(R.string.no_barcode_format_given), Toast.LENGTH_SHORT).show() }
+            // No Toast here: parsing runs on a background thread, where Toast.makeText throws and failed the whole pass.
+            Log.w(TAG, "Skipping barcode without a format")
             null
         } else {
             val barcodeFormat = BarCode.formatFromString(barcodeFormatString)
