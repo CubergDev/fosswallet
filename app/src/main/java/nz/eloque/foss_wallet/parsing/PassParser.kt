@@ -266,13 +266,18 @@ class PassParser(
             FIELD_GROUPS.any { container.optJSONArray(it) != null }
         }
 
-    private fun JSONObject.collectFields(name: String): List<PassField>? =
-        try {
-            this.getJSONArray(name).map { FieldParser.parse(it) }
-        } catch (_: JSONException) {
-            Log.e(TAG, "Fields $name not existing. Stopping parsing.")
-            null
+    /** The valid fields of group [name], skipping broken ones; null if the pass has no such group. */
+    private fun JSONObject.collectFields(name: String): List<PassField>? {
+        val fields = this.optJSONArray(name) ?: return null
+        return (0 until fields.length()).mapNotNull { i ->
+            try {
+                FieldParser.parse(fields.getJSONObject(i))
+            } catch (e: Exception) {
+                Log.w(TAG, "Skipping invalid field in $name: $e")
+                null
+            }
         }
+    }
 
     private fun JSONObject.stringOrNull(key: String): String? =
         if (this.has(key)) {
@@ -291,6 +296,6 @@ class PassParser(
         private const val LOGO_DECODE_SIDE = 512
 
         /** Bump when the parser reads new data, so stored passes are re-parsed from their originals on the next start. */
-        const val VERSION = 1
+        const val VERSION = 2
     }
 }

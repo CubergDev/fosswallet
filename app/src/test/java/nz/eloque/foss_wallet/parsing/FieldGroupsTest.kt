@@ -21,6 +21,22 @@ class FieldGroupsTest {
         assertEquals(listOf("terms"), pass.backFields.map { it.key })
     }
 
+    @Test
+    fun `a broken field does not drop the rest of its group`() {
+        val back = JSONArray().put(field("first")).put(JSONObject().put("value", "no key")).put(field("third"))
+        val pass = parse(passJson().put("eventTicket", JSONObject().put("backFields", back)))
+
+        assertEquals(listOf("first", "third"), pass.backFields.map { it.key })
+    }
+
+    @Test
+    fun `a missing group stays empty`() {
+        val pass = parse(passJson().put("eventTicket", JSONObject().put("primaryFields", JSONArray().put(field("event")))))
+
+        assertEquals(listOf("event"), pass.primaryFields.map { it.key })
+        assertEquals(emptyList<String>(), pass.backFields.map { it.key })
+    }
+
     private fun parse(json: JSONObject) = PassParser().parse(json, images = PassImages(emptyMap()))
 
     private fun field(key: String): JSONObject = JSONObject().put("key", key).put("label", "Label").put("value", "Value")
