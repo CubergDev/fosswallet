@@ -20,6 +20,7 @@ import androidx.compose.runtime.ReadOnlyComposable
 import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -38,6 +39,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import nz.eloque.foss_wallet.R
 import nz.eloque.foss_wallet.model.LocalizedPassWithTags
 import nz.eloque.foss_wallet.model.PassColors
@@ -80,6 +83,19 @@ fun PassCard(
     val pass = localizedPass.pass
     val context = LocalContext.current
     var boardingPassCutoutOffset by remember { mutableFloatStateOf(0f) }
+    // Resolving an image lists the pass directory, so it is kept out of composition
+    val images by produceState(PassCardImages(), pass) {
+        value =
+            withContext(Dispatchers.IO) {
+                PassCardImages(
+                    background = pass.backgroundFile(context),
+                    logo = pass.logoFile(context),
+                    strip = pass.stripFile(context),
+                    thumbnail = pass.thumbnailFile(context),
+                    footer = pass.footerFile(context),
+                )
+            }
+    }
     val shape =
         when (pass.type) {
             is PassType.Generic -> GenericPassShape
@@ -110,14 +126,14 @@ fun PassCard(
         onLongClick = onLongClick,
         backgroundImage =
             if (pass.type is PassType.Event && !pass.hasStrip) {
-                remember(localizedPass) { pass.backgroundFile(context) }
+                images.background
             } else {
                 null
             },
     ) {
         HeaderRow(
             pass = pass,
-            logo = remember(localizedPass) { pass.logoFile(context) },
+            logo = images.logo,
             modifier = horizontalPaddingModifier,
             isSelectable = showEntirePass,
         )
@@ -127,7 +143,7 @@ fun PassCard(
             PassType.Event if pass.hasStrip -> {
                 StripImagePrimary(
                     primaryFields = listOf(),
-                    stripImage = remember(localizedPass) { pass.stripFile(context) },
+                    stripImage = images.strip,
                     modifier = Modifier.height(90.dp),
                     isSelectable = showEntirePass,
                 )
@@ -137,7 +153,7 @@ fun PassCard(
             is PassType.Generic, PassType.Event -> {
                 ThumbnailPrimary(
                     primaryFields = pass.primaryFields,
-                    thumbnail = remember(localizedPass) { pass.thumbnailFile(context) },
+                    thumbnail = images.thumbnail,
                     modifier = horizontalPaddingModifier.height(90.dp),
                     secondaryFields = if (pass.type is PassType.Event) pass.secondaryFields else null,
                     isSelectable = showEntirePass,
@@ -168,7 +184,7 @@ fun PassCard(
             is PassType.Coupon, PassType.StoreCard -> {
                 StripImagePrimary(
                     primaryFields = pass.primaryFields,
-                    stripImage = remember(localizedPass) { pass.stripFile(context) },
+                    stripImage = images.strip,
                     modifier = Modifier.height(150.dp),
                     isSelectable = showEntirePass,
                 )
@@ -190,7 +206,7 @@ fun PassCard(
             ) {
                 if (pass.type is PassType.Boarding && pass.hasFooter) {
                     AsyncImage(
-                        model = remember(localizedPass) { pass.footerFile(context) },
+                        model = images.footer,
                         contentDescription = stringResource(R.string.image),
                         modifier = Modifier.height(16.dp),
                     )
@@ -256,3 +272,11 @@ private fun PassCardBase(
 }
 
 private const val DIMMED_ALPHA = 0.5f
+
+private data class PassCardImages(
+    val background: File? = null,
+    val logo: File? = null,
+    val strip: File? = null,
+    val thumbnail: File? = null,
+    val footer: File? = null,
+)
