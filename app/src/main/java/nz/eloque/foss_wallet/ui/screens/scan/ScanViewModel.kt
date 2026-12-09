@@ -21,7 +21,10 @@ import nz.eloque.foss_wallet.model.field.PassField
 import nz.eloque.foss_wallet.model.toPng
 import nz.eloque.foss_wallet.persistence.PassStore
 import nz.eloque.foss_wallet.utils.toBitmap
+import java.time.LocalDate
+import java.time.LocalTime
 import java.time.ZoneId
+import java.time.ZonedDateTime
 import java.time.format.FormatStyle
 
 @HiltViewModel
@@ -116,7 +119,7 @@ class ScanViewModel
                     barCode = barcode,
                     organization = bcbp.carrierCode,
                     relevantDates = flightDate?.let { listOf(PassRelevantDate.Date(it)) } ?: emptyList(),
-                    expirationDate = flightDate?.plusDays(2),
+                    expirationDate = bcbp.flightDate?.let { bcbpExpiration(it) },
                     headerFields = headerFields,
                     primaryFields = primaryFields,
                     secondaryFields = secondaryFields,
@@ -147,3 +150,12 @@ class ScanViewModel
             )
         }
     }
+
+/**
+ * A scanned boarding pass stays valid until the end of the second day after its flight date.
+ * The date carries no zone, so that day ends in [zone].
+ */
+internal fun bcbpExpiration(
+    flightDate: LocalDate,
+    zone: ZoneId = ZoneId.systemDefault(),
+): ZonedDateTime = flightDate.plusDays(2).atTime(LocalTime.MAX).atZone(zone)
