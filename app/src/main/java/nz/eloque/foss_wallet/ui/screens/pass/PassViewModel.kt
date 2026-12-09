@@ -29,7 +29,7 @@ class PassViewModel
     ) : AndroidViewModel(application) {
         val allTags = tagRepository.all()
 
-        fun addShortcut(pass: Pass) = shortcutService.create(pass, pass.description)
+        fun addShortcut(pass: Pass) = viewModelScope.launch { shortcutService.create(pass, pass.description) }
 
         fun passFlowById(id: String) = passStore.passFlowById(id)
 

@@ -17,6 +17,7 @@ import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.TopAppBarScrollBehavior
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -25,6 +26,8 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
 import nz.eloque.compose_kit.components.Section
 import nz.eloque.compose_kit.effect.ForceOrientation
 import nz.eloque.compose_kit.effect.Orientation
@@ -118,14 +121,17 @@ fun PassView(
                 onDelete = onAttachmentDelete,
             )
             val contentResolver = context.contentResolver
+            val coroutineScope = rememberCoroutineScope()
             Row {
                 Spacer(modifier = Modifier.weight(1f))
                 FilePicker(
                     onChoose = { name, uri ->
                         name?.let { name ->
-                            contentResolver.openInputStream(uri)?.use { inputStream ->
-                                val bytes = inputStream.readBytes()
-                                onAttachmentAdd(name, bytes)
+                            coroutineScope.launch(Dispatchers.IO) {
+                                contentResolver.openInputStream(uri)?.use { inputStream ->
+                                    val bytes = inputStream.readBytes()
+                                    onAttachmentAdd(name, bytes)
+                                }
                             }
                         }
                     },

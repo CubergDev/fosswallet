@@ -26,12 +26,15 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
 import nz.eloque.compose_kit.components.SelectionIndicator
 import nz.eloque.compose_kit.pager.HorizontalPagerIndicator
 import nz.eloque.foss_wallet.R
@@ -53,6 +56,7 @@ fun GroupCard(
     onClick: (Pass) -> Unit = {},
 ) {
     val context = LocalContext.current
+    val coroutineScope = rememberCoroutineScope()
 
     ElevatedCard(
         modifier = modifier,
@@ -149,7 +153,11 @@ fun GroupCard(
                                         contentDescription = stringResource(R.string.share_passes),
                                     )
                                 },
-                                onClick = { share(passes.map { it.pass }, context) },
+                                onClick = {
+                                    coroutineScope.launch(Dispatchers.IO) {
+                                        share(passes.map { it.pass }, context)
+                                    }
+                                },
                             )
                             DropdownMenuItem(
                                 text = { Text(stringResource(R.string.ungroup)) },

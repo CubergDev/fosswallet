@@ -16,6 +16,8 @@ import androidx.core.graphics.drawable.IconCompat
 import androidx.core.net.toUri
 import dagger.hilt.android.qualifiers.ApplicationContext
 import jakarta.inject.Inject
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import nz.eloque.foss_wallet.MainActivity
 import nz.eloque.foss_wallet.R
 import nz.eloque.foss_wallet.model.Pass
@@ -34,7 +36,7 @@ class ShortcutService
          *
          * Re-requesting the same pass is safe, a failed attempt can always be retried.
          */
-        fun create(
+        suspend fun create(
             pass: Pass,
             shortcutName: String,
         ) {
@@ -43,7 +45,7 @@ class ShortcutService
                 return
             }
 
-            val icon = pass.adaptiveIcon()
+            val icon = withContext(Dispatchers.IO) { pass.adaptiveIcon() }
             if (icon == null) {
                 toast(R.string.shortcut_failed)
                 return
