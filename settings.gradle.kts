@@ -1,5 +1,7 @@
 pluginManagement {
     repositories {
+        // Kotlin dev builds (pre-release toolchain, research/live-2026-12-09/toolchain.md).
+        maven("https://packages.jetbrains.team/maven/p/kt/dev") { content { includeGroupByRegex("org\\.jetbrains\\.kotlin.*") } }
         google()
         mavenCentral()
         gradlePluginPortal()
@@ -14,6 +16,8 @@ dependencyResolutionManagement {
                 includeGroupByRegex(".*android.*")
             }
         }
+        // Kotlin dev builds (pre-release toolchain, research/live-2026-12-09/toolchain.md).
+        maven("https://packages.jetbrains.team/maven/p/kt/dev") { content { includeGroupByRegex("org\\.jetbrains\\.kotlin.*") } }
         mavenCentral()
         maven {
             url = uri("https://jitpack.io")
