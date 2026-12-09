@@ -49,14 +49,19 @@ class Loader(
     }
 
     private fun detectFileType(bytes: ByteArray): Input {
-        val zipStream = ZipInputStream(ByteArrayInputStream(bytes))
         val entries = mutableListOf<String>()
-        var entry = zipStream.nextEntry
-        while (entry != null) {
-            entries.add(entry.name)
-            entry = zipStream.nextEntry
+        try {
+            ZipInputStream(ByteArrayInputStream(bytes)).use { zipStream ->
+                var entry = zipStream.nextEntry
+                while (entry != null) {
+                    entries.add(entry.name)
+                    entry = zipStream.nextEntry
+                }
+            }
+        } catch (e: Exception) {
+            // A truncated or malformed zip (ZipException, EOFException, bad entry names) is not a pass file.
+            throw UnknownInputException(e)
         }
-        zipStream.close()
         return when {
             entries.contains("pass.json") -> Input.PKPASS
             entries.isNotEmpty() && entries.all { it.endsWith(".pkpass") } -> Input.PKPASSES

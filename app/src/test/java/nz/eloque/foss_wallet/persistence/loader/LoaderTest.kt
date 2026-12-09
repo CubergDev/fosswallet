@@ -25,6 +25,13 @@ class LoaderTest {
         assertThrows(InvalidInputException::class.java) { loader.load("not a pass".toByteArray()) }
     }
 
+    @Test
+    fun `truncated zip is rejected`() {
+        // Cut inside the compressed data of the first entry, like a half-finished download.
+        val truncated = zipOf("pass.json").copyOf(LOCAL_HEADER_SIZE + "pass.json".length + 2)
+        assertThrows(InvalidInputException::class.java) { loader.load(truncated) }
+    }
+
     private fun zipOf(vararg names: String): ByteArray {
         val bytes = ByteArrayOutputStream()
         ZipOutputStream(bytes).use { zip ->
@@ -35,5 +42,9 @@ class LoaderTest {
             }
         }
         return bytes.toByteArray()
+    }
+
+    private companion object {
+        const val LOCAL_HEADER_SIZE = 30
     }
 }

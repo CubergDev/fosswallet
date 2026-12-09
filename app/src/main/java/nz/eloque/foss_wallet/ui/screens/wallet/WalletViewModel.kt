@@ -147,12 +147,15 @@ class WalletViewModel
         private fun importFiles(files: List<suspend () -> ByteArray?>) =
             viewModelScope.launch(Dispatchers.IO) {
                 _importing.value = true
-                files.forEach { read ->
-                    val bytes = runCatching { read() }.getOrNull()
-                    val outcome = bytes?.let { passStore.import(it) } ?: ImportOutcome.Invalid
-                    importEventChannel.send(ImportEvent(outcome, openPass = files.size == 1))
+                try {
+                    files.forEach { read ->
+                        val bytes = runCatching { read() }.getOrNull()
+                        val outcome = bytes?.let { passStore.import(it) } ?: ImportOutcome.Invalid
+                        importEventChannel.send(ImportEvent(outcome, openPass = files.size == 1))
+                    }
+                } finally {
+                    _importing.value = false
                 }
-                _importing.value = false
             }
 
         fun addTag(tag: Tag) = viewModelScope.launch(Dispatchers.IO) { tagRepository.insert(tag) }
