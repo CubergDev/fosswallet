@@ -144,7 +144,10 @@ fun WalletView(
             )
         }
 
-        items(groups) { (groupId, passes) ->
+        items(
+            items = groups,
+            key = { (groupId, _) -> "group-$groupId" },
+        ) { (groupId, passes) ->
             GroupCard(
                 groupId = groupId!!,
                 passes = passes,
