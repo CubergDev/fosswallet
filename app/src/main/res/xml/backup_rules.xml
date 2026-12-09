@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?><!--
-   Sample backup rules file; uncomment and customize as necessary.
+   Backup rules for Android 9 to 11 (Android 12 and later read data_extraction_rules.xml).
    See https://developer.android.com/guide/topics/data/autobackup
-   for details.
-   Note: This file is ignored for devices older that API 31
-   See https://developer.android.com/about/versions/12/backup-restore
+   The wallet database (auth tokens, names, booking references) and the pass files only go to a new device
+   in a device-to-device transfer, never to cloud backup. An include switches to include-only mode,
+   so the settings are listed too.
 -->
 <full-backup-content>
-    <!--
-   <include domain="sharedpref" path="."/>
-   <exclude domain="sharedpref" path="device.xml"/>
--->
+    <include domain="sharedpref" path="." />
+    <include domain="database" path="wallet_db" requireFlags="deviceToDeviceTransfer" />
+    <include domain="database" path="wallet_db-shm" requireFlags="deviceToDeviceTransfer" />
+    <include domain="database" path="wallet_db-wal" requireFlags="deviceToDeviceTransfer" />
+    <include domain="file" path="." requireFlags="deviceToDeviceTransfer" />
 </full-backup-content>
