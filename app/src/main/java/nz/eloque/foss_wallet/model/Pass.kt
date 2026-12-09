@@ -70,11 +70,14 @@ data class Pass(
 
     fun backgroundFile(context: Context): File? = coilImageModel(context, "background", hasBackground)
 
+    // The organization of passes made in the app is the app's id, which would match them all.
     fun contains(query: String): Boolean =
         when {
             query inIgnoreCase description -> true
             query inIgnoreCase type.jsonKey -> true
             query inIgnoreCase logoText -> true
+            query inIgnoreCase organization.takeIf { it != PassCreator.ORGANIZATION } -> true
+            barCodes.any { query inIgnoreCase it.altText } -> true
             headerFields.any { it.contains(query) } -> true
             primaryFields.any { it.contains(query) } -> true
             secondaryFields.any { it.contains(query) } -> true

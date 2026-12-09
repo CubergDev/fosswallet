@@ -51,11 +51,12 @@ class PassStore
 
         fun passesInGroup(groupId: Long) = passRepository.flowByGroup(groupId)
 
+        /** Passes whose localized text matches [query], so a search finds what the screen shows. */
         fun filtered(query: String) =
-            passRepository.filtered(query).map { passes ->
-                passes.map {
-                    it.applyLocalization(Locale.getDefault().toLanguageTag())
-                }
+            passRepository.all().map { passes ->
+                passes
+                    .map { it.applyLocalization(Locale.getDefault().toLanguageTag()) }
+                    .filter { query.isEmpty() || it.pass.contains(query) }
             }
 
         suspend fun create(

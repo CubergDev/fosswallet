@@ -30,14 +30,6 @@ class PassRepository
 
         suspend fun updatable(): List<Pass> = passDao.allPasses().filter { it.updatable() }
 
-        fun filtered(query: String): Flow<List<PassWithMetadata>> =
-            if (query.isEmpty()) {
-                all()
-            } else {
-                val result = all()
-                result.map { passes -> passes.filter { it.pass.contains(query) } }
-            }
-
         fun flowById(id: String): Flow<LocalizedPassWithTags?> =
             passDao.flowById(id).map { it?.applyLocalization(Locale.getDefault().toLanguageTag()) }
 
