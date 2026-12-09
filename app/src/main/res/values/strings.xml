@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">FossWallet</string>
+    <string name="app_name" translatable="false">Keeppu</string>
     <string name="settings">Settings</string>
     <string name="update">Update</string>
     <string name="back">Back</string>

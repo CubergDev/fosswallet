@@ -30,6 +30,8 @@ buildCache {
 
 rootProject.name = "FossWallet"
 include(":app")
+// Keeppu fork modules (research/ARCHITECTURE.md).
+include(":fork:core")
 
 val localComposeKitPath = providers.environmentVariable("LOCAL_COMPOSE_KIT").orNull?.takeIf { it.isNotBlank() }
 if (localComposeKitPath != null) {

@@ -178,4 +178,9 @@ dependencies {
     implementation(libs.compose.kit)
 
     implementation(libs.dd.plist)
+
+    implementation(project(":fork:core"))
 }
+
+// Keeppu: application id, versions, release signing and ABI splits.
+apply(from = "keeppu.gradle")

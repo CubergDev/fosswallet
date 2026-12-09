@@ -1,0 +1,40 @@
+// Keeppu fork: build settings layered over upstream's app/build.gradle.kts, which applies this file at its end.
+// Upstream's file changes by that one line, so upstream merges stay clean. Groovy on purpose: a Kotlin-DSL script
+// plugin cannot see AGP's types.
+//
+// Gradle properties (-P or gradle.properties):
+//   keeppu.abis=arm64-v8a,armeabi-v7a,x86_64   one APK per ABI plus a universal one (default: no split)
+
+// Bump on every Keeppu release made from the same upstream version; stays below 100 (see versionCode).
+def forkRevision = 1
+
+android {
+    defaultConfig {
+        // Installs next to upstream FossWallet; the code namespace stays nz.eloque.foss_wallet.
+        applicationId "dev.cuberg.keeppu"
+        // Follows upstream, so an upstream merge never lowers the version: 0.52.0 (122) -> 0.52.0-keeppu.1 (12201).
+        def upstreamCode = defaultConfig.versionCode
+        def upstreamName = defaultConfig.versionName
+        versionCode upstreamCode * 100 + forkRevision
+        versionName "${upstreamName}-keeppu.${forkRevision}"
+    }
+
+    buildTypes {
+        release {
+            // Not signed by Gradle: scripts/sign-release.sh adds v2/v3 (K1) and the v3.2 hybrid (K2 + K3).
+            signingConfig = null
+        }
+    }
+
+    def abis = providers.gradleProperty("keeppu.abis").orNull
+    if (abis) {
+        splits {
+            abi {
+                enable true
+                reset()
+                include(*abis.split(",").collect { it.trim() })
+                universalApk true
+            }
+        }
+    }
+}
