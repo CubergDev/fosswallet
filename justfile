@@ -32,7 +32,7 @@ debug:
 
 # Build the debug APK and install it on the device adb sees (ANDROID_SERIAL picks one of several).
 install: debug
-    adb {{ if device == "" { "" } else { "-s " + device } }} install -r app/build/outputs/apk/debug/app-debug.apk
+    adb {{ if device == "" { "" } else { "-s " + device } }} install --user 0 -r app/build/outputs/apk/debug/app-debug.apk
 
 # Unit tests; a filter runs only some: just test 'dev.cuberg.keeppu.*'
 test filter="":
