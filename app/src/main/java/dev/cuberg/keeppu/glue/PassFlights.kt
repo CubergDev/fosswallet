@@ -12,7 +12,8 @@ import java.time.ZonedDateTime
 
 // Keeppu glue: reads a flight leg out of an upstream Pass, for boarding passes built from a BCBP scan and for
 // airline .pkpass files alike. Field keys vary by airline, so it goes by field keys and labels ("flight",
-// "booking"...) and by the shape of the values (airport codes, flight codes, dates).
+// "booking"...) and by the shape of the values (airport codes, flight codes, dates). It prefers showing no card
+// to showing a wrong one: values are only taken from fields whose position or label says what they are.
 
 private val FLIGHT_CODE = Regex("""([A-Z0-9]{2}[A-Z]?)\s?0*(\d{1,4}[A-Z]?)""")
 private val AIRPORT_CODE = Regex("""[A-Z]{3}""")
@@ -22,21 +23,31 @@ fun Pass.flightLeg(): FlightLeg? {
     if (boarding.transitType != TransitType.AIR && boarding.transitType != TransitType.GENERIC) return null
     val fields = headerFields + primaryFields + secondaryFields + auxiliaryFields + backFields
 
-    // Primary fields first: origin and destination are there on most passes, in that order.
+    // Origin and destination: the primary fields on Apple's boarding-pass layout (in that order), else fields
+    // labelled as such. Not any three-letter word on the pass: many are also airport codes.
     val airports =
-        (primaryFields + fields)
+        (primaryFields + fields.filter { it.mentions("origin", "destination", "depart", "arriv", "from") })
             .mapNotNull { it.plainText()?.takeIf { v -> AIRPORT_CODE.matches(v) && Airports.byIata(v) != null } }
             .distinct()
     if (airports.size < 2) return null
 
+    // Only a field labelled "flight", and the carrier code has a letter: seats ("012A") and booking references
+    // have the same shape.
     val flight =
-        fields.firstNotNullOfOrNull { f -> f.plainText()?.takeIf { f.mentions("flight") }?.let { FLIGHT_CODE.matchEntire(it) } }
-            ?: fields.firstNotNullOfOrNull { f -> f.plainText()?.let { FLIGHT_CODE.matchEntire(it) } }
+        fields.firstNotNullOfOrNull { f ->
+            f
+                .plainText()
+                ?.takeIf { f.mentions("flight") }
+                ?.let { FLIGHT_CODE.matchEntire(it) }
+                ?.takeIf { m -> m.groupValues[1].any { it.isLetter() } }
+        }
 
-    val departure = fields.firstNotNullOfOrNull { it.absoluteDateTime() }
+    // The departure time, not boarding or gate closing, which airlines also put on the pass.
+    val timed = fields.sortedByDescending { it.mentions("depart") }.filterNot { it.mentions("board", "gate", "closing", "closure") }
+    val departure = timed.firstNotNullOfOrNull { it.absoluteDateTime() }
     val date =
         departure?.toLocalDate()
-            ?: fields.firstNotNullOfOrNull { it.wallClockDate() }
+            ?: timed.firstNotNullOfOrNull { it.wallClockDate() }
             ?: relevantDates.firstOrNull()?.startDate()?.toLocalDate()
 
     val booking =
@@ -45,7 +56,7 @@ fun Pass.flightLeg(): FlightLeg? {
         }
 
     return FlightLeg(
-        carrier = flight?.groupValues?.get(1) ?: organization.takeIf { it.length in 2..3 },
+        carrier = flight?.groupValues?.get(1),
         number = flight?.groupValues?.get(2),
         from = airports[0],
         to = airports[1],
