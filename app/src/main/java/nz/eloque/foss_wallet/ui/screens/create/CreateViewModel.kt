@@ -3,7 +3,6 @@ package nz.eloque.foss_wallet.ui.screens.create
 import android.app.Application
 import android.content.Context
 import android.graphics.Bitmap
-import android.graphics.BitmapFactory
 import android.location.Address
 import android.location.Geocoder
 import android.net.Uri
@@ -115,10 +114,6 @@ class CreateViewModel
             targetSize: Int,
         ): Bitmap? {
             if (imageUrl == null) return null
-
-            if (imageUrl.scheme == "file") {
-                return BitmapFactory.decodeFile(imageUrl.path)
-            }
 
             val request =
                 ImageRequest
