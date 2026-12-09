@@ -6,6 +6,8 @@ extend-exclude = [
   "fastlane/metadata/android/*/",
   "!fastlane/metadata/android/en-US/",
   "app/schemas/",
+  # Generated airport table (scripts/data/airports.py): IATA codes and place names.
+  "fork/core/src/main/resources/dev/cuberg/keeppu/core/airports.tsv",
   "app/src/test/res/",
   "research/**/raw/",
   "research/**/logs/",

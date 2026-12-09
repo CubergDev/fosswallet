@@ -26,6 +26,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import dev.cuberg.keeppu.glue.FlightInfoSection
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import nz.eloque.compose_kit.components.Section
@@ -91,6 +92,8 @@ fun PassView(
             onTagAdd = onTagAdd,
             onTagCreate = onTagCreate,
         )
+        // Keeppu: flight card for boarding passes.
+        FlightInfoSection(pass)
 
         if (pass.updatable()) {
             val lastUpdated = metadata.updatedAt ?: pass.addedAt

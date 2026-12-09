@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keeppu fork strings (kept apart from upstream's strings.xml so upstream merges stay clean). -->
+<resources>
+    <string name="keeppu_route" translatable="false">%1$s → %2$s</string>
+    <string name="keeppu_departure_local">Departs %1$s (%2$s time)</string>
+    <string name="keeppu_departs_in">Departs in %1$s</string>
+    <string name="keeppu_distance_km">%1$,d km</string>
+    <string name="keeppu_time_shift">Time %1$s h</string>
+    <string name="keeppu_local_time_at">%1$s now %2$s</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="keeppu_departure_local">Вылет %1$s (%2$s, местное время)</string>
+    <string name="keeppu_departs_in">До вылета %1$s</string>
+    <string name="keeppu_distance_km">%1$,d км</string>
+    <string name="keeppu_time_shift">Разница %1$s ч</string>
+    <string name="keeppu_local_time_at">%1$s сейчас %2$s</string>
+</resources>
