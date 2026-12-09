@@ -5,7 +5,8 @@ import java.util.Locale
 
 fun List<PassLocalization>.toMapping(locale: String): Map<String, PassLocalization> {
     val availableLanguageTags = this.map { it.lang() }.distinct()
-    val bestMatch = bestLanguage(availableLanguageTags, locale, "en") ?: "en"
+    // With neither the locale nor English, any language beats showing the raw localization keys.
+    val bestMatch = bestLanguage(availableLanguageTags, locale, "en") ?: availableLanguageTags.firstOrNull() ?: return emptyMap()
 
     return this
         .filter { it.lang().equals(bestMatch, ignoreCase = true) }

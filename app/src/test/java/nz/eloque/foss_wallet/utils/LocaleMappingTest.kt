@@ -96,7 +96,7 @@ class LocaleMappingTest {
     }
 
     @Test
-    fun `returns empty map when no locale matches and english is unavailable`() {
+    fun `uses the first available language when no locale matches and english is unavailable`() {
         val localizations =
             listOf(
                 PassLocalization("pass-1", "fr", "title", "Titre"),
@@ -105,7 +105,8 @@ class LocaleMappingTest {
 
         val result = localizations.toMapping("de")
 
-        assertTrue(result.isEmpty())
+        assertEquals(setOf("title"), result.keys)
+        assertEquals("Titre", result["title"]?.text)
     }
 
     @Test
