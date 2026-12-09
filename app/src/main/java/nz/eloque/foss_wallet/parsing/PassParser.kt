@@ -80,7 +80,8 @@ class PassParser(
 
         val locations = passJson.optJSONArray("locations")?.map { PassLocation.fromJson(it) } ?: listOf()
 
-        val fieldContainer = passJson.optJSONObject(type.jsonKey)
+        // A style key this parser does not know yet still holds the fields, so they are taken from it.
+        val fieldContainer = passJson.optJSONObject(type.jsonKey) ?: passJson.firstFieldContainer()
 
         return Pass(
             id = overridingId ?: Hash.sha256(passJson.toString()),
@@ -260,6 +261,11 @@ class PassParser(
         }
     }
 
+    private fun JSONObject.firstFieldContainer(): JSONObject? =
+        keys().asSequence().mapNotNull { optJSONObject(it) }.firstOrNull { container ->
+            FIELD_GROUPS.any { container.optJSONArray(it) != null }
+        }
+
     private fun JSONObject.collectFields(name: String): List<PassField>? =
         try {
             this.getJSONArray(name).map { FieldParser.parse(it) }
@@ -277,6 +283,9 @@ class PassParser(
 
     companion object {
         private const val TAG = "PassParser"
+
+        private val FIELD_GROUPS =
+            listOf("headerFields", "primaryFields", "secondaryFields", "auxiliaryFields", "backFields", "additionalInfoFields")
 
         /** Colors are derived from the logo's edges, so a scaled-down copy is enough and bounds the memory. */
         private const val LOGO_DECODE_SIDE = 512
