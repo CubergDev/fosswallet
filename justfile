@@ -1,6 +1,10 @@
 # Local tasks. GitHub Actions is not used: these and the git hooks (.pre-commit-config.yaml) are the checks.
-# `just` lists the recipes. Gradle recipes use --no-daemon (see AGENTS.md).
+# `just` lists the recipes. Gradle runs at low priority with a daemon that exits after 10 idle minutes, and Kotlin
+# compiles inside it, so a series of builds stays warm without leaving JVMs behind (see AGENTS.md).
 set shell := ["sh", "-eu", "-c"]
+
+gradle := "nice -n 15 ./gradlew --daemon -Dorg.gradle.daemon.idletimeout=600000 -Pkotlin.compiler.execution.strategy=in-process"
+device := env("ANDROID_SERIAL", "")
 
 default:
     @just --list
@@ -22,13 +26,26 @@ ktlint:
 test-guard:
     scripts/guards/test-guard.sh
 
-# Android Lint (Gradle).
-lint:
-    ./gradlew --no-daemon lintDebug
+# Debug APK, the everyday build (installs as dev.cuberg.keeppu.dev next to the release).
+debug:
+    {{ gradle }} assembleDebug
 
-# Unit tests (Gradle).
-test:
-    ./gradlew --no-daemon testDebugUnitTest
+# Build the debug APK and install it on the device adb sees (ANDROID_SERIAL picks one of several).
+install: debug
+    adb {{ if device == "" { "" } else { "-s " + device } }} install -r app/build/outputs/apk/debug/app-debug.apk
+
+# Unit tests; a filter runs only some: just test 'dev.cuberg.keeppu.*'
+test filter="":
+    {{ gradle }} testDebugUnitTest {{ if filter == "" { "" } else { "--tests '" + filter + "'" } }}
+
+# Android Lint.
+lint:
+    {{ gradle }} lintDebug
+
+# Release APKs (arm64 and universal), signed with the local keys (scripts/sign-release.sh). Only for handing out.
+release:
+    {{ gradle }} -Pkeeppu.abis=arm64-v8a assembleRelease
+    for apk in app/build/outputs/apk/release/*-release-unsigned.apk; do scripts/sign-release.sh "$apk"; done
 
 # Secrets and personal data in the whole history.
 scan-history:

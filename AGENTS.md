@@ -29,8 +29,9 @@ and packages are never renamed: that would conflict with every upstream merge.
   Only upstream's old findings may go in.
 - There is no CI: GitHub Actions is not used on this fork. The workflows in `.github/workflows` are upstream's and
   stay untouched to keep merges clean. Run the checks locally before pushing.
-- Gradle: always `--no-daemon`; never `./gradlew --stop` (it kills every daemon of that Gradle version on the
-  machine, other projects' builds included).
+- Gradle through `just` (debug, install, test, lint, release): low priority, a daemon that exits after 10 idle
+  minutes, Kotlin compiled inside it. Everyday builds are debug; release only to hand out an APK. Never
+  `./gradlew --stop` (it kills every daemon of that Gradle version on the machine, other projects' builds included).
 
 ## Rules
 - The repository is public. Never commit personal data: boarding passes, booking references, ticket and
