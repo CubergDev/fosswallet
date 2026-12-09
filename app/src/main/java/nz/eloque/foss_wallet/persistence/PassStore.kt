@@ -198,6 +198,8 @@ class PassStore
             transactionalExecutor.runTransactionally {
                 val passWithLocalization = loadResult.pass
                 passRepository.insert(passWithLocalization.pass, loadResult.images, loadResult.originalPass)
+                // Replace, not merge: keys and languages the new version dropped must not linger.
+                localizationRepository.deleteByPassId(passWithLocalization.pass.id)
                 passWithLocalization.localizations
                     .map {
                         it.copy(

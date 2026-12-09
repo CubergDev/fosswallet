@@ -11,10 +11,7 @@ class PassLocalizationRepository
     ) {
         fun all(): Flow<List<PassLocalization>> = localizationDao.all()
 
-        suspend fun byPassId(
-            passId: Int,
-            lang: String,
-        ): Set<PassLocalization> = localizationDao.byPassId(passId, lang).toSet()
+        suspend fun deleteByPassId(passId: String) = localizationDao.deleteByPassId(passId)
 
         suspend fun insert(localization: PassLocalization): Long = localizationDao.insert(localization)
     }

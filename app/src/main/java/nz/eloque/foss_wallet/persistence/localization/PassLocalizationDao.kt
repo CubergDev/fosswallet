@@ -11,11 +11,8 @@ interface PassLocalizationDao {
     @Query("SELECT * FROM localization")
     fun all(): Flow<List<PassLocalization>>
 
-    @Query("SELECT * FROM localization WHERE passId=:passId AND lang=:lang")
-    suspend fun byPassId(
-        passId: Int,
-        lang: String,
-    ): List<PassLocalization>
+    @Query("DELETE FROM localization WHERE passId=:passId")
+    suspend fun deleteByPassId(passId: String)
 
     @Upsert
     suspend fun insert(localization: PassLocalization): Long

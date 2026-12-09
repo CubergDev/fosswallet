@@ -74,6 +74,16 @@ class StoredLocalizationTest {
             assertEquals(0, passStore.filtered("label1").first().size)
         }
 
+    @Test
+    fun `a new version replaces the stored localizations`() =
+        runTest {
+            passStore.import(pkpass(mapOf("label1" to "Gate", "label2" to "Old note")))
+            passStore.import(pkpass(mapOf("label1" to "Gate")))
+
+            val localizations = db.localizationDao().all().first()
+            assertEquals(listOf("label1"), localizations.map { it.label })
+        }
+
     private fun pkpass(strings: Map<String, String>): ByteArray {
         val field =
             JSONObject()
