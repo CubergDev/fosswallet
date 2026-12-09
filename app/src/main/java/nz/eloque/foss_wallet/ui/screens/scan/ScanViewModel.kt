@@ -115,7 +115,6 @@ class ScanViewModel
                     type = PassType.Boarding(TransitType.AIR),
                     barCode = barcode,
                     organization = bcbp.carrierCode,
-                    serialNumber = bcbp.ticketIndicator ?: barcode.message,
                     relevantDates = flightDate?.let { listOf(PassRelevantDate.Date(it)) } ?: emptyList(),
                     expirationDate = flightDate?.plusDays(2),
                     headerFields = headerFields,

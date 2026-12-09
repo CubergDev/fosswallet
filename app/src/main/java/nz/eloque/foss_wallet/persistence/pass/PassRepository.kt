@@ -44,6 +44,11 @@ class PassRepository
         suspend fun findById(id: String): LocalizedPassWithTags? =
             passDao.findById(id)?.applyLocalization(Locale.getDefault().toLanguageTag())
 
+        suspend fun findBySerial(
+            passTypeIdentifier: String,
+            serialNumber: String,
+        ): Pass? = passDao.findBySerial(passTypeIdentifier, serialNumber)
+
         fun flowByGroup(groupId: Long): Flow<List<LocalizedPassWithTags>> =
             passDao.flowByGroup(groupId).map { passes -> passes.map { it.applyLocalization(Locale.getDefault().toLanguageTag()) } }
 

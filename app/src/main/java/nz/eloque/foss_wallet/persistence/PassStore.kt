@@ -163,16 +163,34 @@ class PassStore
                 }
 
                 1 -> {
-                    val single = loaded.first()
+                    val single = withStoredIdentity(loaded.first())
                     ImportOutcome.Single(single.pass.pass.id, add(single), barcodeFallbacks)
                 }
 
                 else -> {
-                    loaded.forEach { add(it) }
-                    group(loaded.map { it.pass.pass }.toSet())
+                    // One at a time, so a bundle holding two versions of a pass also stores it once.
+                    val passes = loaded.map { withStoredIdentity(it).also { resolved -> add(resolved) }.pass.pass }
+                    group(passes.toSet())
                     ImportOutcome.Multiple(loaded.size, barcodeFallbacks)
                 }
             }
+        }
+
+        /**
+         * Gives a freshly loaded pass the id, addedAt and deviceId of the stored pass it replaces: the same id
+         * (the same pass.json), or else the same passTypeIdentifier and serialNumber (a newer version from the
+         * issuer). Without this a re-import stores a duplicate, or resets addedAt and the device registration.
+         */
+        private suspend fun withStoredIdentity(loadResult: PassLoadResult): PassLoadResult {
+            val pass = loadResult.pass.pass
+            val stored =
+                passRepository.findById(pass.id)?.pass
+                    ?: pass.passTypeIdentifier
+                        ?.takeIf { pass.serialNumber.isNotBlank() }
+                        ?.let { passRepository.findBySerial(it, pass.serialNumber) }
+                    ?: return loadResult
+            val identified = pass.copy(id = stored.id, addedAt = stored.addedAt, deviceId = stored.deviceId)
+            return loadResult.copy(pass = loadResult.pass.copy(pass = identified))
         }
 
         private suspend fun insert(loadResult: PassLoadResult) {

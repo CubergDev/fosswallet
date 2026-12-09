@@ -34,6 +34,20 @@ interface PassDao {
     @Query("SELECT * FROM pass WHERE id=:id")
     suspend fun findById(id: String): PassWithMetadata?
 
+    /** The oldest pass with this type and serial number, the identity an issuer gives a pass across versions. */
+    @Query(
+        """
+        SELECT * FROM pass
+        WHERE passTypeIdentifier = :passTypeIdentifier AND serialNumber = :serialNumber
+        ORDER BY addedAt
+        LIMIT 1
+    """,
+    )
+    suspend fun findBySerial(
+        passTypeIdentifier: String,
+        serialNumber: String,
+    ): Pass?
+
     @Transaction
     @Query(
         """
