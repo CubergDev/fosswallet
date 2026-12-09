@@ -15,7 +15,6 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.navigation3.runtime.rememberNavBackStack
@@ -23,7 +22,6 @@ import com.google.accompanist.permissions.ExperimentalPermissionsApi
 import com.google.accompanist.permissions.rememberPermissionState
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import nz.eloque.foss_wallet.shortcut.ShortcutService
 import nz.eloque.foss_wallet.ui.ImportEventsEffect
@@ -64,7 +62,6 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             val backStack = rememberNavBackStack(*initialRoutes.toTypedArray())
-            val coroutineScope = rememberCoroutineScope()
             ImportEventsEffect(walletViewModel, onOpenPass = { backStack.add(Route.Pass(it)) })
             val previewLauncher =
                 rememberLauncherForActivityResult(FilePreviewContract()) { barcode ->
@@ -84,7 +81,7 @@ class MainActivity : ComponentActivity() {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
                 val permissionState = rememberPermissionState(Manifest.permission.POST_NOTIFICATIONS)
                 LaunchedEffect("Permissions") {
-                    coroutineScope.launch(Dispatchers.IO) { permissionState.launchPermissionRequest() }
+                    permissionState.launchPermissionRequest()
                 }
             }
             WalletTheme {
