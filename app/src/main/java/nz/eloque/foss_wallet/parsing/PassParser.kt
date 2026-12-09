@@ -92,7 +92,7 @@ class PassParser(
             organization = organizationName,
             serialNumber = serialNumber,
             type = type,
-            colors = parsePassColors(passJson) ?: images.first("logo")?.decodeBitmap().derivePassColors(),
+            colors = parsePassColors(passJson) ?: images.first("logo")?.decodeBitmap(LOGO_DECODE_SIDE).derivePassColors(),
             barCodes = parseBarcodes(passJson),
             addedAt = addedAt,
             deviceId = deviceId,
@@ -274,6 +274,9 @@ class PassParser(
 
     companion object {
         private const val TAG = "PassParser"
+
+        /** Colors are derived from the logo's edges, so a scaled-down copy is enough and bounds the memory. */
+        private const val LOGO_DECODE_SIDE = 512
 
         /** Bump when the parser reads new data, so stored passes are re-parsed from their originals on the next start. */
         const val VERSION = 1

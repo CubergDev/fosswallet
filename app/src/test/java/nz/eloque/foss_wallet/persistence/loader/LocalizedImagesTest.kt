@@ -8,6 +8,7 @@ import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
+import org.junit.Assert.assertThrows
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -76,6 +77,28 @@ class LocalizedImagesTest {
         assertFalse(result.pass.pass.hasLogo)
     }
 
+    @Test
+    fun `skips images with absurd dimensions`() {
+        val result = loader.load(pkpass("icon.png", contents = mapOf("strip.png" to createBitmap(5000, 1).toPng())))
+
+        assertNull(result.images.images["strip"])
+        assertFalse(result.pass.pass.hasStrip)
+    }
+
+    @Test
+    fun `does not read entries the pass does not use`() {
+        val result = loader.load(pkpass("icon.png", contents = mapOf("padding.bin" to ByteArray(OVER_ENTRY_CAP))))
+
+        assertTrue(result.images.images.containsKey("icon"))
+    }
+
+    @Test
+    fun `rejects an entry that inflates past the size cap`() {
+        assertThrows(InvalidPassException::class.java) {
+            loader.load(pkpass("icon.png", contents = mapOf("en.lproj/pass.strings" to ByteArray(OVER_ENTRY_CAP))))
+        }
+    }
+
     private fun pkpass(
         vararg files: String,
         contents: Map<String, ByteArray> = emptyMap(),
@@ -104,4 +127,8 @@ class LocalizedImagesTest {
     }
 
     private fun png(size: Int = 4): ByteArray = createBitmap(size, size).toPng()
+
+    private companion object {
+        const val OVER_ENTRY_CAP = 11 * 1024 * 1024
+    }
 }

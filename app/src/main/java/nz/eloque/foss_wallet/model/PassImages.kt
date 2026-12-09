@@ -11,7 +11,20 @@ private const val LPROJ = ".lproj"
 
 val IMAGE_NAMES = listOf("icon", "logo", "strip", "thumbnail", "footer", "background")
 
-fun ByteArray.decodeBitmap(): Bitmap? = BitmapFactory.decodeByteArray(this, 0, size)
+/** Width and height from the image header, without decoding the pixels; null if the bytes are not an image. */
+fun ByteArray.imageSize(): Pair<Int, Int>? {
+    val options = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+    BitmapFactory.decodeByteArray(this, 0, size, options)
+    return if (options.outWidth > 0 && options.outHeight > 0) options.outWidth to options.outHeight else null
+}
+
+/** Decodes the image, scaled down by powers of two until no side is longer than [maxSide]. */
+fun ByteArray.decodeBitmap(maxSide: Int): Bitmap? {
+    val (width, height) = imageSize() ?: return null
+    var sampleSize = 1
+    while (width / sampleSize > maxSide || height / sampleSize > maxSide) sampleSize *= 2
+    return BitmapFactory.decodeByteArray(this, 0, size, BitmapFactory.Options().apply { inSampleSize = sampleSize })
+}
 
 fun Bitmap.toPng(): ByteArray = ByteArrayOutputStream().also { compress(Bitmap.CompressFormat.PNG, 100, it) }.toByteArray()
 
