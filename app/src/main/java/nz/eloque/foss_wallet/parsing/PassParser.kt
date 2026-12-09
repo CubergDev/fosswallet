@@ -20,7 +20,6 @@ import nz.eloque.foss_wallet.model.field.PassField
 import nz.eloque.foss_wallet.persistence.loader.InvalidPassException
 import nz.eloque.foss_wallet.utils.Hash
 import nz.eloque.foss_wallet.utils.doubleOrNull
-import nz.eloque.foss_wallet.utils.forEach
 import nz.eloque.foss_wallet.utils.map
 import org.json.JSONException
 import org.json.JSONObject
@@ -186,21 +185,25 @@ class PassParser(
 
     private fun parseBarcodes(passJson: JSONObject): Set<BarCode> {
         val barcodes: MutableSet<BarCode> = LinkedHashSet()
-        try {
-            if (passJson.has("barcodes")) {
-                passJson.getJSONArray("barcodes").forEach { codeJson ->
-                    parseBarCode(codeJson)?.let { barcodes.add(it) }
-                }
-            } else if (passJson.has("barcode")) {
-                parseBarCode(passJson.getJSONObject("barcode"))?.let { barcodes.add(it) }
+        // Each barcode is parsed on its own, so one broken entry does not lose the others.
+        passJson.optJSONArray("barcodes")?.let { codes ->
+            for (i in 0 until codes.length()) {
+                codes.optJSONObject(i)?.let { parseBarCodeOrNull(it) }?.let { barcodes.add(it) }
             }
-        } catch (e: JSONException) {
-            Log.e(TAG, "Error parsing barcode json")
-            Log.e(TAG, "Violating json: ${passJson.getJSONObject("barcode").toString(2)}")
-            Log.e(TAG, "Exception: $e")
+        }
+        if (barcodes.isEmpty()) {
+            passJson.optJSONObject("barcode")?.let { parseBarCodeOrNull(it) }?.let { barcodes.add(it) }
         }
         return barcodes
     }
+
+    private fun parseBarCodeOrNull(barcodeJSON: JSONObject): BarCode? =
+        try {
+            parseBarCode(barcodeJSON)
+        } catch (e: JSONException) {
+            Log.w(TAG, "Skipping invalid barcode: $e")
+            null
+        }
 
     private fun parseBarCode(barcodeJSON: JSONObject): BarCode? {
         val barcodeFormatString = barcodeJSON.stringOrNull("type") ?: barcodeJSON.stringOrNull("format")
@@ -216,7 +219,8 @@ class PassParser(
             BarCode(
                 barcodeFormat ?: BarcodeFormat.QR_CODE,
                 barcodeJSON.getString("message"),
-                Charset.forName(barcodeJSON.optString("messageEncoding", BarCode.FALLBACK_CHARSET.toString())),
+                runCatching { Charset.forName(barcodeJSON.optString("messageEncoding", BarCode.FALLBACK_CHARSET.toString())) }
+                    .getOrDefault(BarCode.FALLBACK_CHARSET),
                 barcodeJSON.stringOrNull("altText"),
             )
         }
